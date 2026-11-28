@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T18:37:18.427649Z",
+  "updatedAt": "2026-11-28T23:58:37.723857Z",
   "availableSamples": 288,
-  "availableHours": 1793.9,
+  "availableHours": 1794.5,
   "series": [
-    {
-      "updatedAt": "2026-09-24T00:00:51.903404Z",
-      "tension": 37,
-      "delta": 0.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-09-24T03:25:14.302934Z",
       "tension": 38,
@@ -1443,28 +1437,40 @@
       "tension": 39,
       "delta": 0.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-11-28T23:58:37.723857Z",
+      "tension": 39,
+      "delta": 0.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": false,
-      "reason": "Only 1 samples in requested window"
-    },
-    "24h": {
       "available": true,
-      "samples": 4,
-      "start": "2026-11-27T20:17:31.593973Z",
-      "end": "2026-11-28T18:37:18.427649Z",
+      "samples": 2,
+      "start": "2026-11-28T18:37:18.427649Z",
+      "end": "2026-11-28T23:58:37.723857Z",
       "startTension": 39,
       "endTension": 39,
       "delta": 0.0,
       "trend": "STABLE"
     },
+    "24h": {
+      "available": true,
+      "samples": 4,
+      "start": "2026-11-28T02:44:35.542957Z",
+      "end": "2026-11-28T23:58:37.723857Z",
+      "startTension": 38,
+      "endTension": 39,
+      "delta": 1.0,
+      "trend": "STABLE"
+    },
     "7d": {
       "available": true,
       "samples": 22,
-      "start": "2026-11-21T20:59:48.041655Z",
-      "end": "2026-11-28T18:37:18.427649Z",
+      "start": "2026-11-22T00:57:05.400641Z",
+      "end": "2026-11-28T23:58:37.723857Z",
       "startTension": 38,
       "endTension": 39,
       "delta": 1.0,
@@ -1472,9 +1478,9 @@
     },
     "30d": {
       "available": true,
-      "samples": 93,
+      "samples": 94,
       "start": "2026-11-01T16:57:29.282174Z",
-      "end": "2026-11-28T18:37:18.427649Z",
+      "end": "2026-11-28T23:58:37.723857Z",
       "startTension": 37,
       "endTension": 39,
       "delta": 2.0,
