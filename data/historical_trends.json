@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:42:56.574922Z",
+  "updatedAt": "2026-11-30T02:59:57.896968Z",
   "availableSamples": 288,
-  "availableHours": 1802.8,
+  "availableHours": 1805.1,
   "series": [
-    {
-      "updatedAt": "2026-09-24T18:00:38.569897Z",
-      "tension": 39,
-      "delta": 0.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-09-24T21:10:25.406251Z",
       "tension": 39,
@@ -1443,18 +1437,30 @@
       "tension": 38,
       "delta": 0.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-11-30T02:59:57.896968Z",
+      "tension": 38,
+      "delta": 0.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": false,
-      "reason": "Only 1 samples in requested window"
+      "available": true,
+      "samples": 2,
+      "start": "2026-11-29T21:42:56.574922Z",
+      "end": "2026-11-30T02:59:57.896968Z",
+      "startTension": 38,
+      "endTension": 38,
+      "delta": 0.0,
+      "trend": "STABLE"
     },
     "24h": {
       "available": true,
       "samples": 4,
-      "start": "2026-11-28T23:58:37.723857Z",
-      "end": "2026-11-29T21:42:56.574922Z",
+      "start": "2026-11-29T05:07:02.518918Z",
+      "end": "2026-11-30T02:59:57.896968Z",
       "startTension": 39,
       "endTension": 38,
       "delta": -1.0,
@@ -1463,18 +1469,18 @@
     "7d": {
       "available": true,
       "samples": 21,
-      "start": "2026-11-23T01:47:19.774130Z",
-      "end": "2026-11-29T21:42:56.574922Z",
-      "startTension": 39,
+      "start": "2026-11-23T09:51:34.887811Z",
+      "end": "2026-11-30T02:59:57.896968Z",
+      "startTension": 38,
       "endTension": 38,
-      "delta": -1.0,
+      "delta": 0.0,
       "trend": "STABLE"
     },
     "30d": {
       "available": true,
-      "samples": 97,
+      "samples": 98,
       "start": "2026-11-01T16:57:29.282174Z",
-      "end": "2026-11-29T21:42:56.574922Z",
+      "end": "2026-11-30T02:59:57.896968Z",
       "startTension": 37,
       "endTension": 38,
       "delta": 1.0,
