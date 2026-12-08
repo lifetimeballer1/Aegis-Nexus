@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-08T01:55:16.999811Z",
+  "generatedAt": "2026-12-08T12:36:33.201976Z",
   "sourceBackedOnly": true,
   "method": "Source-backed Brain evidence plus dict/list action layers; co-mention targets are co-occurrence volumes, not causality.",
   "signals": [
@@ -10,13 +10,13 @@
       "category": "technology",
       "categories": {
         "technology": 100,
-        "military": 85,
-        "diplomatic": 53,
-        "economic": 49,
-        "political": 44,
+        "military": 82,
+        "diplomatic": 51,
+        "economic": 47,
+        "political": 42,
         "energy": 34,
-        "security": 32,
-        "maritime": 11
+        "security": 28,
+        "maritime": 12
       },
       "dominantTarget": "Iran",
       "topTargets": [
@@ -26,7 +26,7 @@
         },
         {
           "target": "China",
-          "mentions": 28
+          "mentions": 26
         },
         {
           "target": "Israel",
@@ -38,11 +38,11 @@
         },
         {
           "target": "Ukraine",
-          "mentions": 16
+          "mentions": 17
         }
       ],
-      "actionCount": 408,
-      "actionEvidenceCount": 408,
+      "actionCount": 396,
+      "actionEvidenceCount": 396,
       "categoryCount": 100,
       "targetCount": 42,
       "evidenceCount": 93,
@@ -50,10 +50,10 @@
       "intensity": 100,
       "evidence": [
         {
-          "title": "Beijing Sees Signals of U.S. Decline in Midterm Elections - Substack",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tSFE5cXRiYkJsNl9DYmdkTlhDYW5QSEU4N0VnWmpIVmVmTW1zVENMQ3YxZjhSdU5QaW5GMjJpdzlKS0NfUnNWTnF4WW14LTE1Y2VRMFlOM2x6N0R0VWVzTmtvOVFNOENSUXhPREhuODFpaDhzMWc?oc=5",
-          "source": "Google News — China Politics / CCP",
-          "time": "2026-12-07T15:47:05Z"
+          "title": "U.S. Indicts Two Alleged Mexican Cartel Leaders Over Drugs, Machine Guns, and Armed Drones - Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUR6cHJ1R2Y1TUt1TG84V1ZmcExvYzVXVHZRSUVIeHZxVzZoVVFSa0V5UGJtRUNuZllUSl9zcmhsMEN1WEVjXzkwWGNlbFEwREtnRnRnVmZGMjRQd2c1NFFjdGlTeGM1Mm0zMExxMU5rSGtGdlc0Qmd1Y21tVnNicVNyNHNVZGUxdlJUVHMyOGw?oc=5",
+          "source": "Google News — Mexico Cartel Conflict",
+          "time": "2026-12-08T05:34:35Z"
         },
         {
           "title": "China backs Africa’s strongest military as Egypt and Ethiopia face off over Africa’s longest river after U.S. talks collapsed - Business Insider Africa",
@@ -174,23 +174,23 @@
     },
     {
       "actor": "China",
-      "signal": "China shows source-backed military activity",
-      "category": "military",
+      "signal": "China shows source-backed economic activity",
+      "category": "economic",
       "categories": {
         "diplomatic": 100,
         "economic": 100,
         "technology": 100,
-        "military": 98,
-        "political": 59,
-        "security": 57,
-        "energy": 42,
-        "maritime": 34
+        "military": 96,
+        "security": 55,
+        "political": 53,
+        "energy": 43,
+        "maritime": 33
       },
       "dominantTarget": "Iran",
       "topTargets": [
         {
           "target": "Iran",
-          "mentions": 55
+          "mentions": 54
         },
         {
           "target": "Russia",
@@ -209,19 +209,37 @@
           "mentions": 18
         }
       ],
-      "actionCount": 590,
-      "actionEvidenceCount": 590,
-      "categoryCount": 98,
-      "targetCount": 55,
-      "evidenceCount": 93,
-      "lastEvidenceTime": "2026-12-08T01:44:14Z",
+      "actionCount": 580,
+      "actionEvidenceCount": 580,
+      "categoryCount": 100,
+      "targetCount": 54,
+      "evidenceCount": 95,
+      "lastEvidenceTime": "2026-12-08T11:47:00Z",
       "intensity": 100,
       "evidence": [
         {
-          "title": "Chinese Professor Stirs up a Storm With South China Sea Proposal - The Diplomat – Asia-Pacific Current Affairs Magazine",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzc0eXlDNU9WSEFucjdLT3NNYjhiTE5vUHQ3a08ydWZtcXcwdHpnNE1FR3NXcHpMVTFoQjhnVFVra1pTRVhqR0d1QzdBTzNaRFZ2R3JVaVo0NFhKbWJTVHdFZ2l3aUlKVVdVNWU5X3g4ZmJRZlQtT3Bia2RMUnYwRUlEUVdnaElqY09sQk56RWE5MUJpeEw0WmpSVEV6QQ?oc=5",
+          "title": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZuYUthZF9CT0k2by0xRHVsS1l3enZzeFFtV0ZuTGxvUlFablZSblM1OEZ1azF4ZGJ2bE0xUU9CYzZrV1FlSF80OFRMUmhrcTAxM1VJMlBMVVZDUVRaNVAxUXFfT0Zsbkh1SWo5eTViSHpTQXozbmtOTXpINF9xUVd2YXBzOUN4c0lWNEgxV0FGU0ZoTzV6aWpaZWEtcHpTN1Z5VGM3eUlWcm9ZSDdhSUNoTHpON3RjS3VoTFYxdlV6ZXhXQlhr0gHHAUFVX3lxTFBqcVpKQTg2MmhXTkZjUXl1R044emhIQWxzSVBMd0d6cVFTdG9oclFrNFRSSWczbHFibWN0b2F0UEpCOE9SVnE3NzVleDk0TmlCUlRTbm14Vjh2alg2NzBJMkhFTmZtTkZRX29DVVVZUWVNa1BRSzhQbTZ5Uk1rS0xPZU5UWEVMdzhpaDE3aVk2aEh0WTlIUHBVWkVEWVFjazBUYnhUYTVZSk9aRGJxSmdORlNYM0NaNU5KdVAtTlF5RVdGMWN3RDg?oc=5",
           "source": "Google News — China Security / PLA",
-          "time": "2026-12-07T19:19:12Z"
+          "time": "2026-12-08T09:00:07Z"
+        },
+        {
+          "title": "US Begins Testing Space Weapons; CIA Chief Gives Warning on China - NTD News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXpKLWtBVHJHVjNsOEZKUnk4VW5ZQUI1Q1FIbk1EaHZ6aFAybXRnSndEb2doNVFQOWlpaWNrUWlTNngxY1JwV0pybXhRdm9CZE1vRGpHU0llUmdXbkVvQno0b2lSNWxRVFNOZ2VVUFoyMUlhZV9vU2RYT2NUdmU1RWRsTlh0UXBFX0VQbFVHWGpUVWdPVmllSVFjYlJHNDRpcUx4M0lhc0g?oc=5",
+          "source": "Google News — China Security / PLA",
+          "time": "2026-12-08T02:54:37Z"
+        },
+        {
+          "title": "Xi Jinping tells Polish PM that China-Europe differences are 'temporary'",
+          "url": "https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871",
+          "source": "CNA World",
+          "time": "2026-12-08T11:47:00Z"
+        },
+        {
+          "title": "Australian police charge accountant with spying for China",
+          "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-xml-mrss",
+          "source": "DW World",
+          "time": "2026-12-08T10:45:00Z"
         },
         {
           "title": "As the China-US AI race reaches Cairo, Egypt faces a strategic decision - Al Jazeera",
@@ -296,326 +314,28 @@
           "time": ""
         },
         {
-          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
           "source": "Guardian World",
-          "time": "2026-12-08T01:44:14Z"
+          "time": "2026-12-08T11:42:01Z"
         },
         {
-          "title": "China \"approves\" the Taliban: We are ready for \"friendly relations\" - World Today News - Bota Sot",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOW5VTGMtMEJoQUE1Tll6eWViaXNFeWZOd1F3enQ4bDMzNzZuSmgwNWxGazR6Vi1vWDltcjV3TlFsd19mUVhjNGhPVDNDR2EtUW1Jd0JIVlh1VVBLc2JZMUlUODhtc2ZtMXg0b2Y0ZVhaWXY4WGxxZEd5WHZRWEpjR3MyNlppNTdnOUQwQl81X1dnNC1VZl91ODlhcUphLWdCYzBoLWZyaw?oc=5",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "time": "2026-12-08T10:17:17Z"
+        },
+        {
+          "title": "EU plans to curb reliance on China for critical supplies - Philenews",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpkaVFfLVh5MGRzTEVsbGlPWnM3cVVCSWZRcW5XSk9Ta3VFOUNKTUlWZm9BUXhib1dweExSTjJaMzZhMlBlWmRyME9RSERNb2ZMVkRSd2NUZXQ1Y21HbXpPMGthMXdwQjB3RWdfcXNUWk1Sa21BV3N4TDB4aGtRazdJQkxIVjlIenhQNWNlaktpM21N?oc=5",
+          "source": "Google News — China Economy / Trade",
+          "time": "2026-12-08T10:06:01Z"
+        },
+        {
+          "title": "Pakistani air strike in Afghanistan kills 3 security personnel, officials say - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUY0bE1kRVE5N04yNjNWYXZNU21QNk9oVFp0NzNtTGdVUVdjS1N2Zms5S3hreDhmbTd1QzlvdTN2OGd4SVNhZ1JqenV6c3JYSzhCcWtqMUNrYXBrOEprNFVLVDNRTzlhUTlic0hxbG04UkVNNHE1ejVpNUJGbG5KY3pVWTRPTEQ0aXZNV0hYNGRsTTNaYTR0bjlReUQ0QTYyS3Y3dkdRYUZKcjByQk96SUdHWkRTLUxDSWFGT1lKaEhqUWQtUXhucGxhb9IBywFBVV95cUxQRmtaTklYNkszUHNjUEh2a1NqQWNDZ2hwREdhYnRUdlRmSXNQODdEd0lzSWpqWXZtNm9aVmFwZ3cwb3hFbG5yeVU2N2k3R3RPODEwbmpvRGNMYnY2ck1jYzVULTJjZnp2Rk12d0lsallNZTNnT3A4VTNMZU5GTlVPRjhtRG9kZHl2UmZkWTNoTWpMbjhoX291OFRwMlBHdWxmaVU5SkxWRFpvUW5NaV9sRnptSFJZU0Vpdm5xR0xvOEpyT1FPVjBHaTBtVQ?oc=5",
           "source": "Google News — Afghanistan Security",
-          "time": "2026-12-07T19:22:11Z"
-        },
-        {
-          "title": "China seeks influence in Africa through its military classrooms",
-          "url": "https://www.stripes.com/theaters/africa/2026-12-07/china-africa-military-influence-23689243.html",
-          "source": "Stars and Stripes",
-          "time": "2026-12-07T14:34:45Z"
-        },
-        {
-          "title": "The United States and Like-Minded Trading Partners Must Join Forces To Address China’s Industrial Overcapacity - Center for American Progress",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUNteUFCSTd0NGpybko1ejBJcTVEWWx0Ump0YnZGWGNCRVE2c0Q4eDhJeTJ4R2VGelN0REgwWWlibzNaUG1XcEw3OW01NzlmeV9Nd1NIZTVxWUgyZ1VxQ2llM1BSZ2FzSDNicjNybnJVYm1hbmFJbThVSnVKNWM0aUI0bms0MFhZUkNSUFJBWHVaMTVGZ1llcGNTSzZpZG1DaGFPRFRuTE01dXpFMDVvY1ZjcEJrN1NfdGFUQlhFdkFhbTZ1LWRyVlZ3TU5JU0pfU0ZuZC1iQmR0V2NBSUt2UTdrR0tndw?oc=5",
-          "source": "Google News — China Economy / Trade",
-          "time": "2026-12-07T14:17:19Z"
-        },
-        {
-          "title": "The Nvidia Scandal and the US-China Relationship - Policy Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSy1EbDRpcmVUYkQxMDlNR1JQakpsdmlOc2c0TS1EOWI2S3BlVmd4ME14Zko0SmVIbjVVVjE0NDctRVFQaGhVczlkSmJMVjVacTRCUkx4ZDU5UHBwR3dnelZDUVY1VDNBc3R3S3VyZ0h3MVFSZHBsMmdqMjF0X1puLUZQX1NLQQ?oc=5",
-          "source": "Google News — China Politics / CCP",
-          "time": "2026-12-07T14:13:19Z"
-        },
-        {
-          "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
-          "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-xml-mrss",
-          "source": "DW World",
-          "time": "2026-12-07T13:09:00Z"
-        },
-        {
-          "title": "Public intelligence record",
-          "url": "https://data.worldbank.org/",
-          "source": "World Bank WDI",
-          "time": ""
-        }
-      ],
-      "sourceBacked": true
-    },
-    {
-      "actor": "Russia-Ukraine War",
-      "signal": "Russia-Ukraine War has source-backed intelligence activity",
-      "category": "military",
-      "categories": {
-        "military": 1
-      },
-      "dominantTarget": "",
-      "topTargets": [],
-      "actionCount": 0,
-      "actionEvidenceCount": 0,
-      "categoryCount": 1,
-      "targetCount": 0,
-      "evidenceCount": 95,
-      "lastEvidenceTime": "Thu, 03 Sep 2026 07:02:12 GMT",
-      "intensity": 35,
-      "evidence": [
-        {
-          "title": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-          "source": "Guardian World",
-          "time": "2026-12-07T11:41:27Z"
-        },
-        {
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "time": "2026-12-07T11:38:45Z"
-        },
-        {
-          "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-          "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-          "source": "Al Jazeera",
-          "time": "2026-12-07T11:02:46Z"
-        },
-        {
-          "title": "Russia weakest it's been for years and Ukraine is taking initiative, says Zelensky at Crimea summit - Forces News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjVtR2FHejZnRUNmZk1ZUE1hQ2E4US1BME50bVAyV1c4eWhQeDhaZjd0S1dyMGxTNFc5Q2ZTYUpJQ3lHenJGa3VkTlE1N2hwdGtBVTZ5c0liTkxxWW04M0JESTZwZEpvbGY2LWkydFowWnRoVWlBaW93bjFNMU1PTEpKOV9mczY1dDY2bjcwdl9EUEZlZU95bUs5R2JaSVdsbDVXMnEzb09ZbjN1ejVHVHJ5a1duNmhobnR5T2lQMA?oc=5",
-          "source": "Google News — Ukraine War",
-          "time": "2026-12-07T14:03:53Z"
-        },
-        {
-          "title": "Zelensky, Burnham discuss sanctions against Russia, frontline situation - Ukrinform",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS1hhS1FIcjVtdV9ObUZ1b3k1TnhBeF9NS0RPeUgwMWk1cUZyOGZITWViRWIxdFZmcXAwTzU3SFljOWhEZmpZRTRCRlNsTzF0NVBPbWF0T3JXd1BCWklQaF9wd014a2lrOEdpM1JtY0VzU1VEN2xFZF9ZVG9EN2Q3Vl9NZjRuUzVrazZvWDc0QzRTcnVuOS1kQ3JVZXBKa2hPejM2TldPTFJlR19xTWRHWnhwNXRRRC1HQzNlRmdzc0RaZ25JaDBN0gHHAUFVX3lxTE1LWGFLUUhyNW11X05tRnVveTVOeEF4X01LRE95SDAxaTVxRnI4ZkhNZWJFYjF0VmZxcDBPNTdIWWM5aERmallFNEJGU2xPMXQ1UE9tYXRPcld3UEJaSVBoX3B3TXhraWs4R2kzUm1jRXNTVUQ3bEVkX1lUb0Q3ZDdWX01mNG5TNWtrNm9YNzRDNFNydW45LWRDclVlcEpraE96MzZOV09MUmVHX3FNZEdaeHA1dFFELUdDM2VGZ3NzRFpnbkloME0?oc=5",
-          "source": "Google News — Ukraine War",
-          "time": "2026-12-07T18:00:00Z"
-        },
-        {
-          "title": "Ukraine strikes Russian Buk-M3 air defense system, drone infrastructure in occupied territories, General Staff says - The Kyiv Independent",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVMyOU1vWVNzelJxekJuX2VjQ3dUcC1wczZOWFNZNWdBcE5QVWI2U2pQaF94WmU4RVd6MEVGRVFhNTItRnBqV29nRU5UQUY5NTBYWDBHd2tXTUJkU2d6TWszdzZLZl9PeHl6Q21Ubk04UExUY1B3UTRYODVsejJRM1p1bEVfV28xZXJodGJGRjJqbjFDbDRkVmJjV2d1TzRfT3hCaTgxT1JJNWFKRXh6SDB6Q3ZtaTZWNjlvdXlXb3piTlhIWG9WZWpRMHhrdktVdTBoRkVrMU1sQQ?oc=5",
-          "source": "Google News — Ukraine War",
-          "time": "2026-12-07T13:39:52Z"
-        },
-        {
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-          "source": "Guardian World",
-          "time": "2026-12-07T19:16:38Z"
-        },
-        {
-          "title": "From Black Sea to First Island Chain: Ukraine’s Drones in Indo-Pacific Deterrence - Global Security Review",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDN1a1pZYWFnSTNOYlQ3LVFVd0EzdWdsVFl5aUlpTUdNNXlvb0t0cjRIeHVSVnFwZ1VKbGZPclFiQmRYWjZmRkRmX1hFTWdlTVphOXpXWDJPTy15cmN6RWU2SWJ4S0NDN0hSR2RvZHotZWNsdFJmRnF5S3I4Q2xHVUozSElybGtIRmRxVlByQ1FtVUlKQkotank3MDduWGg5a1ZlSlFJT1J1NW1qQ0xDVWJmUQ?oc=5",
-          "source": "Google News — China Security / PLA",
-          "time": "2026-12-07T13:12:25Z"
-        },
-        {
-          "title": "M5.5 earthquake — 156 km E of Kuril’sk, Russia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tefx",
-          "source": "USGS Earthquakes",
-          "time": ""
-        },
-        {
-          "title": "Russia to show Africa’s most powerful military a never-before-seen weapon carried in its new flagship Su-57E export fighter - Business Insider Africa",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQTVpMXgycTRpekJoMk9XLUREWW1SWF9pTFlTa2NMQ2F0TmlKLTBIYkRvVlpzRGg3c25CUXBqM3ZfdXdHbEhGT3Vka0tMWHhtajRoYmZkcDVGc29TSnhjUFY1XzhVVGRZZWF2RVNzT3E0bHVNbjFlbDg2Zll2cm15WGZNc3FfdHJUcEN0SkZhSnZCbmZNREVKOUUxblNDU29mX1gwaVBTZUZlT0s2aGs1REN6cVVkNnltWjFyS3pCNGc0czNvZUtsMjYzNXVmUHVyVGJqNkVRX2Zxdw?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "russia Delivered Only 14 Combat Aircraft in 8 Months of 2026 While Losing 10, Export Shipments to Belarus, Algeria, Myanmar Continue Despite Production Strain - Defense Express",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY1k0NXRXM1IwS3g1V0I4dzZucU9IQzdQcGZ4TUxLa2ZTM1pTNFoySUxsV2Rzc2NhQlhmdGNZLTU3Z2tnMjZfVXppVEdfTktOUEoyZS00RkdndTBDLWpqaWRsaW1WUUhzRzRJbElBeEpEaWpYRHRQMU11cHZJMFpkRkhnclNHXzhYd2dQd0g5bHdGa1BteC1BVGNpMlF5YXpBN1NYRldEdVdkTGQyTG5qMV84cm5zV0dHNlU5UENYdzYzUFNRMWZkdy05UVNtWVk0NlAwOGJsaC00cE9uLTR6Y1EweXZCT2NrM3ZjSUdLUWVUN1pZNlB5WlA0a0NDLVA3LUdzdEF3RkZKWG1hUVYzT0ZmcTJDcGFSS1djUnlBX2VrMjg?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Russia Pitches Major Upgrade For Africa’s Most Dangerous Attack Helicopters After Combat Testing Experience - militarywatchmagazine.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkcwNGV3b1ZlZG9BdW1OOGxqbnBDSE0zWHFmaFQ4MHVuUW12dW12M0tPWDRLZ2xRT2ptak84b3pMd2ZFTzVXVE1DT2N6Vy1WeUQ5VWd4S2ZRUEtoYjR0WmlaTkhEb1VPSERKOHhES1JFNEl1UjVGWUtvWVk0c0hjMlpEekZjUVc4WFk4VUloYktnbWs?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Su-57E: Russia Will Unveil a Secret Weapon in Egypt - migflug.com",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUhMQlYyZ3JLTU9NM0hSTnJxc0o3QUc0VTY1aU1zWHRTcURoU3RhLTlKM25wYXRIYWE5aHktV0N3OFR6OXJOQ2Z2Ti14aG8zZHNyX0F0VkxWaHM3RnVhMVFfeHdRYTZxV0tPd0pmUFg2LVJBdzBRQk9pdXBvXzFPdFpmNldvT2M?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Ukraine Says Russian Attack On Security Service Headquarters ‘Major Escalation’ - Ommcom News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnVxZDF3dDlqOHFFYVZlMHZCS0s0QnhLNmxXSlY4R3lSay1XVENaS3hCeTBMTmx3LWo5MERCREwzQ1M0SENzWmJKb19xLW9SeDB0eDhwUE95Tm9EODFyTUFidEZDM3VyZVFkaVZaWUgtQU5aRTFkUlVsQ3o0cnVuUEpqUE5jOERxY2Z1YUtlZUJSejJtRmh3LXlkVndFVDE5YzVoQ0FoYlRISk1la3JScTFR?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Two killed in Ukrainian drone attack on Russia's Bryansk region, local official says - Devdiscourse",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekVMTzBRajBvY1NfaVpKeDFyUEN0VjdFZXhGeUw2dE9aSHNvMWhOb2JoMWFLbDZTUHJrQld0RDlSX0JkUlRMejVGMEpvWVZWUVIxbF9LTk9Kcmd0SGh4NTFTRElScnJBOTNySEUzWjd6SURLRXJGcTlnMTJiQlVXUUlnYS1wZUJHc2I2RzZXZVlxQm5kbTU2ZTJ0UWdyaVpIUVlBOWtlbkthSjgyVXJPdjdrVTJkeU1OaW1vbHlhZG0wdlBmb3RjLUtYOGc1aF8wMEJFSDcwRmVROW1w0gHcAUFVX3lxTE56RUxPMFFqMG9jU19pWkp4MXJQQ3RWN0VleEZ5TDZ0T1pIc28xaE5vYmgxYUtsNlNQcmtCV3REOVJfQmRSVEx6NUYwSm9ZVlZRUjFsX0tOT0pyZ3RIaHg1MVNESVJyckE5M3JIRTNaN3pJREtFckZxOWcxMmJCVVdRSWdhLXBlQkdzYjZHNldlWXFCbmRtNTZlMnRRZ3JpWkhRWUE5a2VuS2FKODJVck92N2tVMmR5TU5pbW9seWFkbTB2UGZvdGMtS1g4ZzVoXzAwQkVINzBGZVE5bXA?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "AFRICA/EQUATORIAL GUINEA - Government says it foiled coup attempt thanks to Russian help - Agenzia Fides",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWk3TjBla3djYnlRRkt5QjJWYUxCSVktek5MdERxd3ZicVctNFJGSG5SWnVibTJhei1jRTY4TVB3XzlxekVzdlRpanZnNUNLcllXQ3d6RmJXTjdQQnZZLU5WNG8wYmZXdFFiaUJ3dFM5VHpZOW93cHVuQ0twUC00aXZfZTBaTWVPQ3FFeFRha2lKSm00WnI5MFlFVnRiQWFZaDJ3V0hRTV9VckZIX2ZEVmFJUWZlQ2ZwdVhaOFJWRQ?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Niger coup attempt: Is Russia proving better at protecting friends than fighting enemies in West Africa? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTBUd3EtZGpqQVZPUDU5LUE5eWVZZzVza2pCX08yZ1VBYS1KSHgxelFsMDUwaWZxTkdvaklYQUJ5aHRHR0J3WTVVU0FkQ1JUdVhWRnZ4WmVkeWVTc041T1lBZHlIWFo1NTRTQzlMVUNqaWJ5LXNwaTNLWktDMHRZQ1NaaVhlVTFGTmhGSXhKa0UtYVZkNGt5WFVWYVFQVUlka2Q3eGtHTTdOV2VfTm1GZ2E1LWlkc2lDYlllVV9MLWhSV21SWlVZSXRPajBKSnNJQlNVQlhzOGVKZnJoUDNnN3RETnhKRzc4R3Yw?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Russia’s Africa Corps quells Niger mutiny, underscoring Moscow’s expanding role in the Sahel - LiveNow Africa",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYTExSzZsVFpheFJaTGlQRE5uUmtwU0VGN21QMXVvMlgwU3lQVGZJSE5PbkZ2WjJyd3czbDNGMzhCN0hzTGtGNTRkR19YcWdORmVtWGFiTjdNQU96V0JUdHlma2VaYW5qYVcwem9NVlBEX3JxZWx6MmxSUmQxdEk3c20zR04ybFZJa29ZUnpkMF9rdlNRNnBGa3kzbVhEdkI3Y1VBYkNTQk11UjNySThtc1cwRExfcTdicGtyQ1hUWHMyYmxxWklzMGxVYVZ2ZlYzckdNNg?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Air Tanzania suspends Moscow flights after Volodymyr Zelensky warns Russia’s skies unsafe - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41c2lucFRNejVBYlg3azU0RmNIeFdpbEt4cHpDNnByMmRCb0xPbVYtbHpZcDYtTEg2ZVJmYnZzUlJVZVljMHhFMlhJMWxfS3dJSXhDY2VrZGdwYklJb2tNWmZqV190QUhZUkpOenRDMW54YjVwaVNJZQ?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Air Tanzania Suspends Flights to Russia Following Zelensky’s Airspace Warning - The Moscow Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzhnc3JMdDFtSVAyVFV4UXdfVl83dzZiOHZaV2hnWXFmMDFEX0RldHZZS0RaUl9DWUlfaWZXM2ZjU0psNkVlV2ZrbG05TkdUUzFqY1VrMFM4NUdNUWNVM3RNMjJib2o2UlhRTzczWDFsSUNSdWxnc1FLZldudjBmN25oa2tMZDNGNUozdVlIZHR2Z2ZGR2dOSk93YXR5a1BsRV95T3QydkM2dmprYUhKZFNtc3czdXpWQmN2d1pSVi1SU28?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        }
-      ],
-      "sourceBacked": true
-    },
-    {
-      "actor": "Markets",
-      "signal": "Markets has source-backed intelligence activity",
-      "category": "economic",
-      "categories": {
-        "economic": 1
-      },
-      "dominantTarget": "",
-      "topTargets": [],
-      "actionCount": 0,
-      "actionEvidenceCount": 0,
-      "categoryCount": 1,
-      "targetCount": 0,
-      "evidenceCount": 95,
-      "lastEvidenceTime": "Wed, 11 Mar 2026 07:00:00 GMT",
-      "intensity": 35,
-      "evidence": [
-        {
-          "title": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-          "source": "Guardian World",
-          "time": "2026-12-07T11:41:27Z"
-        },
-        {
-          "title": "Sudan finance minister accuses RSF of looting banks, gold and printing currency abroad - Sudan Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84Nm5SNmZYN2R5TDgwRHo0NThaNVl6RVltUVBWQXdPN0U5OGxUM1FXYWZySTJlakxCSm5YM0pMSnRjSlZNakcwQmJpVmFwR3Rf?oc=5",
-          "source": "Google News — Sudan Conflict",
-          "time": "2026-12-07T22:13:22Z"
-        },
-        {
-          "title": "South Korea Sets Its Sights on South America’s $3.6 Trillion Market - Businesskorea",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzSnNwVTFZSTMwdno3TlRlOTVvNl9MZzNFb2YybUdzb3AwUnNsZkRWOHJfU0x4S1JQbkNYS2hrM0JxWXNMUGpHbWhvREQwOThUOXRDZ1lSU1lwTGVpRzgxY3FSeGQtbUdUVml1cHJPVHBMcVVj?oc=5",
-          "source": "Google News — China Economy / Trade",
-          "time": "2026-12-07T16:12:00Z"
-        },
-        {
-          "title": "21 killed in South Sudan clashes - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTdDcW1UQVpXbktkUGZoN0Y2VEt0cUVBY0M3WWFBN0FRSkc1OFA5TTA1OFY5RkZoRy01ZnZQUGo4U2V5UTNIbll4Tk9jRFZwMzZDYzFGbU9yWUVPdnlSVEZIS3NRQ3FheUVzNGpsSm0wTWFxMDlIZTdYYktzLXR5NDNzcXN1STA?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "World Bank removes Zimbabwe from fragile economies list - APAnews - Agence de Presse Africaine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTmtSU0FnMGs1bV84dExVR0FRbnIwNDBRLXM2ZEhkMnpqTHl0X0RrOG9Ea3ZucTBNellEZ2dQcDBpU3o3NzBxd3BmRnVaMVNNYk5aaFdZMmR2U0xTRVBkZnB3TXh4N3JlUzZ5dUhVVTlHMWRueHUxY1hhWW41Yy1odmln?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Jailed banker Vorcaro’s web of powerful contacts puts Brazil’s top court in spotlight - Malay Mail",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3JOZEVOWTB5Z1pOQTNhd0l0dW5NLUVwQUxsZFc0aEpaSl9OZDlGc0htYVJ5QkhiQ0FNMXIwZDdEOUxfTHFRTE1kWV9OcXFKdUwxUk5Hc1BpcWdfYlNMSkNPQWVVbnNkS0tSZDBaMXJ1QkpWbE41Mkt5QjU0am56UkJNRkgzd2pETk10QVVZNU5DcW5Tbkl5T0d6eHlyRjc2dGoyNGx4b1UxZG8wa1ZjYTZrRThHcHlVSVRqS0t0QW9EZDYwY1A3NGtzLWgtckpTWWV1c2wzZFVTd9IB2gFBVV95cUxQT3JOZEVOWTB5Z1pOQTNhd0l0dW5NLUVwQUxsZFc0aEpaSl9OZDlGc0htYVJ5QkhiQ0FNMXIwZDdEOUxfTHFRTE1kWV9OcXFKdUwxUk5Hc1BpcWdfYlNMSkNPQWVVbnNkS0tSZDBaMXJ1QkpWbE41Mkt5QjU0am56UkJNRkgzd2pETk10QVVZNU5DcW5Tbkl5T0d6eHlyRjc2dGoyNGx4b1UxZG8wa1ZjYTZrRThHcHlVSVRqS0t0QW9EZDYwY1A3NGtzLWgtckpTWWV1c2wzZFVTdw?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Boosting Bhutan-Bangladesh business ties - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXMxamtwNExacHVjeEloVVFhc0JvTTZHcW4zNVBqYzA4ZFJEZ0g5QXdMZEwtVXdrM2RpcW9TdVpFanJ6R1NPQVRsM3N1bDBtUU8xYkhCMUFnSUlhYmlDWU44akhsdEd4enJOTWtmSUU3VjAwTzlUbmlzSXNjd19UejRfMGctRmxTQkdQcjFzbVU4MlJ4aERv?oc=5",
-          "source": "Google News RSS",
-          "time": ""
-        },
-        {
-          "title": "Patriot stockpiles beyond critical",
-          "url": "https://x.com/Maks_NAFO_FELLA/status/2093011920446009787?s=20",
-          "source": "Global War News Map",
-          "time": ""
-        },
-        {
-          "title": "09/04/2026 | Cancún, Quintana Roo, Mexico\n\nMore Than $1.7 Million Pesos in Foreign Currency Seized at Cancún Airport\n\nAs part of inspection and survei",
-          "url": "https://x.com/EJTO_FAM_GN/status/2096063189720924648",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "This is reportedly the face of Javier “Gringo/Güero,” described as the principal financial operator for René 00 in Sinaloa and Baja California Sur.\n\nA",
-          "url": "https://x.com/blogdelosguachs/status/2066657915537391876",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "Cártel Independiente de Sonora / Gente Nueva / Los Salazares / Los Cazadores / Los Paredes / Gente Nueva Salazar",
-          "url": "https://x.com/HEARST_BB/status/1932857074385367482",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "Memphis, TN",
-          "url": "https://www.cnn.com/2024/03/03/us/memphis-gangs-ceasefire-paul-young/index.html",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "Atlanta, GA",
-          "url": "https://www.fox5atlanta.com/news/u-s-attorney-links-atlanta-overdoses-mexican-cartel-operations",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "New York City, NY",
-          "url": "https://www.google.com/maps/d/viewer?mid=1fssgCzO1J6TnXS2SqlbutbaxbPQFo3I",
-          "source": "Cartel Intelligence Map",
-          "time": ""
-        },
-        {
-          "title": "Commentary: Does the AI panic mean it’s time to stash cash under the mattress?",
-          "url": "https://www.channelnewsasia.com/commentary/ai-cyberattack-banks-consumer-protection-6610986",
-          "source": "CNA World",
-          "time": "2026-12-07T21:59:00Z"
-        },
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "time": "2026-12-07T21:16:30Z"
-        },
-        {
-          "title": "How 23/5 stock trading could change the markets",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-          "source": "NPR News",
-          "time": "2026-12-07T21:13:50Z"
-        },
-        {
-          "title": "Trial begins for US soldier in Maduro betting scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-          "source": "Al Jazeera",
-          "time": "2026-12-07T20:00:21Z"
-        },
-        {
-          "title": "Stock trading showdown in Congress has top Republican daring Dems to stand in his way",
-          "url": "https://www.foxnews.com/politics/stock-trading-showdown-congress-top-republican-daring-dems-stand-way",
-          "source": "Fox News Politics",
-          "time": "2026-12-07T18:34:21Z"
-        },
-        {
-          "title": "Oil Jump Sends 30-Year Yields to Two-Decade High - EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
-          "source": "Google News — Global Economics",
-          "time": "2026-12-07T14:32:34Z"
+          "time": "2026-12-08T08:30:12Z"
         }
       ],
       "sourceBacked": true
@@ -633,15 +353,21 @@
       "actionEvidenceCount": 0,
       "categoryCount": 1,
       "targetCount": 0,
-      "evidenceCount": 94,
+      "evidenceCount": 96,
       "lastEvidenceTime": "Wed, 17 Dec 2025 08:00:00 GMT",
       "intensity": 35,
       "evidence": [
         {
-          "title": "MBS Promised Iran No Attacks From Saudi Soil, Then Iran Fired On Riyadh - https://houseofsaud.com/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WGMxcXFLNWQxbVQ3WHVKQUE0clBzY0xSRk82djZvaFhVWFNLeHB1cGY4MV9qc192NTJIRmRhWXdpMlQ1VEVrR0tTMVZDNEdJX3Z1eHI3VEJma2lyeVlqWk5QampUS29YRGU3Y1pB?oc=5",
-          "source": "Google News — Yemen / Red Sea",
-          "time": "2026-12-07T22:06:07Z"
+          "title": "Trump’s 51st state talk scoffed at by Canadian conservative leader pitching more oil for US",
+          "url": "https://www.foxnews.com/politics/trumps-51st-state-talk-scoffed-canadian-conservative-leader-pitching-more-oil-us",
+          "source": "Fox News Politics",
+          "time": "2026-12-07T19:35:50Z"
+        },
+        {
+          "title": "Oil Jump Sends 30-Year Yields to Two-Decade High - EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
+          "source": "Google News — Global Economics",
+          "time": "2026-12-07T14:32:34Z"
         },
         {
           "title": "Libya's NOC reports drone attack attempt at fuel depot - Pipeline and Gas Journal",
@@ -750,12 +476,286 @@
           "url": "https://x.com/KobeissiLetter/status/2094825207441633652?s=20",
           "source": "Global War News Map",
           "time": ""
+        }
+      ],
+      "sourceBacked": true
+    },
+    {
+      "actor": "Russia-Ukraine War",
+      "signal": "Russia-Ukraine War has source-backed intelligence activity",
+      "category": "military",
+      "categories": {
+        "military": 1
+      },
+      "dominantTarget": "",
+      "topTargets": [],
+      "actionCount": 0,
+      "actionEvidenceCount": 0,
+      "categoryCount": 1,
+      "targetCount": 0,
+      "evidenceCount": 95,
+      "lastEvidenceTime": "Thu, 03 Sep 2026 07:02:12 GMT",
+      "intensity": 35,
+      "evidence": [
+        {
+          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+          "source": "Al Jazeera",
+          "time": "2026-12-07T22:59:50Z"
         },
         {
-          "title": "09/01/2026 | Culiacán, Sinaloa, Mexico\n\nArmed individuals shot at Sushi Roca Navi and subsequently sprayed gasoline on the establishment in an attempt",
-          "url": "https://x.com/adiscusion/status/2094933905518600201",
+          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+          "source": "Guardian US",
+          "time": "2026-12-07T21:01:51Z"
+        },
+        {
+          "title": "Ukraine Sets New Record With Over 51,000 Verified Strikes Against Russian Troops in November - UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzFSQ1U4bmJRZW81dFc2QWhCNzVUREItZm90cVN5MlFVUU9QVUp1TFczcUNVbktxZHJ0THVrM2VxUFduMmJmQXJzQm1JQXhiQ0pMeDhCX1lGQktIQlRqc3hWb2UyR2t3d3FubmZqZmZsQmlST2d0UllPUmhWdjRuc3FmSDJLN2RpZGctbjQxOVlGcVN4TXVqZVVIcVpsandCSVlocUlKNGFtc3pkek52a2p2ZElTWmRzQm9oZmVJdnJBUXdzUzNCSmhiSm9aM0dBTTZBYQ?oc=5",
+          "source": "Google News — Ukraine War",
+          "time": "2026-12-08T09:48:12Z"
+        },
+        {
+          "title": "Ukraine Naval Drones Reshape Maritime Warfare Economics - Daily Beirut",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzhtUm1BQTZwQnJKMTlPY29pVUIwdjh3SUdCUFI5WmtLNVhTdDcwUVZENzA4NTdFc1luSWYtLUY4TTlkaU11UF9qZ3plNE5HbnFnSHhMV0JSVXF2QTR1VnlUQXpiVnJVanRCalRNOWpweVFQaWkwR3I2UmRMbi1DMHdJemxzZ3hvTldvOHZ5WDJBY1Fw?oc=5",
+          "source": "Google News — Yemen / Red Sea",
+          "time": "2026-12-08T07:07:34Z"
+        },
+        {
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "time": "2026-12-08T12:18:11Z"
+        },
+        {
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "source": "Al Jazeera",
+          "time": "2026-12-08T11:38:49Z"
+        },
+        {
+          "title": "Myanmar junta upgrades its armoured corps with new Russian tanks - Myanmar Now",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWQ0N25FNFlRQUVRRXMzSllXMmhSdmQ1YkVEQ0pMS2ZmTjVBcy1CaE5aQ1dVRXRNVFB3UUpyUlVwSmgyOWpQVGx3djhkZDNUOUhkc2NiZ1o3dmpkbFJSNVU0bVlOaUVZUGRNcVBvU1Z3WmRxNmZxMDhHTVJJUkMzYlU3YXFFYlR3RV9fWUxTM3Q2ZXV2Qks1dWlValhCdw?oc=5",
+          "source": "Google News — Myanmar Civil War",
+          "time": "2026-12-08T11:24:07Z"
+        },
+        {
+          "title": "M5.5 earthquake — 156 km E of Kuril’sk, Russia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tefx",
+          "source": "USGS Earthquakes",
+          "time": ""
+        },
+        {
+          "title": "Russia to show Africa’s most powerful military a never-before-seen weapon carried in its new flagship Su-57E export fighter - Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQTVpMXgycTRpekJoMk9XLUREWW1SWF9pTFlTa2NMQ2F0TmlKLTBIYkRvVlpzRGg3c25CUXBqM3ZfdXdHbEhGT3Vka0tMWHhtajRoYmZkcDVGc29TSnhjUFY1XzhVVGRZZWF2RVNzT3E0bHVNbjFlbDg2Zll2cm15WGZNc3FfdHJUcEN0SkZhSnZCbmZNREVKOUUxblNDU29mX1gwaVBTZUZlT0s2aGs1REN6cVVkNnltWjFyS3pCNGc0czNvZUtsMjYzNXVmUHVyVGJqNkVRX2Zxdw?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "russia Delivered Only 14 Combat Aircraft in 8 Months of 2026 While Losing 10, Export Shipments to Belarus, Algeria, Myanmar Continue Despite Production Strain - Defense Express",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY1k0NXRXM1IwS3g1V0I4dzZucU9IQzdQcGZ4TUxLa2ZTM1pTNFoySUxsV2Rzc2NhQlhmdGNZLTU3Z2tnMjZfVXppVEdfTktOUEoyZS00RkdndTBDLWpqaWRsaW1WUUhzRzRJbElBeEpEaWpYRHRQMU11cHZJMFpkRkhnclNHXzhYd2dQd0g5bHdGa1BteC1BVGNpMlF5YXpBN1NYRldEdVdkTGQyTG5qMV84cm5zV0dHNlU5UENYdzYzUFNRMWZkdy05UVNtWVk0NlAwOGJsaC00cE9uLTR6Y1EweXZCT2NrM3ZjSUdLUWVUN1pZNlB5WlA0a0NDLVA3LUdzdEF3RkZKWG1hUVYzT0ZmcTJDcGFSS1djUnlBX2VrMjg?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Russia Pitches Major Upgrade For Africa’s Most Dangerous Attack Helicopters After Combat Testing Experience - militarywatchmagazine.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkcwNGV3b1ZlZG9BdW1OOGxqbnBDSE0zWHFmaFQ4MHVuUW12dW12M0tPWDRLZ2xRT2ptak84b3pMd2ZFTzVXVE1DT2N6Vy1WeUQ5VWd4S2ZRUEtoYjR0WmlaTkhEb1VPSERKOHhES1JFNEl1UjVGWUtvWVk0c0hjMlpEekZjUVc4WFk4VUloYktnbWs?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Su-57E: Russia Will Unveil a Secret Weapon in Egypt - migflug.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUhMQlYyZ3JLTU9NM0hSTnJxc0o3QUc0VTY1aU1zWHRTcURoU3RhLTlKM25wYXRIYWE5aHktV0N3OFR6OXJOQ2Z2Ti14aG8zZHNyX0F0VkxWaHM3RnVhMVFfeHdRYTZxV0tPd0pmUFg2LVJBdzBRQk9pdXBvXzFPdFpmNldvT2M?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Ukraine Says Russian Attack On Security Service Headquarters ‘Major Escalation’ - Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnVxZDF3dDlqOHFFYVZlMHZCS0s0QnhLNmxXSlY4R3lSay1XVENaS3hCeTBMTmx3LWo5MERCREwzQ1M0SENzWmJKb19xLW9SeDB0eDhwUE95Tm9EODFyTUFidEZDM3VyZVFkaVZaWUgtQU5aRTFkUlVsQ3o0cnVuUEpqUE5jOERxY2Z1YUtlZUJSejJtRmh3LXlkVndFVDE5YzVoQ0FoYlRISk1la3JScTFR?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Two killed in Ukrainian drone attack on Russia's Bryansk region, local official says - Devdiscourse",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekVMTzBRajBvY1NfaVpKeDFyUEN0VjdFZXhGeUw2dE9aSHNvMWhOb2JoMWFLbDZTUHJrQld0RDlSX0JkUlRMejVGMEpvWVZWUVIxbF9LTk9Kcmd0SGh4NTFTRElScnJBOTNySEUzWjd6SURLRXJGcTlnMTJiQlVXUUlnYS1wZUJHc2I2RzZXZVlxQm5kbTU2ZTJ0UWdyaVpIUVlBOWtlbkthSjgyVXJPdjdrVTJkeU1OaW1vbHlhZG0wdlBmb3RjLUtYOGc1aF8wMEJFSDcwRmVROW1w0gHcAUFVX3lxTE56RUxPMFFqMG9jU19pWkp4MXJQQ3RWN0VleEZ5TDZ0T1pIc28xaE5vYmgxYUtsNlNQcmtCV3REOVJfQmRSVEx6NUYwSm9ZVlZRUjFsX0tOT0pyZ3RIaHg1MVNESVJyckE5M3JIRTNaN3pJREtFckZxOWcxMmJCVVdRSWdhLXBlQkdzYjZHNldlWXFCbmRtNTZlMnRRZ3JpWkhRWUE5a2VuS2FKODJVck92N2tVMmR5TU5pbW9seWFkbTB2UGZvdGMtS1g4ZzVoXzAwQkVINzBGZVE5bXA?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "AFRICA/EQUATORIAL GUINEA - Government says it foiled coup attempt thanks to Russian help - Agenzia Fides",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWk3TjBla3djYnlRRkt5QjJWYUxCSVktek5MdERxd3ZicVctNFJGSG5SWnVibTJhei1jRTY4TVB3XzlxekVzdlRpanZnNUNLcllXQ3d6RmJXTjdQQnZZLU5WNG8wYmZXdFFiaUJ3dFM5VHpZOW93cHVuQ0twUC00aXZfZTBaTWVPQ3FFeFRha2lKSm00WnI5MFlFVnRiQWFZaDJ3V0hRTV9VckZIX2ZEVmFJUWZlQ2ZwdVhaOFJWRQ?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Niger coup attempt: Is Russia proving better at protecting friends than fighting enemies in West Africa? - BBC",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTBUd3EtZGpqQVZPUDU5LUE5eWVZZzVza2pCX08yZ1VBYS1KSHgxelFsMDUwaWZxTkdvaklYQUJ5aHRHR0J3WTVVU0FkQ1JUdVhWRnZ4WmVkeWVTc041T1lBZHlIWFo1NTRTQzlMVUNqaWJ5LXNwaTNLWktDMHRZQ1NaaVhlVTFGTmhGSXhKa0UtYVZkNGt5WFVWYVFQVUlka2Q3eGtHTTdOV2VfTm1GZ2E1LWlkc2lDYlllVV9MLWhSV21SWlVZSXRPajBKSnNJQlNVQlhzOGVKZnJoUDNnN3RETnhKRzc4R3Yw?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Russia’s Africa Corps quells Niger mutiny, underscoring Moscow’s expanding role in the Sahel - LiveNow Africa",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYTExSzZsVFpheFJaTGlQRE5uUmtwU0VGN21QMXVvMlgwU3lQVGZJSE5PbkZ2WjJyd3czbDNGMzhCN0hzTGtGNTRkR19YcWdORmVtWGFiTjdNQU96V0JUdHlma2VaYW5qYVcwem9NVlBEX3JxZWx6MmxSUmQxdEk3c20zR04ybFZJa29ZUnpkMF9rdlNRNnBGa3kzbVhEdkI3Y1VBYkNTQk11UjNySThtc1cwRExfcTdicGtyQ1hUWHMyYmxxWklzMGxVYVZ2ZlYzckdNNg?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Air Tanzania suspends Moscow flights after Volodymyr Zelensky warns Russia’s skies unsafe - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41c2lucFRNejVBYlg3azU0RmNIeFdpbEt4cHpDNnByMmRCb0xPbVYtbHpZcDYtTEg2ZVJmYnZzUlJVZVljMHhFMlhJMWxfS3dJSXhDY2VrZGdwYklJb2tNWmZqV190QUhZUkpOenRDMW54YjVwaVNJZQ?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Air Tanzania Suspends Flights to Russia Following Zelensky’s Airspace Warning - The Moscow Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzhnc3JMdDFtSVAyVFV4UXdfVl83dzZiOHZaV2hnWXFmMDFEX0RldHZZS0RaUl9DWUlfaWZXM2ZjU0psNkVlV2ZrbG05TkdUUzFqY1VrMFM4NUdNUWNVM3RNMjJib2o2UlhRTzczWDFsSUNSdWxnc1FLZldudjBmN25oa2tMZDNGNUozdVlIZHR2Z2ZGR2dOSk93YXR5a1BsRV95T3QydkM2dmprYUhKZFNtc3czdXpWQmN2d1pSVi1SU28?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Air Tanzania becomes first airline to halt flights to Russia after Zelenskyy warning - Al Arabiya English",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTXllUHlBRm82MVF0Z0xiel95aDlidGY4aHBvRjRyYUtKcWFORGY5bFVVUi1hQkJaMS1jMFptajM0UTFTMDFtRXJ0bzFZMEtacUN6dUJCS2dzNGZ5NGRRUEZmd1RZWHRCUlBCSHFkYVhHc3RRRDBaclAwcXdLcnFxWU9EZzk1eVplZDJyc3FnWUJOdjQzN0x3bEJoWjFuWXVfVW1aeEpfY2JkUURuRVRtMm42YWVQZVNUZ2dOZlc3a2Y4aWhfUnRPUTdyNWwtMUNFMHhSTGV0MNIB1wFBVV95cUxNTXllUHlBRm82MVF0Z0xiel95aDlidGY4aHBvRjRyYUtKcWFORGY5bFVVUi1hQkJaMS1jMFptajM0UTFTMDFtRXJ0bzFZMEtacUN6dUJCS2dzNGZ5NGRRUEZmd1RZWHRCUlBCSHFkYVhHc3RRRDBaclAwcXdLcnFxWU9EZzk1eVplZDJyc3FnWUJOdjQzN0x3bEJoWjFuWXVfVW1aeEpfY2JkUURuRVRtMm42YWVQZVNUZ2dOZlc3a2Y4aWhfUnRPUTdyNWwtMUNFMHhSTGV0MA?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        }
+      ],
+      "sourceBacked": true
+    },
+    {
+      "actor": "Markets",
+      "signal": "Markets has source-backed intelligence activity",
+      "category": "economic",
+      "categories": {
+        "economic": 1
+      },
+      "dominantTarget": "",
+      "topTargets": [],
+      "actionCount": 0,
+      "actionEvidenceCount": 0,
+      "categoryCount": 1,
+      "targetCount": 0,
+      "evidenceCount": 95,
+      "lastEvidenceTime": "Wed, 11 Mar 2026 07:00:00 GMT",
+      "intensity": 35,
+      "evidence": [
+        {
+          "title": "Oil Jump Sends 30-Year Yields to Two-Decade High - EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
+          "source": "Google News — Global Economics",
+          "time": "2026-12-07T14:32:34Z"
+        },
+        {
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "time": "2026-12-07T21:16:30Z"
+        },
+        {
+          "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+          "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+          "source": "Guardian World",
+          "time": "2026-12-08T04:47:01Z"
+        },
+        {
+          "title": "21 killed in South Sudan clashes - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTdDcW1UQVpXbktkUGZoN0Y2VEt0cUVBY0M3WWFBN0FRSkc1OFA5TTA1OFY5RkZoRy01ZnZQUGo4U2V5UTNIbll4Tk9jRFZwMzZDYzFGbU9yWUVPdnlSVEZIS3NRQ3FheUVzNGpsSm0wTWFxMDlIZTdYYktzLXR5NDNzcXN1STA?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "World Bank removes Zimbabwe from fragile economies list - APAnews - Agence de Presse Africaine",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTmtSU0FnMGs1bV84dExVR0FRbnIwNDBRLXM2ZEhkMnpqTHl0X0RrOG9Ea3ZucTBNellEZ2dQcDBpU3o3NzBxd3BmRnVaMVNNYk5aaFdZMmR2U0xTRVBkZnB3TXh4N3JlUzZ5dUhVVTlHMWRueHUxY1hhWW41Yy1odmln?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Jailed banker Vorcaro’s web of powerful contacts puts Brazil’s top court in spotlight - Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3JOZEVOWTB5Z1pOQTNhd0l0dW5NLUVwQUxsZFc0aEpaSl9OZDlGc0htYVJ5QkhiQ0FNMXIwZDdEOUxfTHFRTE1kWV9OcXFKdUwxUk5Hc1BpcWdfYlNMSkNPQWVVbnNkS0tSZDBaMXJ1QkpWbE41Mkt5QjU0am56UkJNRkgzd2pETk10QVVZNU5DcW5Tbkl5T0d6eHlyRjc2dGoyNGx4b1UxZG8wa1ZjYTZrRThHcHlVSVRqS0t0QW9EZDYwY1A3NGtzLWgtckpTWWV1c2wzZFVTd9IB2gFBVV95cUxQT3JOZEVOWTB5Z1pOQTNhd0l0dW5NLUVwQUxsZFc0aEpaSl9OZDlGc0htYVJ5QkhiQ0FNMXIwZDdEOUxfTHFRTE1kWV9OcXFKdUwxUk5Hc1BpcWdfYlNMSkNPQWVVbnNkS0tSZDBaMXJ1QkpWbE41Mkt5QjU0am56UkJNRkgzd2pETk10QVVZNU5DcW5Tbkl5T0d6eHlyRjc2dGoyNGx4b1UxZG8wa1ZjYTZrRThHcHlVSVRqS0t0QW9EZDYwY1A3NGtzLWgtckpTWWV1c2wzZFVTdw?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Boosting Bhutan-Bangladesh business ties - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXMxamtwNExacHVjeEloVVFhc0JvTTZHcW4zNVBqYzA4ZFJEZ0g5QXdMZEwtVXdrM2RpcW9TdVpFanJ6R1NPQVRsM3N1bDBtUU8xYkhCMUFnSUlhYmlDWU44akhsdEd4enJOTWtmSUU3VjAwTzlUbmlzSXNjd19UejRfMGctRmxTQkdQcjFzbVU4MlJ4aERv?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Patriot stockpiles beyond critical",
+          "url": "https://x.com/Maks_NAFO_FELLA/status/2093011920446009787?s=20",
+          "source": "Global War News Map",
+          "time": ""
+        },
+        {
+          "title": "09/04/2026 | Cancún, Quintana Roo, Mexico\n\nMore Than $1.7 Million Pesos in Foreign Currency Seized at Cancún Airport\n\nAs part of inspection and survei",
+          "url": "https://x.com/EJTO_FAM_GN/status/2096063189720924648",
           "source": "Cartel Intelligence Map",
           "time": ""
+        },
+        {
+          "title": "This is reportedly the face of Javier “Gringo/Güero,” described as the principal financial operator for René 00 in Sinaloa and Baja California Sur.\n\nA",
+          "url": "https://x.com/blogdelosguachs/status/2066657915537391876",
+          "source": "Cartel Intelligence Map",
+          "time": ""
+        },
+        {
+          "title": "Cártel Independiente de Sonora / Gente Nueva / Los Salazares / Los Cazadores / Los Paredes / Gente Nueva Salazar",
+          "url": "https://x.com/HEARST_BB/status/1932857074385367482",
+          "source": "Cartel Intelligence Map",
+          "time": ""
+        },
+        {
+          "title": "Memphis, TN",
+          "url": "https://www.cnn.com/2024/03/03/us/memphis-gangs-ceasefire-paul-young/index.html",
+          "source": "Cartel Intelligence Map",
+          "time": ""
+        },
+        {
+          "title": "Atlanta, GA",
+          "url": "https://www.fox5atlanta.com/news/u-s-attorney-links-atlanta-overdoses-mexican-cartel-operations",
+          "source": "Cartel Intelligence Map",
+          "time": ""
+        },
+        {
+          "title": "New York City, NY",
+          "url": "https://www.google.com/maps/d/viewer?mid=1fssgCzO1J6TnXS2SqlbutbaxbPQFo3I",
+          "source": "Cartel Intelligence Map",
+          "time": ""
+        },
+        {
+          "title": "AI’s cryptography breakthroughs present a danger – and an opportunity | Bruce Schneier",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
+          "source": "Guardian US",
+          "time": "2026-12-08T12:00:39Z"
+        },
+        {
+          "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+          "source": "Guardian World",
+          "time": "2026-12-08T11:42:01Z"
+        },
+        {
+          "title": "ECB to intervene in French bond market only in case of panic: Lane - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaUFSWTRTbFRvUFZGOFJiTnphXzhqVEZlX09XWnliSlBGOVAyOGEzRWRVRlZ1TDF6RjVjb2hIejgxd2dOY1BzUm1zYnlqeXlKeDE4YUdteml2dGtPQ1dXalAtaWVCT1RoNjlHYWdTeFptWVFENU55amY1SGlWd2ZkMHBrT29Tbm84dW1HSEIyelNNSUVTaFFacEVWV2JGTExpX05DTFlnZVgwcW9fQUdsOGRxR09yZFJzSTR0UGE3RDFCRWQ1SEcwdmNGZl9PWmYyNHdmQnFTb1dnNXR1NWM3ckZtN1U2Z9IB3wFBVV95cUxNZHNZcl9ES2p2LTdpZWh1T0o3dzhwX3dRbWlucExwMjEtZ0Vmb3UxM3l0SVF5UnJmNERITTFyOFlqS05lV2hWSkQwX2lNT2dGeko1TEc5cWZxSm80aXhETUl3SFFDUGFtUUl6ZXozVGlSWUZJZDFkSGVUWmRDdlB6c1NzeGRMTmxuNnBtenRsdDAyZDF0dUtjNm5LNktjdzV3Uk1OMTlWekU0Y19RX0xoSTJRS0J0QUlIWHkteV9LbF80ZE5uZFM5b1hsUTEzRFZCeDJsWHllbEt1Ri03VklR?oc=5",
+          "source": "Google News — Global Economics",
+          "time": "2026-12-08T10:30:37Z"
+        },
+        {
+          "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "source": "Guardian World",
+          "time": "2026-12-08T09:26:48Z"
+        },
+        {
+          "title": "Wall Street extends trading hours in appeal to international investors",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+          "source": "Al Jazeera",
+          "time": "2026-12-08T09:19:49Z"
+        },
+        {
+          "title": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay - Investment Week",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+          "source": "Google News — Global Economics",
+          "time": "2026-12-08T08:12:12Z"
         }
       ],
       "sourceBacked": true
@@ -773,33 +773,45 @@
       "actionEvidenceCount": 0,
       "categoryCount": 1,
       "targetCount": 0,
-      "evidenceCount": 93,
+      "evidenceCount": 94,
       "lastEvidenceTime": "Tue, 24 Dec 2024 08:00:00 GMT",
       "intensity": 35,
       "evidence": [
         {
-          "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-          "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
           "source": "Al Jazeera",
-          "time": "2026-12-07T11:02:46Z"
+          "time": "2026-12-07T22:59:50Z"
         },
         {
-          "title": "Russia weakest it's been for years and Ukraine is taking initiative, says Zelensky at Crimea summit - Forces News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjVtR2FHejZnRUNmZk1ZUE1hQ2E4US1BME50bVAyV1c4eWhQeDhaZjd0S1dyMGxTNFc5Q2ZTYUpJQ3lHenJGa3VkTlE1N2hwdGtBVTZ5c0liTkxxWW04M0JESTZwZEpvbGY2LWkydFowWnRoVWlBaW93bjFNMU1PTEpKOV9mczY1dDY2bjcwdl9EUEZlZU95bUs5R2JaSVdsbDVXMnEzb09ZbjN1ejVHVHJ5a1duNmhobnR5T2lQMA?oc=5",
+          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+          "source": "Guardian US",
+          "time": "2026-12-07T21:01:51Z"
+        },
+        {
+          "title": "Ukraine Sets New Record With Over 51,000 Verified Strikes Against Russian Troops in November - UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzFSQ1U4bmJRZW81dFc2QWhCNzVUREItZm90cVN5MlFVUU9QVUp1TFczcUNVbktxZHJ0THVrM2VxUFduMmJmQXJzQm1JQXhiQ0pMeDhCX1lGQktIQlRqc3hWb2UyR2t3d3FubmZqZmZsQmlST2d0UllPUmhWdjRuc3FmSDJLN2RpZGctbjQxOVlGcVN4TXVqZVVIcVpsandCSVlocUlKNGFtc3pkek52a2p2ZElTWmRzQm9oZmVJdnJBUXdzUzNCSmhiSm9aM0dBTTZBYQ?oc=5",
           "source": "Google News — Ukraine War",
-          "time": "2026-12-07T14:03:53Z"
+          "time": "2026-12-08T09:48:12Z"
         },
         {
-          "title": "Ukraine strikes Russian Buk-M3 air defense system, drone infrastructure in occupied territories, General Staff says - The Kyiv Independent",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVMyOU1vWVNzelJxekJuX2VjQ3dUcC1wczZOWFNZNWdBcE5QVWI2U2pQaF94WmU4RVd6MEVGRVFhNTItRnBqV29nRU5UQUY5NTBYWDBHd2tXTUJkU2d6TWszdzZLZl9PeHl6Q21Ubk04UExUY1B3UTRYODVsejJRM1p1bEVfV28xZXJodGJGRjJqbjFDbDRkVmJjV2d1TzRfT3hCaTgxT1JJNWFKRXh6SDB6Q3ZtaTZWNjlvdXlXb3piTlhIWG9WZWpRMHhrdktVdTBoRkVrMU1sQQ?oc=5",
-          "source": "Google News — Ukraine War",
-          "time": "2026-12-07T13:39:52Z"
+          "title": "Ukraine Naval Drones Reshape Maritime Warfare Economics - Daily Beirut",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzhtUm1BQTZwQnJKMTlPY29pVUIwdjh3SUdCUFI5WmtLNVhTdDcwUVZENzA4NTdFc1luSWYtLUY4TTlkaU11UF9qZ3plNE5HbnFnSHhMV0JSVXF2QTR1VnlUQXpiVnJVanRCalRNOWpweVFQaWkwR3I2UmRMbi1DMHdJemxzZ3hvTldvOHZ5WDJBY1Fw?oc=5",
+          "source": "Google News — Yemen / Red Sea",
+          "time": "2026-12-08T07:07:34Z"
         },
         {
-          "title": "From Black Sea to First Island Chain: Ukraine’s Drones in Indo-Pacific Deterrence - Global Security Review",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDN1a1pZYWFnSTNOYlQ3LVFVd0EzdWdsVFl5aUlpTUdNNXlvb0t0cjRIeHVSVnFwZ1VKbGZPclFiQmRYWjZmRkRmX1hFTWdlTVphOXpXWDJPTy15cmN6RWU2SWJ4S0NDN0hSR2RvZHotZWNsdFJmRnF5S3I4Q2xHVUozSElybGtIRmRxVlByQ1FtVUlKQkotank3MDduWGg5a1ZlSlFJT1J1NW1qQ0xDVWJmUQ?oc=5",
-          "source": "Google News — China Security / PLA",
-          "time": "2026-12-07T13:12:25Z"
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "time": "2026-12-08T12:18:11Z"
+        },
+        {
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "source": "Al Jazeera",
+          "time": "2026-12-08T11:38:49Z"
         },
         {
           "title": "Ukraine Says Russian Attack On Security Service Headquarters ‘Major Escalation’ - Ommcom News",
@@ -856,46 +868,34 @@
           "time": "2026-07-06 00:00:00.000"
         },
         {
-          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+          "title": "Xi Jinping tells Polish PM that China-Europe differences are 'temporary'",
+          "url": "https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871",
+          "source": "CNA World",
+          "time": "2026-12-08T11:47:00Z"
+        },
+        {
+          "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
           "source": "Al Jazeera",
-          "time": "2026-12-07T22:59:50Z"
+          "time": "2026-12-08T11:13:54Z"
         },
         {
-          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
-          "source": "Google News — U.S. Politics",
-          "time": "2026-12-07T22:59:26Z"
-        },
-        {
-          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-          "source": "Guardian US",
-          "time": "2026-12-07T21:01:51Z"
-        },
-        {
-          "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+          "title": "Trump says no aid for Ukraine if Congress fails to pass spending bill - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTThpU1ZpOHNULWhUUUktckI4d2VMR3lNVC1FaWRvR0ExRVNoZW1xVWV4MFRpOGwtUzBsbkZOWHFOa2VOX2FNWm15NmNBcENYMmplS0dxSDBMNURIWkc2RWMtY0xkbUZyOHBmWUFHUzUyaVFhQmF5bDRMcjVEVmwyTVJ1czVyRHU5SU5mZUprVFR3bWlMa19WUk5XSmFKYmNuMWV1MVoyNmVkbTQ?oc=5",
           "source": "Google News — CNN Politics",
-          "time": "2026-12-07T19:34:34Z"
+          "time": "2026-12-08T09:40:50Z"
         },
         {
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-          "source": "Guardian World",
-          "time": "2026-12-07T19:16:38Z"
+          "title": "'A bad sign': US envoys head to Kyiv after three-hour talks with Putin",
+          "url": "https://www.france24.com/en/a-bad-sign-us-envoys-head-to-kyiv-after-three-hour-talks-with-putin",
+          "source": "France 24",
+          "time": "2026-09-06T06:18:30+00:00"
         },
         {
-          "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
-          "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
-          "source": "Fox News Politics",
-          "time": "2026-12-07T19:08:47Z"
-        },
-        {
-          "title": "‘They will lose’: Ukraine’s top commander Drapatyi outlines his vision for victory over Russia - The New Voice of Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXMyZHZKYXVLaXJWVGUzMXF3MzJpMVpZeU1ZeXdnSmpJSjhqZ1JZSTV6bGhJQm8tN2psQ19kZXhKX1Q1TUY4VFd0S0RubE5RSGd0eG15czgtdG9VcldhY2Q0R0FHV2oxVlhqeUNkNFA4VjhWUzNXZ1VfS3E2cm1ocXBlWG00SUpHMnZhTkc0cEF6Y0gwUkRNNVNZcnhqRUQ1d1QwUi1adEI4aTFmU3FLYWt6ZW55eFFBVG9Fa0pvX0JuVXA2NTdOOEt1QU5EQdIBygFBVV95cUxOQzFQU0FXdUNjMWVoNWpwOTVxaktxd195MjJfWjR1U0xDZWVGU3NvUGZQSUcwREZFTFBwVFZiQjA1ejJVZlpjYmt2eTdRM29TZ1FMU0kwY1pESF9mTm11YmphQVFJX2d5eWotSnlNdERnWkJ0c0MzREUwQTZCZm0xRlR5OHEzSmxEUDlMQnNKY2dFcWRtR2hIVDQ0c281OVFEaDYtdGhXekIyemNYZm9uTTFneWhtWV82Zmt3SHAtc0xqRTlOY1pDeEJB?oc=5",
-          "source": "Google News — Ukraine War",
-          "time": "2026-12-07T14:32:00Z"
+          "title": "Hungarian election could have implications for EU, US, Russia, and Ukraine - Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLWtKMU9LMzN4aG5FcEhfdG9Vbm9BNnREd20wWEQ3eC0waENOTDhROC04c3ZoZHB1TWptbV9lcENEOGdmbnJHZkRiNHM0Y0I4Mlo0dm1FRHE4MEJRcmI5UzF4bUZwTThFYjRVLWw0MHhVOHlRMFBsazZhc1JLeFdFR3lFVXN4UXNreGJhS3pzTzdqTXJLbnM0enVTZGpyVUlCOUg1XzJXUFJ5UmtBYTB3SGFQWTF1X25SVTNhWlZnUWU?oc=5",
+          "source": "Atlantic Council",
+          "time": "Tue, 07 Apr 2026 07:00:00 GMT"
         }
       ],
       "sourceBacked": true
@@ -913,28 +913,10 @@
       "actionEvidenceCount": 0,
       "categoryCount": 1,
       "targetCount": 0,
-      "evidenceCount": 92,
+      "evidenceCount": 93,
       "lastEvidenceTime": "Wed, 03 Jun 2026 07:00:00 GMT",
       "intensity": 35,
       "evidence": [
-        {
-          "title": "Does the US have an exit strategy for the Iran war?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-          "source": "Al Jazeera",
-          "time": "2026-12-07T11:29:04Z"
-        },
-        {
-          "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "source": "Guardian World",
-          "time": "2026-12-07T11:40:55Z"
-        },
-        {
-          "title": "MBS Promised Iran No Attacks From Saudi Soil, Then Iran Fired On Riyadh - https://houseofsaud.com/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WGMxcXFLNWQxbVQ3WHVKQUE0clBzY0xSRk82djZvaFhVWFNLeHB1cGY4MV9qc192NTJIRmRhWXdpMlQ1VEVrR0tTMVZDNEdJX3Z1eHI3VEJma2lyeVlqWk5QampUS29YRGU3Y1pB?oc=5",
-          "source": "Google News — Yemen / Red Sea",
-          "time": "2026-12-07T22:06:07Z"
-        },
         {
           "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
@@ -942,16 +924,16 @@
           "time": "2026-12-08T00:00:00Z"
         },
         {
-          "title": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war",
-          "url": "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html",
-          "source": "Stars and Stripes",
-          "time": "2026-12-07T15:39:37Z"
+          "title": "“THEY WANT TO MAKE A DEAL” - Trump Hopes Iran War Nearing End as Houthi-Saudi Fighting Escalates - EnergyNow",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUFqM0lQVVg2UFNTd1RVVTJ5bEhyWE5PRjR2eFpfSzVtU0dvWTMzT0F3V2EySkpWR25mQ2cxbmk4V184SDBjcHBrMHpsbS1jVlgwWmF1RTk4Xy1NeS02b0pnOVBQSi01S2VSc1VFbHZQVVNfYi1pVFBBalFsdkFqdDRtM3lWc2xYczd5QWxHNHNZb0VFNnByZmNBem5vWXFmc1hEdk83aDVIa2dqeHN4c2pvY0pHa3RkRjh2NXhyWQ?oc=5",
+          "source": "Google News — Yemen / Red Sea",
+          "time": "2026-12-08T09:58:55Z"
         },
         {
-          "title": "Vance Acknowledges ‘Acceleration’ of US War With Iran Over Strait of Hormuz - Antiwar.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHhORkJqUGRHaDJDeGx3YlZpZW5kbVd4QU5LblRWMEMzZVpVd2tiOVJSWnU5LThHSnJCOVZHV1Ftdm15cUZ1NDVoU1pqdllBSGhYTWFaODh3Z2p5R3lvUHA2bThIQzNwMzFZa0hGMm4za0NVTFNzRGJ5a242WWg1am9nUV9LYXY0OTkxVEwyR1NVUzItTUJyX29qclBxaDBuLVVhZTFERkFfLVZUbEMw?oc=5",
+          "title": "War in the Middle East. Doha accuses Iran of attacking a ship. Israel: Rabbi Lando gives the go-ahead for an agreement with Eisenkot - Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRFhXczNPd1RjYjY1MTQwNHBmQXJJWEZuTnJ6eVA5bFVTMEo2TTR5ZE01X0xTMVZLdzQ4eXRUdmpjTGg2RTlsd2ZkYVl1czZaUUFVb3l2NzRMTzhmQmhKQmIxc081Mm8xMlFuMHlONlR3YkRSeGluZXMtYmZickdpNTA1aGg5VHl5WXViTVF6NDl1eUc2WVNJdHJjTENkNXRuV3FDQQ?oc=5",
           "source": "Google News — Iran Israel",
-          "time": "2026-12-07T21:02:00Z"
+          "time": "2026-12-08T12:26:23Z"
         },
         {
           "title": "Oil prices set for 8 per cent weekly gain on fresh US-Iran hostilities - The Eastleigh Voice",
@@ -1036,6 +1018,24 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcjdNWU5YV2F0bXhjQjE0SGU3bGtNQWdabGlJY01DY1hBM2xIMU5CVHV2djdBOE1vM1oxbHB2eENCdHdOUDJjcGJCODMyQ3pyLW5mWWJoNTBKZlk5SVpKaGtQTTJhNnl5SFk2eEh2cFJDQnNnMFk5OVlUWmRnYzZNRlZEMVk2QmJrMTlmbWZmcFlrMnpZWUNlNzVTeUprbWcweFpKeG5UOWlxSW5FRkE5M3RtU0ZCNkVBdElPYnRoQVFvRDBUeWFDY3BKMNIBywFBVV95cUxNcjdNWU5YV2F0bXhjQjE0SGU3bGtNQWdabGlJY01DY1hBM2xIMU5CVHV2djdBOE1vM1oxbHB2eENCdHdOUDJjcGJCODMyQ3pyLW5mWWJoNTBKZlk5SVpKaGtQTTJhNnl5SFk2eEh2cFJDQnNnMFk5OVlUWmRnYzZNRlZEMVk2QmJrMTlmbWZmcFlrMnpZWUNlNzVTeUprbWcweFpKeG5UOWlxSW5FRkE5M3RtU0ZCNkVBdElPYnRoQVFvRDBUeWFDY3BKMA?oc=5",
           "source": "Google News RSS",
           "time": ""
+        },
+        {
+          "title": "The Latest: Trump turns to a dual economic and military approach in latest attempt to squeeze Iran - RochesterFirst",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2c4Y2t3dXQxU1UwaERIMElYUWU1cE1YWUlKR2hXOVdqSDZxa29pQ0FYODNuQVVxQ3RmRzdVZVBkNXVOVXVVT1BQMHJOell3ei1kaGxOaVFmTUxQYmh2bGVRZ1YyZ3VNaEt6S2FyR0F1VVhycVBlYklFbDdueXJacjZHUl8xc0wzMFo3NVEzaDZXMFFwcnkzYUdWOUdKWFdsRkg4eFFMWEsxX0hTRlhaUHVDcnh0ZFlPcHdIRWktOEQ2Yy1YcU1ueGJfT3Q4Und0RWZDeVAxYkjSAdgBQVVfeXFMTW9nOGNrd3V0MVNVMGhESDBJWFFlNXBNWFlJSkdoVzlXakg2cWtvaUNBWDgzbkFVcUN0Zkc3VWVQZDV1TlV1VU9QUDByTnpZd3otZGhsTmlRZk1MUGJodmxlUWdWMmd1TWhLekthckdBdVVYcnFQZWJJRWw3bnlyWnI2R1JfMXNMMzBaNzVRM2g2VzBRcHJ5M2FHVjlHSlhXbEZIOHhRTFhLMV9IU0ZYWlB1Q3J4dGRZT3B3SEVpLThENmMtWHFNbnhiX090OFJ3dEVmQ3lQMWJI?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "US 'administered' polygraphs to military officers for Iran war leaks - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDVZOUVlMUl0Y3FTc1Y1empmM29pVk0tNHozS1AwTWdOR0J2MF9uQm4xTDc5WEpQSGpKUlhZSXpGRGlDTFZ6eHktQ2c2S2NZTXRCTURsa2pmbUU0REV5ODloNzhMVmZadklrNWJXb1RpYUpBX3hLb3I2cEd2NWlXcU12cXpaTEJ6Vm0tbjBwRVBhT29NSHZwenhWcjRjZzJzNW03dHpSYVhSeDRl?oc=5",
+          "source": "Google News RSS",
+          "time": ""
+        },
+        {
+          "title": "Trump backs VP Vances Iran conflict not a war remark, calls it small potatoes - The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXVtUHNPck1CbU9JZGthWk9yRUthUjBFT29MREJsVzBNLWZMZnUtVW92Ql9sUURxT29XMl8tWlFvRFh3Q3dmMVluMFctSTJkZVRueVFnaUxoS3FNTHV6bmlmekVBeFl2U1RzSEZxeTdiSW5RZ2I3YjFaR291dUhoeDlCOFNsVWp0R2I4UXNOU3NmSnl4SGxUaFlzQ0Zfckl2ZHNhVUpDaUtNZXBaT2NrbUxQZmNmUWdrbGdzZE91ZVk2bDJwbDgxY2s1ZlFTZW85VDNNQVVhYVXSAdgBQVVfeXFMUHl1bVBzT3JNQm1PSWRrYVpPckVLYVIwRU9vTERCbFcwTS1mTGZ1LVVvdkJfbFFEcU9vVzJfLVpRb0RYd0N3ZjFZbjBXLUkyZGVUbnlRZ2lMaEtxTUx1em5pZnpFQXhZdlNUc0hGcXk3YkluUWdiN2IxWkdvdXVIaHg5QjhTbFVqdEdiOFFzTlNzZkp5eEhsVGhZc0NGX3JJdmRzYVVKQ2lLTWVwWk9ja21MUGZjZlFna2xnc2RPdWVZNmwycGw4MWNrNWZRU2VvOVQzTUFVYWFV?oc=5",
+          "source": "Google News RSS",
+          "time": ""
         }
       ],
       "sourceBacked": true
@@ -1058,46 +1058,28 @@
       "intensity": 35,
       "evidence": [
         {
-          "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-          "source": "Guardian World",
-          "time": "2026-12-07T11:57:19Z"
-        },
-        {
-          "title": "RAF Typhoon Pilot Destroys Houthi Drone That Was Flying Straight at HMS Prince of Wales - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWFDWkxETTdveThGOXc4M1hlejVUa3dYZ21JRmVFYnk2S2FCS19iRzVCWTZidnJtYzNmSHJTMmthdVdWZTBna1Q0eVRxT2E2ZXd1NWRqaEhSNThvYk53T0xrRE93OXhJRDQzamNDZGVITW5SbDNwYy1fRkxYN1U0VnhjUWJHX1dOQWNBSm12dHU0UHJ6Tk9mQzVWNjZscEwyUGlFOEEzN1ZSdmo5al9DUnlub2hUSnBBM21EUW1R?oc=5",
+          "title": "Explosion in Saudi Arabia's capital; Houthi missile intercepted. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHVMWWVoWW1HS1JmSG5xbUlYZWRiR1dJMlNNRzl1U2swR3c1MXAtRHV4R3VDREFJQjRDRkt0M01TUHprRVIxTmR4NlRLSUthVFc0YnpzOFlxSUlBWjRIMlVCc3JtV1Byb1pIcnEwSGViajZZLU1mQURFblZteU1mdUlhamtUd003RzFz?oc=5",
           "source": "Google News — Yemen / Red Sea",
-          "time": "2026-12-07T13:41:50Z"
+          "time": "2026-12-08T05:24:44Z"
         },
         {
-          "title": "Yemen's Houthis fire ballistic missile toward Riyadh - A News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWV3Mk1ER1FmUGxhT3VMSVYxUUdjbjRINGVkU09ORm94ejNqVkI5M0haUDB1VkJicnNJMklHZ0VQWERjQ3Jwc3BCNjRQWnJIS256MlJ0QmM4ZWxiUWRfbS1fekVocEtHQ3ZOdjhNSFJzQzBERTQzcXRsa3lkYWlUbllZemZpWmR2bHJycUJFNTFmR0N0eTlaajVB?oc=5",
+          "title": "RAF shot down drone near British aircraft carrier in Red Sea, documentary reveals - World Israel News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDNCUlV6OFNqU3FERzYydUVmazdsazlHczVoOG9UM2l1SzRqT3d0VndqTlo1M3UtdDZNU1ZCS3dJODdVVnBKelFyTEFnNjItZlpHMExkcTdaaVNXd055SGE3RUhaRXFodDR3RjhXTkw3QjN3SjlGWUxON2g0dHl4cEFQWTdXTGM2cFR4ay1GbHA2YWJfeVJVZlFSVTF4czRtRnZaQ3dzNHNzR1VOaEFJX2VPd9IBswFBVV95cUxQUDNCUlV6OFNqU3FERzYydUVmazdsazlHczVoOG9UM2l1SzRqT3d0VndqTlo1M3UtdDZNU1ZCS3dJODdVVnBKelFyTEFnNjItZlpHMExkcTdaaVNXd055SGE3RUhaRXFodDR3RjhXTkw3QjN3SjlGWUxON2g0dHl4cEFQWTdXTGM2cFR4ay1GbHA2YWJfeVJVZlFSVTF4czRtRnZaQ3dzNHNzR1VOaEFJX2VPdw?oc=5",
+          "source": "Google News — Yemen / Red Sea",
+          "time": "2026-12-08T10:20:01Z"
+        },
+        {
+          "title": "“THEY WANT TO MAKE A DEAL” - Trump Hopes Iran War Nearing End as Houthi-Saudi Fighting Escalates - EnergyNow",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUFqM0lQVVg2UFNTd1RVVTJ5bEhyWE5PRjR2eFpfSzVtU0dvWTMzT0F3V2EySkpWR25mQ2cxbmk4V184SDBjcHBrMHpsbS1jVlgwWmF1RTk4Xy1NeS02b0pnOVBQSi01S2VSc1VFbHZQVVNfYi1pVFBBalFsdkFqdDRtM3lWc2xYczd5QWxHNHNZb0VFNnByZmNBem5vWXFmc1hEdk83aDVIa2dqeHN4c2pvY0pHa3RkRjh2NXhyWQ?oc=5",
+          "source": "Google News — Yemen / Red Sea",
+          "time": "2026-12-08T09:58:55Z"
+        },
+        {
+          "title": "Day 284 | Middle East tensions escalate as missile intercepted over Riyadh, tanker hit in Hormuz - Roya News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzBqeFBoajFvMERpQktKSzh4TXBjcEdsOVltdVBTTzc4dnU2Z0k3WEFOaDlFTG41SGdJaWN6cllkV2xIY1YzSlV4cDRsS1k5U0d1QXhfaU5jaUdtdTdobFF5N1JvcFN3THl2UDlnS24wQWtzMUFNY1dHN25LNmlhUC1YV0NIRmhTYnJnSERoc0Eyel9lSVZZd2taNGRiejBTSzE1QUxEb0QyeGtNbEZzXzZxMmNfd04xLXE5QTE5YVFmaDZJVmtuVDI5TVdhZm8?oc=5",
           "source": "Google News — Iran Israel",
-          "time": "2026-12-07T13:29:23Z"
-        },
-        {
-          "title": "Portuguese man held without charge in Saudi prison under Houthi rocket threat - Middle East Eye",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1J3RTg4VnE1UW53TGdXalVHMlNmUTJwVWFFWHRobUlxSWNsejhIN05IMUxNSmRvNXdMYkJpNFdhT0ZKemE4OFdLeGRxVWh1SjFPSHNicnlkNXN6UzdZMVVaMkxncnNqclUxakw1T3pqaFZEcUh1NENhUjZnWm0xU1U5UmJpaUZRUG84N2ZJVV91XzMtWVVBcFhndHNlRG5EYXFGbUVla2xzWTlIY1FYNkdnLS1mdw?oc=5",
-          "source": "Google News — Iran Israel",
-          "time": "2026-12-07T15:42:00Z"
-        },
-        {
-          "title": "Houthis strike Riyadh's Al Faisaliah Tower - https://dailyasianage.com/",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnA2LTF2LUlzdlN6Q3k2VTc5U1FYQXF6bmd3U19tTS1IZjBnZkljWTg0a0lLWC1XR3lNa3hXUzc5VnotaU0yQ19iZFE4bGNUMS1iWVRUampxMmkzNlRVVG5WUzhjZDY1eGF1T04waUg1SEtnby0tdHc5WkdOR2FFYmtGWG5pZw?oc=5",
-          "source": "Google News — Iran Israel",
-          "time": "2026-12-08T00:01:08Z"
-        },
-        {
-          "title": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war",
-          "url": "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html",
-          "source": "Stars and Stripes",
-          "time": "2026-12-07T15:39:37Z"
-        },
-        {
-          "title": "Vance Acknowledges ‘Acceleration’ of US War With Iran Over Strait of Hormuz - Antiwar.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHhORkJqUGRHaDJDeGx3YlZpZW5kbVd4QU5LblRWMEMzZVpVd2tiOVJSWnU5LThHSnJCOVZHV1Ftdm15cUZ1NDVoU1pqdllBSGhYTWFaODh3Z2p5R3lvUHA2bThIQzNwMzFZa0hGMm4za0NVTFNzRGJ5a242WWg1am9nUV9LYXY0OTkxVEwyR1NVUzItTUJyX29qclBxaDBuLVVhZTFERkFfLVZUbEMw?oc=5",
-          "source": "Google News — Iran Israel",
-          "time": "2026-12-07T21:02:00Z"
+          "time": "2026-12-08T10:16:20Z"
         },
         {
           "title": "From the Nile to the Red Sea, can Egypt and Ethiopia ever agree? - The New Arab",
@@ -1175,6 +1157,24 @@
           "title": "2 tankers hit in Hormuz",
           "url": "https://x.com/DeItaone/status/2094737751912386905?s=20",
           "source": "Global War News Map",
+          "time": ""
+        },
+        {
+          "title": "CFR: Conflict in Yemen and the Red Sea",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen",
+          "source": "Council on Foreign Relations — Global Conflict Tracker",
+          "time": ""
+        },
+        {
+          "title": "Suez Canal",
+          "url": "https://www.suezcanal.gov.eg/",
+          "source": "Guerilla Map Strategic Reference",
+          "time": ""
+        },
+        {
+          "title": "Strait of Hormuz",
+          "url": "https://www.eia.gov/international/analysis/regions-of-interest/World",
+          "source": "Guerilla Map Strategic Reference",
           "time": ""
         }
       ],
