@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:11:50.639887Z",
+  "updatedAt": "2026-12-08T01:55:25.005758Z",
   "availableSamples": 288,
-  "availableHours": 1908.8,
+  "availableHours": 1920.6,
   "series": [
-    {
-      "updatedAt": "2026-09-26T17:29:40.838907Z",
-      "tension": 38,
-      "delta": 0.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-09-26T20:04:44.960317Z",
       "tension": 39,
@@ -1443,6 +1437,12 @@
       "tension": 40,
       "delta": 2.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-08T01:55:25.005758Z",
+      "tension": 38,
+      "delta": -2.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
@@ -1451,28 +1451,34 @@
       "reason": "Only 1 samples in requested window"
     },
     "24h": {
-      "available": false,
-      "reason": "Only 1 samples in requested window"
+      "available": true,
+      "samples": 2,
+      "start": "2026-12-07T12:11:50.639887Z",
+      "end": "2026-12-08T01:55:25.005758Z",
+      "startTension": 40,
+      "endTension": 38,
+      "delta": -2.0,
+      "trend": "DOWN"
     },
     "7d": {
       "available": true,
       "samples": 10,
-      "start": "2026-11-30T12:56:56.539229Z",
-      "end": "2026-12-07T12:11:50.639887Z",
+      "start": "2026-12-01T03:22:51.503869Z",
+      "end": "2026-12-08T01:55:25.005758Z",
       "startTension": 37,
-      "endTension": 40,
-      "delta": 3.0,
-      "trend": "UP"
+      "endTension": 38,
+      "delta": 1.0,
+      "trend": "STABLE"
     },
     "30d": {
       "available": true,
-      "samples": 88,
-      "start": "2026-11-07T13:24:51.777903Z",
-      "end": "2026-12-07T12:11:50.639887Z",
+      "samples": 85,
+      "start": "2026-11-08T06:52:02.823490Z",
+      "end": "2026-12-08T01:55:25.005758Z",
       "startTension": 38,
-      "endTension": 40,
-      "delta": 2.0,
-      "trend": "UP"
+      "endTension": 38,
+      "delta": 0.0,
+      "trend": "STABLE"
     }
   }
 }
