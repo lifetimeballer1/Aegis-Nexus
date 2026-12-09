@@ -1,376 +1,106 @@
 {
-  "updatedAt": "2026-12-09T08:00:43.961219Z",
+  "updatedAt": "2026-12-09T23:08:06.568713Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
     {
-      "id": "14561a92d760b826",
-      "title": "Green forest fire notification in South Sudan",
+      "id": "0e155431996e502b",
+      "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
       "category": "general",
-      "confidence": "low",
-      "reportCount": 4,
-      "sourceCount": 1,
+      "confidence": "high",
+      "reportCount": 3,
+      "sourceCount": 3,
       "sources": [
-        "gdacs.org"
+        "channelnewsasia.com",
+        "foxnews.com",
+        "bbc.co.uk"
       ],
       "anchors": [
-        "sudan"
+        "uk",
+        "ukraine"
       ],
-      "firstSeen": "2026-12-08T20:08:20Z",
-      "lastSeen": "2026-12-08T20:22:51Z",
+      "firstSeen": "2026-12-09T19:25:51Z",
+      "lastSeen": "2026-12-09T21:30:00Z",
       "urls": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034320",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034319",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317"
+        "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+        "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+        "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
       ],
       "reports": [
         {
-          "id": "03556be4d0dd",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034320",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034320",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in South Sudan",
-          "summary": "On 03/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "summary_snippet": "On 03/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034320",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034320",
-          "time": "2026-12-08T20:22:51Z",
-          "published_date": "2026-12-08T20:22:51Z",
-          "publishedDate": "2026-12-08T20:22:51Z",
+          "id": "72b13bac3a34",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
+          "summary": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
+          "summary_snippet": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
+          "source": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+          "url": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+          "time": "2026-12-09T21:30:00Z",
+          "published_date": "2026-12-09T21:30:00Z",
+          "publishedDate": "2026-12-09T21:30:00Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "9ebca33ef9fe",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034319",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034319",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in South Sudan",
-          "summary": "On 04/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "summary_snippet": "On 04/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034319",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034319",
-          "time": "2026-12-08T20:15:48Z",
-          "published_date": "2026-12-08T20:15:48Z",
-          "publishedDate": "2026-12-08T20:15:48Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "dbda8d8ec696",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in South Sudan",
-          "summary": "On 05/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "summary_snippet": "On 05/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312",
-          "time": "2026-12-08T20:09:38Z",
-          "published_date": "2026-12-08T20:09:38Z",
-          "publishedDate": "2026-12-08T20:09:38Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "7e5d4ff8ada0",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in South Sudan",
-          "summary": "On 05/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "summary_snippet": "On 05/12/2026, a forest fire started in South Sudan, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317",
-          "time": "2026-12-08T20:08:20Z",
-          "published_date": "2026-12-08T20:08:20Z",
-          "publishedDate": "2026-12-08T20:08:20Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a7e75d52a844bcd7",
-      "title": "US seizes over 1 million pounds of chemicals for Mexican cartels — South China Morning Post - UA.NEWS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 3,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "2026-12-08T23:05:10Z",
-      "lastSeen": "2026-12-08T23:28:49Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUlJYkUyNGNsa0FzTHM3NlVWcjlYTUFPZ1I2ekVKS3lCeDV5Vzg2SGliS3AwLTZZOTY5TDdmdE5JY2FHTk9meXhvbmo1S2pTd1NDdGUxNWJDM3BGcnczZ21qWGFuYzd0MDBGS2tnWDU5ZEp2Yk1jbjBsN25zMUQxdTh4ZGFEYlR5Uy13N2Vsb29UekRmOE9UY1hZUjVuZnpvWmlaY2haV1pSUWR3UFZFQXVHeDVnMFIzNWtvUThqdThsdw?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJtZWxRcDNCazI3bjRYazBpdlJsN3dBUG1UTHVHTU11NzJveEExYjg2aFJSMHVVN1I5VkdDOS0xWGFfNzc3NGV3SVR4NFpQaERfM2ZtQkJpSU1jNktHRXZlWGZBbVFGWnRyc0EyYmZUVHRZcURzdUJJcktFbTY3VGFIZlpqZGxqVjNtWmNReFpJS1M0Slp2MFdTT0lnUERBRnB4aGc2VG5keUg4b2hSbUpnM0M3dHdkUVFiam9R0gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "5193f3ca83ea",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUlJYkUyNGNsa0FzTHM3NlVWcjlYTUFPZ1I2ekVKS3lCeDV5Vzg2SGliS3AwLTZZOTY5TDdmdE5JY2FHTk9meXhvbmo1S2pTd1NDdGUxNWJDM3BGcnczZ21qWGFuYzd0MDBGS2tnWDU5ZEp2Yk1jbjBsN25zMUQxdTh4ZGFEYlR5Uy13N2Vsb29UekRmOE9UY1hZUjVuZnpvWmlaY2haV1pSUWR3UFZFQXVHeDVnMFIzNWtvUThqdThsdw?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUlJYkUyNGNsa0FzTHM3NlVWcjlYTUFPZ1I2ekVKS3lCeDV5Vzg2SGliS3AwLTZZOTY5TDdmdE5JY2FHTk9meXhvbmo1S2pTd1NDdGUxNWJDM3BGcnczZ21qWGFuYzd0MDBGS2tnWDU5ZEp2Yk1jbjBsN25zMUQxdTh4ZGFEYlR5Uy13N2Vsb29UekRmOE9UY1hZUjVuZnpvWmlaY2haV1pSUWR3UFZFQXVHeDVnMFIzNWtvUThqdThsdw?oc=5",
-          "sourceType": "americas-conflict",
-          "title": "US seizes over 1 million pounds of chemicals for Mexican cartels — South China Morning Post - UA.NEWS",
-          "summary": "US seizes over 1 million pounds of chemicals for Mexican cartels — South China Morning Post UA.NEWS",
-          "summary_snippet": "US seizes over 1 million pounds of chemicals for Mexican cartels — South China Morning Post UA.NEWS",
-          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUlJYkUyNGNsa0FzTHM3NlVWcjlYTUFPZ1I2ekVKS3lCeDV5Vzg2SGliS3AwLTZZOTY5TDdmdE5JY2FHTk9meXhvbmo1S2pTd1NDdGUxNWJDM3BGcnczZ21qWGFuYzd0MDBGS2tnWDU5ZEp2Yk1jbjBsN25zMUQxdTh4ZGFEYlR5Uy13N2Vsb29UekRmOE9UY1hZUjVuZnpvWmlaY2haV1pSUWR3UFZFQXVHeDVnMFIzNWtvUThqdThsdw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUlJYkUyNGNsa0FzTHM3NlVWcjlYTUFPZ1I2ekVKS3lCeDV5Vzg2SGliS3AwLTZZOTY5TDdmdE5JY2FHTk9meXhvbmo1S2pTd1NDdGUxNWJDM3BGcnczZ21qWGFuYzd0MDBGS2tnWDU5ZEp2Yk1jbjBsN25zMUQxdTh4ZGFEYlR5Uy13N2Vsb29UekRmOE9UY1hZUjVuZnpvWmlaY2haV1pSUWR3UFZFQXVHeDVnMFIzNWtvUThqdThsdw?oc=5",
-          "time": "2026-12-08T23:28:49Z",
-          "published_date": "2026-12-08T23:28:49Z",
-          "publishedDate": "2026-12-08T23:28:49Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_mexico_cartel_conflict",
-            "sourceUrl": "https://news.google.com/rss/search?q=Mexico+cartel+Sinaloa+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "5d2bddf9c94a",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "sourceType": "cartel",
-          "title": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels - South China Morning Post",
-          "summary": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels South China Morning Post",
-          "summary_snippet": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels South China Morning Post",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "time": "2026-12-08T23:05:10Z",
-          "published_date": "2026-12-08T23:05:10Z",
-          "publishedDate": "2026-12-08T23:05:10Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_sinaloa_cartel_cjng",
-            "sourceUrl": "https://news.google.com/rss/search?q=Sinaloa+Cartel+CJNG+Mexico+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "062f13970cb0",
-          "sourceLabel": "Google News — Sinaloa Cartel / CJNG",
-          "sourceName": "Google News — Sinaloa Cartel / CJNG",
-          "sourceType": "cartel",
-          "title": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels - South China Morning Post",
-          "summary": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels South China Morning Post",
-          "summary_snippet": "US seizes 1 million pounds of Chinese chemicals bound for Mexican drug cartels South China Morning Post",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJtZWxRcDNCazI3bjRYazBpdlJsN3dBUG1UTHVHTU11NzJveEExYjg2aFJSMHVVN1I5VkdDOS0xWGFfNzc3NGV3SVR4NFpQaERfM2ZtQkJpSU1jNktHRXZlWGZBbVFGWnRyc0EyYmZUVHRZcURzdUJJcktFbTY3VGFIZlpqZGxqVjNtWmNReFpJS1M0Slp2MFdTT0lnUERBRnB4aGc2VG5keUg4b2hSbUpnM0M3dHdkUVFiam9R0gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJtZWxRcDNCazI3bjRYazBpdlJsN3dBUG1UTHVHTU11NzJveEExYjg2aFJSMHVVN1I5VkdDOS0xWGFfNzc3NGV3SVR4NFpQaERfM2ZtQkJpSU1jNktHRXZlWGZBbVFGWnRyc0EyYmZUVHRZcURzdUJJcktFbTY3VGFIZlpqZGxqVjNtWmNReFpJS1M0Slp2MFdTT0lnUERBRnB4aGc2VG5keUg4b2hSbUpnM0M3dHdkUVFiam9R0gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5",
-          "time": "2026-12-08T23:05:10Z",
-          "published_date": "2026-12-08T23:05:10Z",
-          "publishedDate": "2026-12-08T23:05:10Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_sinaloa_cartel_cjng",
-            "sourceUrl": "https://news.google.com/rss/search?q=Sinaloa+Cartel+CJNG+Mexico+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4066761cb0024bb4",
-      "title": "CNN News Central - CNN",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 3,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-08T22:45:26Z",
-      "lastSeen": "2026-12-08T22:45:29Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlSmZzX3JteVRRa01PcFRIODdLYVFidWF4Y3NWOEZUcnFuLTZWelRzb1hjbzBaVUYwT0kxTzdSaUU0cEFKcjIxRVVJRFdkRW1sbVRUaldNX0R2VjhXRHJQdVV4VnRTY0xYRktjeG1PVTk?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMmxpZ0ZfeU5aX1d4OGRId240RVFWeU5zVUdwM3M4TmJXS1ItdXpTYy1OeVJzRUJZeGpBNXRmc0dmYnVXc0plVXcyOXFJdTE4TXlTZXZVVnB6NHdOdkFMTm45YTBpQWI2eE5LaTlHdTI?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LS2h5SFFGZUZ3UkNwcGx3QXpVNWVNN3pxLTBDT3lpdFVUaXZZY0RwREF2U1RaZTZvRzZNd21ybDJ2TlZJMGoteE1nNkhvNDlfaTNmQUgxdHFHSkhaSzNhN3dvU1dBQjNTRFp3UWF5dEc?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "7672d2af52ab",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
+          "id": "20a6b5de9d55",
+          "sourceLabel": "Fox News Politics",
+          "sourceName": "Fox News Politics",
           "sourceType": "us-politics",
-          "title": "CNN News Central - CNN",
-          "summary": "CNN News Central CNN",
-          "summary_snippet": "CNN News Central CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlSmZzX3JteVRRa01PcFRIODdLYVFidWF4Y3NWOEZUcnFuLTZWelRzb1hjbzBaVUYwT0kxTzdSaUU0cEFKcjIxRVVJRFdkRW1sbVRUaldNX0R2VjhXRHJQdVV4VnRTY0xYRktjeG1PVTk?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlSmZzX3JteVRRa01PcFRIODdLYVFidWF4Y3NWOEZUcnFuLTZWelRzb1hjbzBaVUYwT0kxTzdSaUU0cEFKcjIxRVVJRFdkRW1sbVRUaldNX0R2VjhXRHJQdVV4VnRTY0xYRktjeG1PVTk?oc=5",
-          "time": "2026-12-08T22:45:29Z",
-          "published_date": "2026-12-08T22:45:29Z",
-          "publishedDate": "2026-12-08T22:45:29Z",
+          "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+          "summary": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
+          "summary_snippet": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
+          "source": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+          "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+          "time": "2026-12-09T19:35:03Z",
+          "published_date": "2026-12-09T19:35:03Z",
+          "publishedDate": "2026-12-09T19:35:03Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "fox_news_politics",
+            "sourceUrl": "https://moxie.foxnews.com/google-publisher/politics.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "801649ed5c89",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN News Central - CNN",
-          "summary": "CNN News Central CNN",
-          "summary_snippet": "CNN News Central CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMmxpZ0ZfeU5aX1d4OGRId240RVFWeU5zVUdwM3M4TmJXS1ItdXpTYy1OeVJzRUJZeGpBNXRmc0dmYnVXc0plVXcyOXFJdTE4TXlTZXZVVnB6NHdOdkFMTm45YTBpQWI2eE5LaTlHdTI?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMmxpZ0ZfeU5aX1d4OGRId240RVFWeU5zVUdwM3M4TmJXS1ItdXpTYy1OeVJzRUJZeGpBNXRmc0dmYnVXc0plVXcyOXFJdTE4TXlTZXZVVnB6NHdOdkFMTm45YTBpQWI2eE5LaTlHdTI?oc=5",
-          "time": "2026-12-08T22:45:28Z",
-          "published_date": "2026-12-08T22:45:28Z",
-          "publishedDate": "2026-12-08T22:45:28Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f6eda12a1700",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN News Central - CNN",
-          "summary": "CNN News Central CNN",
-          "summary_snippet": "CNN News Central CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LS2h5SFFGZUZ3UkNwcGx3QXpVNWVNN3pxLTBDT3lpdFVUaXZZY0RwREF2U1RaZTZvRzZNd21ybDJ2TlZJMGoteE1nNkhvNDlfaTNmQUgxdHFHSkhaSzNhN3dvU1dBQjNTRFp3UWF5dEc?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LS2h5SFFGZUZ3UkNwcGx3QXpVNWVNN3pxLTBDT3lpdFVUaXZZY0RwREF2U1RaZTZvRzZNd21ybDJ2TlZJMGoteE1nNkhvNDlfaTNmQUgxdHFHSkhaSzNhN3dvU1dBQjNTRFp3UWF5dEc?oc=5",
-          "time": "2026-12-08T22:45:26Z",
-          "published_date": "2026-12-08T22:45:26Z",
-          "publishedDate": "2026-12-08T22:45:26Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0cf15abbe933fbd4",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "bbc.co.uk",
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-09T05:46:52Z",
-      "lastSeen": "2026-12-09T05:46:52Z",
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "4de71e58e8cf",
+          "id": "c0b016d99026",
           "sourceLabel": "BBC World",
           "sourceName": "BBC World",
           "sourceType": "international",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-          "summary_snippet": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-          "source": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-09T05:46:52Z",
-          "published_date": "2026-12-09T05:46:52Z",
-          "publishedDate": "2026-12-09T05:46:52Z",
-          "tag": "Breaking",
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "summary_snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "source": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-09T19:25:51Z",
+          "published_date": "2026-12-09T19:25:51Z",
+          "publishedDate": "2026-12-09T19:25:51Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
             "sourceId": "bbc_world",
             "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
             "feedFormat": "rss"
           }
-        },
-        {
-          "id": "cb3eb2ca6ec0",
-          "sourceLabel": "Google News — Yemen / Red Sea",
-          "sourceName": "Google News — Yemen / Red Sea",
-          "sourceType": "middle-east-conflict",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say - BBC",
-          "summary": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say BBC",
-          "summary_snippet": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
-          "time": "2026-12-09T05:46:52Z",
-          "published_date": "2026-12-09T05:46:52Z",
-          "publishedDate": "2026-12-09T05:46:52Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_yemen_red_sea",
-            "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
         }
       ]
     },
     {
-      "id": "a2b8cd31425b5cdd",
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 - Al Jazeera",
+      "id": "df521f9d22ea81c8",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
       "category": "conflict",
       "confidence": "moderate",
       "reportCount": 2,
@@ -379,50 +109,52 @@
         "news.google.com",
         "aljazeera.com"
       ],
-      "anchors": [],
-      "firstSeen": "2026-12-09T02:02:32Z",
-      "lastSeen": "2026-12-09T02:06:10Z",
+      "anchors": [
+        "yemen"
+      ],
+      "firstSeen": "2026-12-09T17:40:01Z",
+      "lastSeen": "2026-12-09T17:45:40Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
-        "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+        "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
       ],
       "reports": [
         {
-          "id": "32f810d19342",
-          "sourceLabel": "Google News — Iran Israel",
-          "sourceName": "Google News — Iran Israel",
+          "id": "deca03c3fce5",
+          "sourceLabel": "Google News — Yemen / Red Sea",
+          "sourceName": "Google News — Yemen / Red Sea",
           "sourceType": "middle-east-conflict",
-          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 - Al Jazeera",
-          "summary": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 Al Jazeera",
-          "summary_snippet": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 Al Jazeera",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
-          "time": "2026-12-09T02:06:10Z",
-          "published_date": "2026-12-09T02:06:10Z",
-          "publishedDate": "2026-12-09T02:06:10Z",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
+          "summary": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike Al Jazeera",
+          "summary_snippet": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+          "time": "2026-12-09T17:45:40Z",
+          "published_date": "2026-12-09T17:45:40Z",
+          "publishedDate": "2026-12-09T17:45:40Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_yemen_red_sea",
+            "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "369c5de7936d",
+          "id": "91675547cbaf",
           "sourceLabel": "Al Jazeera",
           "sourceName": "Al Jazeera",
           "sourceType": "international",
-          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-          "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
-          "summary_snippet": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
-          "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-          "time": "2026-12-09T02:02:32Z",
-          "published_date": "2026-12-09T02:02:32Z",
-          "publishedDate": "2026-12-09T02:02:32Z",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+          "summary_snippet": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+          "source": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+          "time": "2026-12-09T17:40:01Z",
+          "published_date": "2026-12-09T17:40:01Z",
+          "publishedDate": "2026-12-09T17:40:01Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
@@ -497,7 +229,7 @@
       "anchors": [
         "nato"
       ],
-      "firstSeen": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "firstSeen": "Fri, 26 Jun 2026 12:48:56 GMT",
       "lastSeen": "Wed, 08 Jul 2026 07:00:00 GMT",
       "urls": [
         "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRnekpTYU02UEV3VzIyNE9KUHYwOHJiX1NQWWQ4M3dlSUxDWXJvTjJrc1lIdUtzZ2w4NzFuMVE5TENpUGQ5WHRrRUVzSnozUnM0N0pWNjlMN3hkY3ZXYnFqa3lNRjc0dzdIYkd3alkybGJaYnJkZ0lIR3gwZ2pMVV9YeEY2MDQtUVVmaHlGRkdTNl9YLVE4MENNZmFlV3h5ai1lZFdId2s1elVDS0s5cE9wZDAwWWR6?oc=5",
@@ -520,8 +252,8 @@
         {
           "title": "Overview - 2026 NATO Summit in Ankara - North Atlantic Treaty Organization | NATO",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWFtWXNBLUpSREVZTmE1MUtsNGhULUlVdnF1OEg2MGpYTzR1MllBMTdKNjhCWkhZcjFSMkV5bEQwS2J3Y1FndG40UXFQVzJjV3dQSm9hWUp2QUJhTlkwWTNJdFdGMTNYVUZmamRibjV0SGFxWlUtWWVwbDN0RWROTU50QjNJVF9ISXVZNjM4MjNaMXUtNTFrUA?oc=5",
-          "published_date": "Tue, 07 Jul 2026 07:00:00 GMT",
-          "time": "Tue, 07 Jul 2026 07:00:00 GMT",
+          "published_date": "Fri, 26 Jun 2026 12:48:56 GMT",
+          "time": "Fri, 26 Jun 2026 12:48:56 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -741,7 +473,7 @@
       "anchors": [
         "china"
       ],
-      "firstSeen": "Mon, 07 Dec 2026 01:30:56 GMT",
+      "firstSeen": "Sun, 06 Dec 2026 22:53:08 GMT",
       "lastSeen": "Sun, 06 Dec 2026 22:53:08 GMT",
       "urls": [
         "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZ9IBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
@@ -764,63 +496,14 @@
         {
           "title": "US military kills 2 in strike on alleged drug boat in Caribbean - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGljSnMycnN2aURPWVZjZnJjYXNIOEI5eDFuc3ZFckdMLVdodHpyY2ZJRTFqaXkyeVhVYldjQkxmb3d0SG1WM1poYU92OGxVREZNVE11bVAtdUt2R21Sc0tmQVFvX2RwY3FuSlVsR3NnRmlvQ1JfTFFEUXpsbjI4bzVLUmdOV1l3WWJ6V25oVlRsb2Z4RHdRQlB1djlveVlYM20yZnY3enJDYk9EUHZSZEUxT2YtQdIBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
-          "published_date": "Mon, 07 Dec 2026 01:30:56 GMT",
-          "time": "Mon, 07 Dec 2026 01:30:56 GMT",
+          "published_date": "Sun, 06 Dec 2026 22:53:08 GMT",
+          "time": "Sun, 06 Dec 2026 22:53:08 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
           "summary": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
           "source": "South China Morning Post",
           "sourceLabel": "South China Morning Post",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "a1d938a2a6579c30",
-      "title": "Remarks at a UN Security Council Briefing on the United Nations Organization - United States Mission to the United Nations (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "united states",
-        "venezuela"
-      ],
-      "firstSeen": "Fri, 24 Oct 2025 07:00:00 GMT",
-      "lastSeen": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Remarks at a UN Security Council Briefing on the United Nations Organization - United States Mission to the United Nations (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5",
-          "published_date": "Fri, 24 Oct 2025 07:00:00 GMT",
-          "time": "Fri, 24 Oct 2025 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "source": "United States Mission to the United Nations (.gov)",
-          "sourceLabel": "United States Mission to the United Nations (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "Remarks at a UN Security Council Briefing on Venezuela - United States Mission to the United Nations (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5",
-          "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "time": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "source": "United States Mission to the United Nations (.gov)",
-          "sourceLabel": "United States Mission to the United Nations (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -877,145 +560,8 @@
       ]
     },
     {
-      "id": "b8dbfefb3c20ab86",
-      "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "aljazeera.com"
-      ],
-      "anchors": [
-        "hezbollah",
-        "lebanon"
-      ],
-      "firstSeen": "2026-12-08T20:29:18Z",
-      "lastSeen": "2026-12-09T07:15:33Z",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
-      ],
-      "reports": [
-        {
-          "id": "26a3a74ad902",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
-          "sourceType": "international",
-          "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
-          "summary": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
-          "summary_snippet": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
-          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
-          "time": "2026-12-09T07:15:33Z",
-          "published_date": "2026-12-09T07:15:33Z",
-          "publishedDate": "2026-12-09T07:15:33Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "5a9da4e50d42",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-          "sourceType": "international",
-          "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-          "summary": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
-          "summary_snippet": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
-          "source": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-          "time": "2026-12-08T20:29:18Z",
-          "published_date": "2026-12-08T20:29:18Z",
-          "publishedDate": "2026-12-08T20:29:18Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f0932e8527e59e90",
-      "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "channelnewsasia.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "2026-12-08T22:58:00Z",
-      "lastSeen": "2026-12-08T22:58:00Z",
-      "urls": [
-        "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-        "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001"
-      ],
-      "reports": [
-        {
-          "id": "bece24efe724",
-          "sourceLabel": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-          "sourceName": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-          "sourceType": "news",
-          "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
-          "summary": "Shuwei \"Sam\" Shao has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
-          "summary_snippet": "Shuwei \"Sam\" Shao has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
-          "source": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-          "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-          "time": "2026-12-08T22:58:00Z",
-          "published_date": "2026-12-08T22:58:00Z",
-          "publishedDate": "2026-12-08T22:58:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "e28bcf5b94ee",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
-          "sourceType": "news",
-          "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
-          "summary": "\"Sam\" Shao Shuwei has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
-          "summary_snippet": "\"Sam\" Shao Shuwei has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
-          "source": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
-          "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
-          "time": "2026-12-08T22:58:00Z",
-          "published_date": "2026-12-08T22:58:00Z",
-          "publishedDate": "2026-12-08T22:58:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "80c1dacf3c9ffe3d",
-      "title": "EarthTalk: Spread of disease leaves fur industry under pressure - Arizona Daily Sun",
+      "id": "402af7cc6e89de8b",
+      "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments",
       "category": "general",
       "confidence": "low",
       "reportCount": 2,
@@ -1023,123 +569,59 @@
       "sources": [
         "news.google.com"
       ],
-      "anchors": [],
-      "firstSeen": "2026-12-08T21:30:00Z",
-      "lastSeen": "2026-12-08T21:30:00Z",
+      "anchors": [
+        "yemen"
+      ],
+      "firstSeen": "2026-12-09T18:00:52Z",
+      "lastSeen": "2026-12-09T18:00:52Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpfRHdaWm9mUFBSSXhvVzRSVVc3ME9UdHZUZjJCNVpJbEtjY0VxdjhNYTQ2S2ZUVnVOdWg3MENHNVBkeTNwa1JYcjc3T0h6V2pYMUJJeVkwYTd6dEFaaWZVZDRUQnBIdWxnUHgwM0JjZ19JVkhUcjNHU1J1SXlXekZMWkZHQlVFblhnaFRxWkxCaTFoVlBHQkQxdXQwa3dRM3Zoem85MGFDVVJwbzV0SFZqNXBYN1g4eUNxYkc1Vk5YZ2NmQXpoMUduanZ6enBWZ1hSamJnWEtxQlRqbmhfMGMxSURYRnpra25rRkMyUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOEo3ZTB5SUVheExmU09GZFVDWGlFaTdPYVh5ckN3TGRBUkcwZ2xhODBLOEdXQzhTZEJOTnV6MHR0TktEeHRNcHBVbXFZWTJYU21BUmxFcmhpRGs5Y1prZU01aFpHUDFWUGhkMm5IQnZHU1dGWW04RmVFS3V5V3RwSkpQNXFNbDEzV3dNbHYtaUdBczlJWlhhVmxiV1QwX0VnSTRxdkdreHNHVEEtNVgwQTYzem02Sm1iR3N0ZE5wVUM3eDNiYXJDME9QX3c3RnBsYnNKVW5CUEFIdTRha0ZEYkdBQTVqNkJkNlE?oc=5"
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5"
       ],
       "reports": [
         {
-          "id": "34a0c1d247f3",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpfRHdaWm9mUFBSSXhvVzRSVVc3ME9UdHZUZjJCNVpJbEtjY0VxdjhNYTQ2S2ZUVnVOdWg3MENHNVBkeTNwa1JYcjc3T0h6V2pYMUJJeVkwYTd6dEFaaWZVZDRUQnBIdWxnUHgwM0JjZ19JVkhUcjNHU1J1SXlXekZMWkZHQlVFblhnaFRxWkxCaTFoVlBHQkQxdXQwa3dRM3Zoem85MGFDVVJwbzV0SFZqNXBYN1g4eUNxYkc1Vk5YZ2NmQXpoMUduanZ6enBWZ1hSamJnWEtxQlRqbmhfMGMxSURYRnpra25rRkMyUQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpfRHdaWm9mUFBSSXhvVzRSVVc3ME9UdHZUZjJCNVpJbEtjY0VxdjhNYTQ2S2ZUVnVOdWg3MENHNVBkeTNwa1JYcjc3T0h6V2pYMUJJeVkwYTd6dEFaaWZVZDRUQnBIdWxnUHgwM0JjZ19JVkhUcjNHU1J1SXlXekZMWkZHQlVFblhnaFRxWkxCaTFoVlBHQkQxdXQwa3dRM3Zoem85MGFDVVJwbzV0SFZqNXBYN1g4eUNxYkc1Vk5YZ2NmQXpoMUduanZ6enBWZ1hSamJnWEtxQlRqbmhfMGMxSURYRnpra25rRkMyUQ?oc=5",
-          "sourceType": "climate-hazard",
-          "title": "EarthTalk: Spread of disease leaves fur industry under pressure - Arizona Daily Sun",
-          "summary": "EarthTalk: Spread of disease leaves fur industry under pressure Arizona Daily Sun",
-          "summary_snippet": "EarthTalk: Spread of disease leaves fur industry under pressure Arizona Daily Sun",
-          "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpfRHdaWm9mUFBSSXhvVzRSVVc3ME9UdHZUZjJCNVpJbEtjY0VxdjhNYTQ2S2ZUVnVOdWg3MENHNVBkeTNwa1JYcjc3T0h6V2pYMUJJeVkwYTd6dEFaaWZVZDRUQnBIdWxnUHgwM0JjZ19JVkhUcjNHU1J1SXlXekZMWkZHQlVFblhnaFRxWkxCaTFoVlBHQkQxdXQwa3dRM3Zoem85MGFDVVJwbzV0SFZqNXBYN1g4eUNxYkc1Vk5YZ2NmQXpoMUduanZ6enBWZ1hSamJnWEtxQlRqbmhfMGMxSURYRnpra25rRkMyUQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpfRHdaWm9mUFBSSXhvVzRSVVc3ME9UdHZUZjJCNVpJbEtjY0VxdjhNYTQ2S2ZUVnVOdWg3MENHNVBkeTNwa1JYcjc3T0h6V2pYMUJJeVkwYTd6dEFaaWZVZDRUQnBIdWxnUHgwM0JjZ19JVkhUcjNHU1J1SXlXekZMWkZHQlVFblhnaFRxWkxCaTFoVlBHQkQxdXQwa3dRM3Zoem85MGFDVVJwbzV0SFZqNXBYN1g4eUNxYkc1Vk5YZ2NmQXpoMUduanZ6enBWZ1hSamJnWEtxQlRqbmhfMGMxSURYRnpra25rRkMyUQ?oc=5",
-          "time": "2026-12-08T21:30:00Z",
-          "published_date": "2026-12-08T21:30:00Z",
-          "publishedDate": "2026-12-08T21:30:00Z",
+          "id": "f5b768e14f05",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments ",
+          "summary": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
+          "summary_snippet": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
+          "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
+          "time": "2026-12-09T18:00:52Z",
+          "published_date": "2026-12-09T18:00:52Z",
+          "publishedDate": "2026-12-09T18:00:52Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "aa73eefbe19f",
-          "sourceLabel": "Google News — Climate Security",
-          "sourceName": "Google News — Climate Security",
-          "sourceType": "climate-hazard",
-          "title": "EarthTalk: Spread of disease leaves fur industry under pressure - Arizona Daily Sun",
-          "summary": "EarthTalk: Spread of disease leaves fur industry under pressure Arizona Daily Sun",
-          "summary_snippet": "EarthTalk: Spread of disease leaves fur industry under pressure Arizona Daily Sun",
-          "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOEo3ZTB5SUVheExmU09GZFVDWGlFaTdPYVh5ckN3TGRBUkcwZ2xhODBLOEdXQzhTZEJOTnV6MHR0TktEeHRNcHBVbXFZWTJYU21BUmxFcmhpRGs5Y1prZU01aFpHUDFWUGhkMm5IQnZHU1dGWW04RmVFS3V5V3RwSkpQNXFNbDEzV3dNbHYtaUdBczlJWlhhVmxiV1QwX0VnSTRxdkdreHNHVEEtNVgwQTYzem02Sm1iR3N0ZE5wVUM3eDNiYXJDME9QX3c3RnBsYnNKVW5CUEFIdTRha0ZEYkdBQTVqNkJkNlE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOEo3ZTB5SUVheExmU09GZFVDWGlFaTdPYVh5ckN3TGRBUkcwZ2xhODBLOEdXQzhTZEJOTnV6MHR0TktEeHRNcHBVbXFZWTJYU21BUmxFcmhpRGs5Y1prZU01aFpHUDFWUGhkMm5IQnZHU1dGWW04RmVFS3V5V3RwSkpQNXFNbDEzV3dNbHYtaUdBczlJWlhhVmxiV1QwX0VnSTRxdkdreHNHVEEtNVgwQTYzem02Sm1iR3N0ZE5wVUM3eDNiYXJDME9QX3c3RnBsYnNKVW5CUEFIdTRha0ZEYkdBQTVqNkJkNlE?oc=5",
-          "time": "2026-12-08T21:30:00Z",
-          "published_date": "2026-12-08T21:30:00Z",
-          "publishedDate": "2026-12-08T21:30:00Z",
+          "id": "a182b1e43476",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments ",
+          "summary": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
+          "summary_snippet": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
+          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5",
+          "time": "2026-12-09T18:00:52Z",
+          "published_date": "2026-12-09T18:00:52Z",
+          "publishedDate": "2026-12-09T18:00:52Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "63911faedc3456cf",
-      "title": "Green forest fire notification in Central African Republic",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "gdacs.org"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-08T20:27:48Z",
-      "lastSeen": "2026-12-08T20:37:19Z",
-      "urls": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034327"
-      ],
-      "reports": [
-        {
-          "id": "bcb4f6fc90b7",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Central African Republic",
-          "summary": "On 30/11/2026, a forest fire started in Central African Republic, until 08/12/2026.",
-          "summary_snippet": "On 30/11/2026, a forest fire started in Central African Republic, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
-          "time": "2026-12-08T20:37:19Z",
-          "published_date": "2026-12-08T20:37:19Z",
-          "publishedDate": "2026-12-08T20:37:19Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "ad5d84e1cb35",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034327",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034327",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Central African Republic",
-          "summary": "On 02/12/2026, a forest fire started in Central African Republic, until 08/12/2026.",
-          "summary_snippet": "On 02/12/2026, a forest fire started in Central African Republic, until 08/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034327",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034327",
-          "time": "2026-12-08T20:27:48Z",
-          "published_date": "2026-12-08T20:27:48Z",
-          "publishedDate": "2026-12-08T20:27:48Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1437,38 +919,6 @@
       ]
     },
     {
-      "id": "b1a702a4191c7bc4",
-      "title": "WATCH: Trump talks about North Korea, interest rates while hosting cryptocurrency leaders at the White House - PBS",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc05VMXV2c3NSVFNOMUF3LVp3b0dyejhsU1duLWVGZVdGQlFBR2pNa1VaS2E5eHpXcndKR2x4WkkzR2lUT3VnWFdlcC1WQmJ5d3ZIdXphM0xlUGxGbEFPMnZxaERuam1UX3NpY2x6MnlUMmNLcC12aEdkRGh3dHl1Vno4QTYtemg1ODdxWTc3RXBmbWVGSGU1azgxajJZUDdkaWhjYTgxRllXMWxlajJpQVRDQW1HdXVwWm94SWF4X21zOUhvTXptNXQ5TExhb3dGRDI4Nk1aVExyQmJB0gHiAUFVX3lxTE9HSjhacGd4SGFDYk9wYlNfZ2g1Z0c5dGx2UF9DNVY3SFRUVHF1bEJwbVBHSHlDdUZSXzVtYi15R0VPa0p6blNMV0NaLXdaRXh4VnVROXVMXzY5cXg4clNVaWlhbUhibU1BMmZWR0hVd09FSFRra2E0VXRrQjl2aGJUemdFQXl6MkMyVU5LSV91ZHREcWQ5VU5xd29QSURVN2h3MWVPTHpxajJkM0lwMVJEemluZjZpdi0yZHVjUHJRTUpnNW84OXRRN0JKZXdFZDVhSnE5THhJLUVGNGhSREJvanc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: Trump talks about North Korea, interest rates while hosting cryptocurrency leaders at the White House - PBS",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc05VMXV2c3NSVFNOMUF3LVp3b0dyejhsU1duLWVGZVdGQlFBR2pNa1VaS2E5eHpXcndKR2x4WkkzR2lUT3VnWFdlcC1WQmJ5d3ZIdXphM0xlUGxGbEFPMnZxaERuam1UX3NpY2x6MnlUMmNLcC12aEdkRGh3dHl1Vno4QTYtemg1ODdxWTc3RXBmbWVGSGU1azgxajJZUDdkaWhjYTgxRllXMWxlajJpQVRDQW1HdXVwWm94SWF4X21zOUhvTXptNXQ5TExhb3dGRDI4Nk1aVExyQmJB0gHiAUFVX3lxTE9HSjhacGd4SGFDYk9wYlNfZ2g1Z0c5dGx2UF9DNVY3SFRUVHF1bEJwbVBHSHlDdUZSXzVtYi15R0VPa0p6blNMV0NaLXdaRXh4VnVROXVMXzY5cXg4clNVaWlhbUhibU1BMmZWR0hVd09FSFRra2E0VXRrQjl2aGJUemdFQXl6MkMyVU5LSV91ZHREcWQ5VU5xd29QSURVN2h3MWVPTHpxajJkM0lwMVJEemluZjZpdi0yZHVjUHJRTUpnNW84OXRRN0JKZXdFZDVhSnE5THhJLUVGNGhSREJvanc?oc=5",
-          "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "time": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "820916d3522d6bb1",
       "title": "NATO says ‘prepared’ for any threat over possible Iranian strikes on US military targets in Europe - Anadolu Ajansı",
       "category": "conflict",
@@ -1603,70 +1053,6 @@
       ]
     },
     {
-      "id": "8b603ee68e428df5",
-      "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5",
-          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "55eee850c0e5d047",
-      "title": "NASA to Host News Conference Previewing US Spacewalks 100, 101 - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXEyQV9pUVpRdEJjQzlkaFdnMllheE1nN0VlNXlaRURKYl91VFNpdVBjY2VfVTVvLU9NUmlUemF4RWlFU1pCdEwxS3hqSUhsX1VBNmJhcVFSdmpFYTluU001RlFzVEVucTREN3ZwcDgtYUJRNHI1V0pHVnZqOHZ3blA2Um1wMVVXWTdKZVh2OER6S0FNT3Z1cHVGekc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA to Host News Conference Previewing US Spacewalks 100, 101 - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXEyQV9pUVpRdEJjQzlkaFdnMllheE1nN0VlNXlaRURKYl91VFNpdVBjY2VfVTVvLU9NUmlUemF4RWlFU1pCdEwxS3hqSUhsX1VBNmJhcVFSdmpFYTluU001RlFzVEVucTREN3ZwcDgtYUJRNHI1V0pHVnZqOHZ3blA2Um1wMVVXWTdKZVh2OER6S0FNT3Z1cHVGekc?oc=5",
-          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "2c2a5831b2698340",
       "title": "Reporters Committee statement on judge’s order blocking White House ban on CNN, MS NOW, Politico - Reporters Committee for Freedom of the Press",
       "category": "general",
@@ -1780,12 +1166,12 @@
       "firstSeen": "Wed, 11 Nov 2026 08:00:00 GMT",
       "lastSeen": "Wed, 11 Nov 2026 08:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVFxdFNPMFZYc1ZPODl2d29tT2NEWG94US1wTVFhTFM1QlNjV0xyRGE5NW1sMjJIb1VJVHBtR1pzb1RPbFBNa0xJYVlUZmFCeGotRXhoeWdoaHZLUHFGbVlNSGdLMHEtR1d4UnZlaG5BMjRxeW5KanVvOUR6Q3U1alljWnc5OTNla2hocHk1Ny05dnlTZjBVcFh0d1ZTMjNPbXNYd1p3OFo2cGpBMS00b24tdXI4MElGNUJlaFdB0gHDAUFVX3lxTE8zNHhaWlRucEhTQnZFdFllNnBTSDNIemI4TFJ0WEJyVW5vazROdDU3SkozYmw1SFlkR2s3RkY0UzhTQ29uVGpKSXBqYU5rbXdtWXpFVlA5N3hIQmJwNHN0YVBMSEJCOENaX3FuSVJmXzE2S0NQdmVLMzRTRTR1NjZXN0syeGZUMnNlSGtqUmsyZHRudExxbTFfYUtGcThuVHpYQWNXemxpX1p0UWVObkFaaThfMmJlZnYxMUNCX0FvU0lkOA?oc=5"
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVFxdFNPMFZYc1ZPODl2d29tT2NEWG94US1wTVFhTFM1QlNjV0xyRGE5NW1sMjJIb1VJVHBtR1pzb1RPbFBNa0xJYVlUZmFCeGotRXhoeWdoaHZLUHFGbVlNSGdLMHEtR1d4UnZlaG5BMjRxeW5KanVvOUR6Q3U1alljWnc5OTNla2hocHk1Ny05dnlTZjBVcFh0d1ZTMjNPbXNYd1p3OFo2cGpBMS00b24tdXI4MElGNUJlaFdB?oc=5"
       ],
       "reports": [
         {
           "title": "White House sends warning to Democrats about investigating the Trump administration - PBS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVFxdFNPMFZYc1ZPODl2d29tT2NEWG94US1wTVFhTFM1QlNjV0xyRGE5NW1sMjJIb1VJVHBtR1pzb1RPbFBNa0xJYVlUZmFCeGotRXhoeWdoaHZLUHFGbVlNSGdLMHEtR1d4UnZlaG5BMjRxeW5KanVvOUR6Q3U1alljWnc5OTNla2hocHk1Ny05dnlTZjBVcFh0d1ZTMjNPbXNYd1p3OFo2cGpBMS00b24tdXI4MElGNUJlaFdB0gHDAUFVX3lxTE8zNHhaWlRucEhTQnZFdFllNnBTSDNIemI4TFJ0WEJyVW5vazROdDU3SkozYmw1SFlkR2s3RkY0UzhTQ29uVGpKSXBqYU5rbXdtWXpFVlA5N3hIQmJwNHN0YVBMSEJCOENaX3FuSVJmXzE2S0NQdmVLMzRTRTR1NjZXN0syeGZUMnNlSGtqUmsyZHRudExxbTFfYUtGcThuVHpYQWNXemxpX1p0UWVObkFaaThfMmJlZnYxMUNCX0FvU0lkOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVFxdFNPMFZYc1ZPODl2d29tT2NEWG94US1wTVFhTFM1QlNjV0xyRGE5NW1sMjJIb1VJVHBtR1pzb1RPbFBNa0xJYVlUZmFCeGotRXhoeWdoaHZLUHFGbVlNSGdLMHEtR1d4UnZlaG5BMjRxeW5KanVvOUR6Q3U1alljWnc5OTNla2hocHk1Ny05dnlTZjBVcFh0d1ZTMjNPbXNYd1p3OFo2cGpBMS00b24tdXI4MElGNUJlaFdB?oc=5",
           "published_date": "Wed, 11 Nov 2026 08:00:00 GMT",
           "time": "Wed, 11 Nov 2026 08:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
@@ -1858,6 +1244,362 @@
           "sourceLabel": "Fox News",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8a8a9645a0b76441",
+      "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Reuters",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 22:32:08 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 22:32:08 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 22:32:08 GMT",
+          "time": "Wed, 09 Dec 2026 22:32:08 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Reuters",
+          "summary": "Fallback discovery via Google News RSS; publisher: Reuters",
+          "source": "Reuters",
+          "sourceLabel": "Reuters",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "d1b2ed90ab6479f0",
+      "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Yahoo",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 22:30:05 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 22:30:05 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFNTNXBab1Vqb1ZPTzVKa1FReEFwU2pPc284U0lXRUJ6MHE0U3VGLXZRTjh6UjZ6THIxV2N3OEV6UktHRTVhY3lVYVNVX0dnMkRpNGhzRjcxTDJVaDFFUjdKT1JjMEp5YXZNT2YzRnZHNjVUdEhjR01NTFAxSl9POUtDTWVkTENJbEdEOEdueEFkV1VQb0ctNQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFNTNXBab1Vqb1ZPTzVKa1FReEFwU2pPc284U0lXRUJ6MHE0U3VGLXZRTjh6UjZ6THIxV2N3OEV6UktHRTVhY3lVYVNVX0dnMkRpNGhzRjcxTDJVaDFFUjdKT1JjMEp5YXZNT2YzRnZHNjVUdEhjR01NTFAxSl9POUtDTWVkTENJbEdEOEdueEFkV1VQb0ctNQ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 22:30:05 GMT",
+          "time": "Wed, 09 Dec 2026 22:30:05 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Yahoo",
+          "summary": "Fallback discovery via Google News RSS; publisher: Yahoo",
+          "source": "Yahoo",
+          "sourceLabel": "Yahoo",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "7f28ce051236991f",
+      "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 22:11:47 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 22:11:47 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+          "published_date": "Wed, 09 Dec 2026 22:11:47 GMT",
+          "time": "Wed, 09 Dec 2026 22:11:47 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "source": "Al Jazeera",
+          "sourceLabel": "Al Jazeera",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "4866b710c5aac15a",
+      "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low - Fox News",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 19:59:12 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 19:59:12 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGFZbF94VTJJT2ZnWjhvSTdZLW4yLUN1T28tVlZKdnRMaGRnSXpySDJ1VjlZanBibTJhaWg5M3pGeGFMYzlGa2FlamVJR1JodGxyX3Jxak5TZzgzcG5nZmxHWU9UQXhvOGo4dDlnQjJfM3FNc0llckR6UTFheVA4X1FOSUNjZzNxcVdRYkgzdUwtTm1Qbk9tTXIzQ2F5RlNiQVFsXzE3Rkhlc1E0LS1VajgzZEpvTUNXWHY40gHAAUFVX3lxTFA2Y2RHcThXcU16NXJ1RmN4RVdSYWpIRUZGSGNRdUp1TUFxMzBzaTcwWk4yOEJROUlzRXFhYXRQLTNRLUFsOTkxMmxOd29PeHl1a2w0bDloRmlYWkJJTkk4NG5ZLTBLakZMeURDejBLSG1SRVNjRE5KRG1vUzdxMG91UUlsZFNGRm9qOHNadnRfdGNlWjlWdlBZZ1NHdDVYcTBYdFJ3NElyWmRZb0FSUUVNdktQSVZrME05SVJRVFRQOQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGFZbF94VTJJT2ZnWjhvSTdZLW4yLUN1T28tVlZKdnRMaGRnSXpySDJ1VjlZanBibTJhaWg5M3pGeGFMYzlGa2FlamVJR1JodGxyX3Jxak5TZzgzcG5nZmxHWU9UQXhvOGo4dDlnQjJfM3FNc0llckR6UTFheVA4X1FOSUNjZzNxcVdRYkgzdUwtTm1Qbk9tTXIzQ2F5RlNiQVFsXzE3Rkhlc1E0LS1VajgzZEpvTUNXWHY40gHAAUFVX3lxTFA2Y2RHcThXcU16NXJ1RmN4RVdSYWpIRUZGSGNRdUp1TUFxMzBzaTcwWk4yOEJROUlzRXFhYXRQLTNRLUFsOTkxMmxOd29PeHl1a2w0bDloRmlYWkJJTkk4NG5ZLTBLakZMeURDejBLSG1SRVNjRE5KRG1vUzdxMG91UUlsZFNGRm9qOHNadnRfdGNlWjlWdlBZZ1NHdDVYcTBYdFJ3NElyWmRZb0FSUUVNdktQSVZrME05SVJRVFRQOQ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 19:59:12 GMT",
+          "time": "Wed, 09 Dec 2026 19:59:12 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Fox News",
+          "summary": "Fallback discovery via Google News RSS; publisher: Fox News",
+          "source": "Fox News",
+          "sourceLabel": "Fox News",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "6d94236e8c614375",
+      "title": "NASA unveils Moon base design for humans to live on - NonStop Local KHQ",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlozZ0UxRTd2QldpUVpzeFEyaGFrS2Jka2pmZjdOcC1qVS1zd3ZRV1VtUXhBbnhxUXVjM3o1NVM2UVNia1dxbjlXY1lsdnd1QXdjajJkTG95LWhLSUdWTTlQb3dSSFdRR25hbjduaXRqd1FYZkhRQnJZR1pPSGtCdmpEaDA1ZENsOFlacDB3TTRqVWNSTV9sczBzLXpOb2VxNTEzZVBtZlRnZkhmdG9xa0RCc1RFMVZTOXRVQktrajdYcDIyNjlNYjFmeFExTGE4UEZZ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA unveils Moon base design for humans to live on - NonStop Local KHQ",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlozZ0UxRTd2QldpUVpzeFEyaGFrS2Jka2pmZjdOcC1qVS1zd3ZRV1VtUXhBbnhxUXVjM3o1NVM2UVNia1dxbjlXY1lsdnd1QXdjajJkTG95LWhLSUdWTTlQb3dSSFdRR25hbjduaXRqd1FYZkhRQnJZR1pPSGtCdmpEaDA1ZENsOFlacDB3TTRqVWNSTV9sczBzLXpOb2VxNTEzZVBtZlRnZkhmdG9xa0RCc1RFMVZTOXRVQktrajdYcDIyNjlNYjFmeFExTGE4UEZZ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 18:48:26 GMT",
+          "time": "Wed, 09 Dec 2026 18:48:26 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NonStop Local KHQ",
+          "summary": "Fallback discovery via Google News RSS; publisher: NonStop Local KHQ",
+          "source": "NonStop Local KHQ",
+          "sourceLabel": "NonStop Local KHQ",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "b6f9d16d40bd3eee",
+      "title": "NASA unveils Moon base design for humans to live on - The Sanford Herald",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0JEVkV3TnZSa0EycFYwdGk4SWotRFZ6bzNsWHVYdGR6Z2llTmF2dzJ5S1VVZk5KYTFSdFlSelNuQzV6aGJCYXltbWE4dGRWRzFKSWVBeUpZWjl4UHBJbTUtc0xqWFh0b251amJWYjFoUDd3SEZkc3M4SzRseEI3cm5SWkNVMFk1dk9wRnRRSVpjaTU5LUpLR0tNQmRiT1lPSGRnX0NKNzJtNGg1V3p0QUdVM2FweW44Vk5pdU5rLXRCRzAxRWg0NnI3WUJuTVJrbDQzTVVHZi01SFdRT2c?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA unveils Moon base design for humans to live on - The Sanford Herald",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0JEVkV3TnZSa0EycFYwdGk4SWotRFZ6bzNsWHVYdGR6Z2llTmF2dzJ5S1VVZk5KYTFSdFlSelNuQzV6aGJCYXltbWE4dGRWRzFKSWVBeUpZWjl4UHBJbTUtc0xqWFh0b251amJWYjFoUDd3SEZkc3M4SzRseEI3cm5SWkNVMFk1dk9wRnRRSVpjaTU5LUpLR0tNQmRiT1lPSGRnX0NKNzJtNGg1V3p0QUdVM2FweW44Vk5pdU5rLXRCRzAxRWg0NnI3WUJuTVJrbDQzTVVHZi01SFdRT2c?oc=5",
+          "published_date": "Wed, 09 Dec 2026 18:48:26 GMT",
+          "time": "Wed, 09 Dec 2026 18:48:26 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Sanford Herald",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Sanford Herald",
+          "source": "The Sanford Herald",
+          "sourceLabel": "The Sanford Herald",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "acbf67da345e7e21",
+      "title": "NASA-Italy Moon Base Deal: Italy Will Build the First Home on the Moon - Diplomacy and Law",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 17:35:50 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 17:35:50 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA-Italy Moon Base Deal: Italy Will Build the First Home on the Moon - Diplomacy and Law",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 17:35:50 GMT",
+          "time": "Wed, 09 Dec 2026 17:35:50 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
+          "summary": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
+          "source": "Diplomacy and Law",
+          "sourceLabel": "Diplomacy and Law",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "c0ca306dd177e0fa",
+      "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 16:14:16 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 16:14:16 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm00a2lDWXBtMUZuaUQ0QlRqOUVZb0pxbk5mLUtQWmpEdzBvaDRJZDFfaEEzT255V1BwN1p1M3pyaGp2RUdJZFNyTEJJRjdsZlFKM0J5aFhRQ1hZRGtLcmFJUkZBTG8zLXBvR1k4UHlNX0VQZFVHZmNpY0RqMkY1OUFaaFdjbFN5Y21jQzdJS2hVOFBwdE9ZZUVTOUpILS1UTWfSAacBQVVfeXFMTnhScUxkWjU4YkkyQ0dWZGxFSW53WmNSS2ptbTVRWHhLM0hwSUpFelRNTlRHcVJ3WEk3VkJnQmFlVlI4aXVBd0pBc05ITzBYNmtkTXdSa1k1RWp5REhsOG1pM0Q0STNKei10MDQ5OWRiRzRXZEw4TktpcENpdWlGS2pJMGpMblBpSkhxSjA4YWVoSExVOTJWTlE2ZmppaXR5ZzhUdzlOZ00?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm00a2lDWXBtMUZuaUQ0QlRqOUVZb0pxbk5mLUtQWmpEdzBvaDRJZDFfaEEzT255V1BwN1p1M3pyaGp2RUdJZFNyTEJJRjdsZlFKM0J5aFhRQ1hZRGtLcmFJUkZBTG8zLXBvR1k4UHlNX0VQZFVHZmNpY0RqMkY1OUFaaFdjbFN5Y21jQzdJS2hVOFBwdE9ZZUVTOUpILS1UTWfSAacBQVVfeXFMTnhScUxkWjU4YkkyQ0dWZGxFSW53WmNSS2ptbTVRWHhLM0hwSUpFelRNTlRHcVJ3WEk3VkJnQmFlVlI4aXVBd0pBc05ITzBYNmtkTXdSa1k1RWp5REhsOG1pM0Q0STNKei10MDQ5OWRiRzRXZEw4TktpcENpdWlGS2pJMGpMblBpSkhxSjA4YWVoSExVOTJWTlE2ZmppaXR5ZzhUdzlOZ00?oc=5",
+          "published_date": "Wed, 09 Dec 2026 16:14:16 GMT",
+          "time": "Wed, 09 Dec 2026 16:14:16 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: ABC News - Breaking News, Latest News and Videos",
+          "summary": "Fallback discovery via Google News RSS; publisher: ABC News - Breaking News, Latest News and Videos",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "sourceLabel": "ABC News - Breaking News, Latest News and Videos",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "99d3fbdcc8fb6ead",
+      "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "uk"
+      ],
+      "firstSeen": "Wed, 09 Dec 2026 12:24:05 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 12:24:05 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5",
+          "published_date": "Wed, 09 Dec 2026 12:24:05 GMT",
+          "time": "Wed, 09 Dec 2026 12:24:05 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
+          "summary": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
+          "source": "UkrMedia News",
+          "sourceLabel": "UkrMedia News",
+          "sourceType": "fallback-news",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "d02415e5e3301008",
+      "title": "Costa Rica makes record-breaking drug seizure off the Pacific coast with help from U.S. - CBS News",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 12:13:44 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 12:13:44 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjl5YXJWWEE2ODdsbmVSWmh0VG54NjhfMU0wOTNMYWRSV1FXLXNDWW0yblBXY3BPTVYxVGR6N0lDU0t1VFlzdDFDcUZyWVlpNm9RLUlhUEh6Ni1UemtKenlOTzVRVHduNWxNQmpTWV82ZG1iMHp5bWlEeDRGdUQ2YmZUd2stUjdZYVE?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Costa Rica makes record-breaking drug seizure off the Pacific coast with help from U.S. - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjl5YXJWWEE2ODdsbmVSWmh0VG54NjhfMU0wOTNMYWRSV1FXLXNDWW0yblBXY3BPTVYxVGR6N0lDU0t1VFlzdDFDcUZyWVlpNm9RLUlhUEh6Ni1UemtKenlOTzVRVHduNWxNQmpTWV82ZG1iMHp5bWlEeDRGdUQ2YmZUd2stUjdZYVE?oc=5",
+          "published_date": "Wed, 09 Dec 2026 12:13:44 GMT",
+          "time": "Wed, 09 Dec 2026 12:13:44 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "summary": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "source": "CBS News",
+          "sourceLabel": "CBS News",
+          "sourceType": "fallback-news",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "1d791296788e94dd",
+      "title": "America is spending $3.5 billion a day in interest on the national debt—and Trump’s grand plan for tariff revenues doesn’t even cover 20% of the cost - Fortune",
+      "category": "economic",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "america"
+      ],
+      "firstSeen": "Wed, 09 Dec 2026 11:54:00 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 11:54:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "America is spending $3.5 billion a day in interest on the national debt—and Trump’s grand plan for tariff revenues doesn’t even cover 20% of the cost - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5",
+          "published_date": "Wed, 09 Dec 2026 11:54:00 GMT",
+          "time": "Wed, 09 Dec 2026 11:54:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Fortune",
+          "summary": "Fallback discovery via Google News RSS; publisher: Fortune",
+          "source": "Fortune",
+          "sourceLabel": "Fortune",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2050,72 +1792,6 @@
           "summary": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
           "source": "US Southern Command (SOUTHCOM) (.mil)",
           "sourceLabel": "US Southern Command (SOUTHCOM) (.mil)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "99d3fbdcc8fb6ead",
-      "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "uk"
-      ],
-      "firstSeen": "Wed, 02 Dec 2026 15:38:43 GMT",
-      "lastSeen": "Wed, 02 Dec 2026 15:38:43 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5",
-          "published_date": "Wed, 02 Dec 2026 15:38:43 GMT",
-          "time": "Wed, 02 Dec 2026 15:38:43 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
-          "summary": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
-          "source": "UkrMedia News",
-          "sourceLabel": "UkrMedia News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "b0a25ba1b3fcdec4",
-      "title": "U.S. Caribbean Strike Kills Six on Suspected Drug Boat Without Proof, SOUTHCOM Says - The SOFX Report",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 02 Dec 2026 04:09:44 GMT",
-      "lastSeen": "Wed, 02 Dec 2026 04:09:44 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1Q5UW5VX1UwWUtWQi1lNzdWNUs4NVhrampXMnNQMWNpTGtyNEdZZHdkQ2hZSkpIQlAxYk15RnBfMkNCTFRQZ2RoclZrbzRkM3Y3Qm55UFVvU1A3OVdleXEzeG1VdEVqaXJYWGE5RXlUNXc1amJiMi1hVmwzb3AwSl9MaEUyblJvODFDWW45SjRNaUlPUUtPZHVsdXdaT3llN1VQLTdB?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "U.S. Caribbean Strike Kills Six on Suspected Drug Boat Without Proof, SOUTHCOM Says - The SOFX Report",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1Q5UW5VX1UwWUtWQi1lNzdWNUs4NVhrampXMnNQMWNpTGtyNEdZZHdkQ2hZSkpIQlAxYk15RnBfMkNCTFRQZ2RoclZrbzRkM3Y3Qm55UFVvU1A3OVdleXEzeG1VdEVqaXJYWGE5RXlUNXc1amJiMi1hVmwzb3AwSl9MaEUyblJvODFDWW45SjRNaUlPUUtPZHVsdXdaT3llN1VQLTdB?oc=5",
-          "published_date": "Wed, 02 Dec 2026 04:09:44 GMT",
-          "time": "Wed, 02 Dec 2026 04:09:44 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The SOFX Report",
-          "summary": "Fallback discovery via Google News RSS; publisher: The SOFX Report",
-          "source": "The SOFX Report",
-          "sourceLabel": "The SOFX Report",
           "sourceType": "fallback-news",
           "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
           "credit_metadata": "Google News RSS fallback"
@@ -2445,7 +2121,7 @@
           "source": "The Hill",
           "sourceLabel": "The Hill",
           "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2592,12 +2268,12 @@
       "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
       "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUE?oc=5"
       ],
       "reports": [
         {
           "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUE?oc=5",
           "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
           "time": "Tue, 22 Sep 2026 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
@@ -2901,38 +2577,6 @@
       ]
     },
     {
-      "id": "c8a082bc2e653760",
-      "title": "NASA Names Astronaut Christina Koch Acting Deputy Chief Engineer - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWG1MR3FSRU5xV2txX1R0bUZiUU5hMzRnMDRWMkpBVDQ0YTd2cW4wa0dpUUhWMHFyZXB2Ny1jLWE2SjJiVjVia2gwYTRXeWFzQmt1VDZiVXZ4WUJ5X3lWZVYyWnV2d1NibVdZTlI0ZVdFbU5mYzhpenVBdzRiY1lWNzhUckNISFlFM3NsTkVHNWFFUWdSZ0l1V19PWFhxSnZy?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA Names Astronaut Christina Koch Acting Deputy Chief Engineer - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWG1MR3FSRU5xV2txX1R0bUZiUU5hMzRnMDRWMkpBVDQ0YTd2cW4wa0dpUUhWMHFyZXB2Ny1jLWE2SjJiVjVia2gwYTRXeWFzQmt1VDZiVXZ4WUJ5X3lWZVYyWnV2d1NibVdZTlI0ZVdFbU5mYzhpenVBdzRiY1lWNzhUckNISFlFM3NsTkVHNWFFUWdSZ0l1V19PWFhxSnZy?oc=5",
-          "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "3d71b3f0525cdd30",
       "title": "Katie Zacharia Delivers Powerful Inaugural Briefing as the 37th White House Press Secretary - The White House (.gov)",
       "category": "general",
@@ -2978,12 +2622,12 @@
       "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
       "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0XSAbwBQVVfeXFMUGk5UGZYeW56ZWtveEpWN2czcXZfQ3R5R25pNjI5NmNPa0QzN1BITGtMNktJY0FwblE1RlN4THIxUHlTRE4tYlZNV0lmdXRfbjFUQjZDbG9mVDgwSHJMYnMzUnBQVTV0a0k0cmNCVzV3ZmFueHR5OGJmSFdFeldrUXAxYy1LSnEzTlhJcFJsWDlaa25rU0Q0TEZFTml4YjJpVkd4NzYwZHhqQ2d4WkdsVEVYcXdoSS1ReWZxcVM?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5"
       ],
       "reports": [
         {
           "title": "WATCH: New White House press secretary Katie Zacharia takes few questions in short first briefing - PBS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0XSAbwBQVVfeXFMUGk5UGZYeW56ZWtveEpWN2czcXZfQ3R5R25pNjI5NmNPa0QzN1BITGtMNktJY0FwblE1RlN4THIxUHlTRE4tYlZNV0lmdXRfbjFUQjZDbG9mVDgwSHJMYnMzUnBQVTV0a0k0cmNCVzV3ZmFueHR5OGJmSFdFeldrUXAxYy1LSnEzTlhJcFJsWDlaa25rU0Q0TEZFTml4YjJpVkd4NzYwZHhqQ2d4WkdsVEVYcXdoSS1ReWZxcVM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5",
           "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
           "time": "Tue, 13 Oct 2026 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
@@ -3152,6 +2796,70 @@
           "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "55c3c7d570bc339b",
+      "title": "NASA Selects First Vendors for Space Weather Constellation - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 08 Dec 2026 21:09:23 GMT",
+      "lastSeen": "Tue, 08 Dec 2026 21:09:23 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkp5cU5TXzQwcThqck1OX0gxUmRuZXNyanlHUkZHT2tXdFVtNVE0djFyV2ZLYTFYSnZKWEZwRE1TT1IzNHVLaWwtOHZIMDhqdVdhUlM5UUpXRXlLQ3ZWdFZzeFZYdEVoUlNqcmlGMmotUktKSmxfRXIyRVI4Y1FsV3didmhhb184aUdoa0lIZVZicjJ0ZWY5Mw?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Selects First Vendors for Space Weather Constellation - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkp5cU5TXzQwcThqck1OX0gxUmRuZXNyanlHUkZHT2tXdFVtNVE0djFyV2ZLYTFYSnZKWEZwRE1TT1IzNHVLaWwtOHZIMDhqdVdhUlM5UUpXRXlLQ3ZWdFZzeFZYdEVoUlNqcmlGMmotUktKSmxfRXIyRVI4Y1FsV3didmhhb184aUdoa0lIZVZicjJ0ZWY5Mw?oc=5",
+          "published_date": "Tue, 08 Dec 2026 21:09:23 GMT",
+          "time": "Tue, 08 Dec 2026 21:09:23 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "957ab5e29d55f459",
+      "title": "Dana White: Barack Obama gave me ‘presidential slapping’ after Josh Hokit’s Michelle comment - New York Post",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "lastSeen": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhMY01qd2hZWUZqMy1KYW9FUTBGa1o2azhDa0N0MXkzcHg1UmZWanFTdU1JSlJFTENxQWxUVWx4YW5YWGVERW1ydGJpbGZZUk4tSXBvRGFZbzhfVjJfT21DSlVlWEVVZVllX0JtWDBxOUJFRmMxaDJYOFd0NVNtUU5Uam4yWi03MmJYQ05TLWo1TjNpcmpLQnROU0ZUWnRlODVFNDlRbWdXYTVXbmNTc1pZcDE0YVlSSVdR?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Dana White: Barack Obama gave me ‘presidential slapping’ after Josh Hokit’s Michelle comment - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhMY01qd2hZWUZqMy1KYW9FUTBGa1o2azhDa0N0MXkzcHg1UmZWanFTdU1JSlJFTENxQWxUVWx4YW5YWGVERW1ydGJpbGZZUk4tSXBvRGFZbzhfVjJfT21DSlVlWEVVZVllX0JtWDBxOUJFRmMxaDJYOFd0NVNtUU5Uam4yWi03MmJYQ05TLWo1TjNpcmpLQnROU0ZUWnRlODVFNDlRbWdXYTVXbmNTc1pZcDE0YVlSSVdR?oc=5",
+          "published_date": "Tue, 08 Dec 2026 20:00:00 GMT",
+          "time": "Tue, 08 Dec 2026 20:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: New York Post",
+          "summary": "Fallback discovery via Google News RSS; publisher: New York Post",
+          "source": "New York Post",
+          "sourceLabel": "New York Post",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
