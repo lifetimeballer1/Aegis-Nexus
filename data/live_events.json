@@ -1,91 +1,109 @@
 {
-  "updatedAt": "2026-12-09T23:08:06.568713Z",
+  "updatedAt": "2026-12-10T11:15:27.211901Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
     {
-      "id": "0e155431996e502b",
-      "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
-      "category": "general",
-      "confidence": "high",
-      "reportCount": 3,
-      "sourceCount": 3,
+      "id": "51e1a776173478c7",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
       "sources": [
-        "channelnewsasia.com",
-        "foxnews.com",
-        "bbc.co.uk"
+        "bbc.co.uk",
+        "news.google.com"
       ],
       "anchors": [
-        "uk",
-        "ukraine"
+        "colombia"
       ],
-      "firstSeen": "2026-12-09T19:25:51Z",
-      "lastSeen": "2026-12-09T21:30:00Z",
+      "firstSeen": "2026-12-10T05:57:00Z",
+      "lastSeen": "2026-12-10T06:07:39Z",
       "urls": [
-        "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
-        "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
-        "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5"
       ],
       "reports": [
         {
-          "id": "72b13bac3a34",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
-          "sourceType": "news",
-          "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
-          "summary": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
-          "summary_snippet": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
-          "source": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
-          "url": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
-          "time": "2026-12-09T21:30:00Z",
-          "published_date": "2026-12-09T21:30:00Z",
-          "publishedDate": "2026-12-09T21:30:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "20a6b5de9d55",
-          "sourceLabel": "Fox News Politics",
-          "sourceName": "Fox News Politics",
-          "sourceType": "us-politics",
-          "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
-          "summary": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
-          "summary_snippet": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
-          "source": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
-          "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
-          "time": "2026-12-09T19:35:03Z",
-          "published_date": "2026-12-09T19:35:03Z",
-          "publishedDate": "2026-12-09T19:35:03Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "fox_news_politics",
-            "sourceUrl": "https://moxie.foxnews.com/google-publisher/politics.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "c0b016d99026",
+          "id": "7478f997a84c",
           "sourceLabel": "BBC World",
           "sourceName": "BBC World",
           "sourceType": "international",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "summary_snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "source": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-09T19:25:51Z",
-          "published_date": "2026-12-09T19:25:51Z",
-          "publishedDate": "2026-12-09T19:25:51Z",
+          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+          "summary_snippet": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+          "source": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-10T06:07:39Z",
+          "published_date": "2026-12-10T06:07:39Z",
+          "publishedDate": "2026-12-10T06:07:39Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "ed3d28f2ffdd",
+          "sourceLabel": "Google News — Americas Counter Cartel Coalition",
+          "sourceName": "Google News — Americas Counter Cartel Coalition",
+          "sourceType": "counter-cartel",
+          "title": "Colombia president says his helicopter targeted in drone attack - The Guardian",
+          "summary": "Colombia president says his helicopter targeted in drone attack The Guardian",
+          "summary_snippet": "Colombia president says his helicopter targeted in drone attack The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
+          "time": "2026-12-10T05:57:00Z",
+          "published_date": "2026-12-10T05:57:00Z",
+          "publishedDate": "2026-12-10T05:57:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_americas_counter_cartel_coalition",
+            "sourceUrl": "https://news.google.com/rss/search?q=%22Americas+Counter+Cartel+Coalition%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "98a8b14fa3777e80",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "bbc.co.uk",
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-10T00:27:23Z",
+      "lastSeen": "2026-12-10T00:27:23Z",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "ae1f2a80d64b",
+          "sourceLabel": "BBC World",
+          "sourceName": "BBC World",
+          "sourceType": "international",
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "summary_snippet": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "source": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-10T00:27:23Z",
+          "published_date": "2026-12-10T00:27:23Z",
+          "publishedDate": "2026-12-10T00:27:23Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -95,73 +113,94 @@
             "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
             "feedFormat": "rss"
           }
+        },
+        {
+          "id": "06e6146d733d",
+          "sourceLabel": "Google News — Climate Security",
+          "sourceName": "Google News — Climate Security",
+          "sourceType": "climate-hazard",
+          "title": "Why this super El Niño is raising new questions about our changing climate - BBC",
+          "summary": "Why this super El Niño is raising new questions about our changing climate BBC",
+          "summary_snippet": "Why this super El Niño is raising new questions about our changing climate BBC",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5",
+          "time": "2026-12-10T00:27:23Z",
+          "published_date": "2026-12-10T00:27:23Z",
+          "publishedDate": "2026-12-10T00:27:23Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_climate_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
         }
       ]
     },
     {
-      "id": "df521f9d22ea81c8",
-      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
-      "category": "conflict",
+      "id": "64987ba3b1f8a27d",
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists - The Guardian",
+      "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
         "news.google.com",
-        "aljazeera.com"
+        "theguardian.com"
       ],
-      "anchors": [
-        "yemen"
-      ],
-      "firstSeen": "2026-12-09T17:40:01Z",
-      "lastSeen": "2026-12-09T17:45:40Z",
+      "anchors": [],
+      "firstSeen": "2026-12-10T00:01:12Z",
+      "lastSeen": "2026-12-10T00:03:00Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
-        "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
+        "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
       ],
       "reports": [
         {
-          "id": "deca03c3fce5",
-          "sourceLabel": "Google News — Yemen / Red Sea",
-          "sourceName": "Google News — Yemen / Red Sea",
-          "sourceType": "middle-east-conflict",
-          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
-          "summary": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike Al Jazeera",
-          "summary_snippet": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike Al Jazeera",
-          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
-          "time": "2026-12-09T17:45:40Z",
-          "published_date": "2026-12-09T17:45:40Z",
-          "publishedDate": "2026-12-09T17:45:40Z",
-          "tag": "Breaking",
+          "id": "5e0ab3dc7658",
+          "sourceLabel": "Google News — Climate Security",
+          "sourceName": "Google News — Climate Security",
+          "sourceType": "climate-hazard",
+          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists - The Guardian",
+          "summary": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists The Guardian",
+          "summary_snippet": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
+          "time": "2026-12-10T00:03:00Z",
+          "published_date": "2026-12-10T00:03:00Z",
+          "publishedDate": "2026-12-10T00:03:00Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_yemen_red_sea",
-            "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_climate_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "91675547cbaf",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "id": "5adb862fec7e",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
           "sourceType": "international",
-          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-          "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
-          "summary_snippet": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
-          "source": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-          "time": "2026-12-09T17:40:01Z",
-          "published_date": "2026-12-09T17:40:01Z",
-          "publishedDate": "2026-12-09T17:40:01Z",
-          "tag": "Breaking",
+          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+          "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in",
+          "summary_snippet": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in",
+          "source": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+          "time": "2026-12-10T00:01:12Z",
+          "published_date": "2026-12-10T00:01:12Z",
+          "publishedDate": "2026-12-10T00:01:12Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
             "feedFormat": "rss"
           }
         }
@@ -254,6 +293,54 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWFtWXNBLUpSREVZTmE1MUtsNGhULUlVdnF1OEg2MGpYTzR1MllBMTdKNjhCWkhZcjFSMkV5bEQwS2J3Y1FndG40UXFQVzJjV3dQSm9hWUp2QUJhTlkwWTNJdFdGMTNYVUZmamRibjV0SGFxWlUtWWVwbDN0RWROTU50QjNJVF9ISXVZNjM4MjNaMXUtNTFrUA?oc=5",
           "published_date": "Fri, 26 Jun 2026 12:48:56 GMT",
           "time": "Fri, 26 Jun 2026 12:48:56 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "b6368c4e1b113a3c",
+      "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Mon, 19 Jul 2021 07:00:00 GMT",
+      "lastSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkxLV1ZvZDlhdVA4Q1VxajFrU3NObTF2V0VOVFEycnVnaFU3Vzk4REhHQk5ac2dqLWdKSWlaUFRiR3NYazdmczk3Qlk2SEpGUU1VVWdBYjhPMml4eGRfckNWVlJvSlZqU1ZpLXpfX1YtOUpQUS1XTkNQTG9hU3BuTUFCbElfWTFfbjFPcHMwMWs5OWJJZWFCSGllVmhFUQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
+          "published_date": "Tue, 29 Nov 2022 08:00:00 GMT",
+          "time": "Tue, 29 Nov 2022 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        },
+        {
+          "title": "Statement - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkxLV1ZvZDlhdVA4Q1VxajFrU3NObTF2V0VOVFEycnVnaFU3Vzk4REhHQk5ac2dqLWdKSWlaUFRiR3NYazdmczk3Qlk2SEpGUU1VVWdBYjhPMml4eGRfckNWVlJvSlZqU1ZpLXpfX1YtOUpQUS1XTkNQTG9hU3BuTUFCbElfWTFfbjFPcHMwMWs5OWJJZWFCSGllVmhFUQ?oc=5",
+          "published_date": "Mon, 19 Jul 2021 07:00:00 GMT",
+          "time": "Mon, 19 Jul 2021 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -461,54 +548,6 @@
       ]
     },
     {
-      "id": "47a7d2287122ed94",
-      "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike - South China Morning Post",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "Sun, 06 Dec 2026 22:53:08 GMT",
-      "lastSeen": "Sun, 06 Dec 2026 22:53:08 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZ9IBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGljSnMycnN2aURPWVZjZnJjYXNIOEI5eDFuc3ZFckdMLVdodHpyY2ZJRTFqaXkyeVhVYldjQkxmb3d0SG1WM1poYU92OGxVREZNVE11bVAtdUt2R21Sc0tmQVFvX2RwY3FuSlVsR3NnRmlvQ1JfTFFEUXpsbjI4bzVLUmdOV1l3WWJ6V25oVlRsb2Z4RHdRQlB1djlveVlYM20yZnY3enJDYk9EUHZSZEUxT2YtQdIBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZ9IBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
-          "published_date": "Sun, 06 Dec 2026 22:53:08 GMT",
-          "time": "Sun, 06 Dec 2026 22:53:08 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
-          "summary": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
-          "source": "South China Morning Post",
-          "sourceLabel": "South China Morning Post",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "US military kills 2 in strike on alleged drug boat in Caribbean - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGljSnMycnN2aURPWVZjZnJjYXNIOEI5eDFuc3ZFckdMLVdodHpyY2ZJRTFqaXkyeVhVYldjQkxmb3d0SG1WM1poYU92OGxVREZNVE11bVAtdUt2R21Sc0tmQVFvX2RwY3FuSlVsR3NnRmlvQ1JfTFFEUXpsbjI4bzVLUmdOV1l3WWJ6V25oVlRsb2Z4RHdRQlB1djlveVlYM20yZnY3enJDYk9EUHZSZEUxT2YtQdIBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
-          "published_date": "Sun, 06 Dec 2026 22:53:08 GMT",
-          "time": "Sun, 06 Dec 2026 22:53:08 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
-          "summary": "Fallback discovery via Google News RSS; publisher: South China Morning Post",
-          "source": "South China Morning Post",
-          "sourceLabel": "South China Morning Post",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "7b6902e657dd2984",
       "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
       "category": "diplomatic",
@@ -556,74 +595,6 @@
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "402af7cc6e89de8b",
-      "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "yemen"
-      ],
-      "firstSeen": "2026-12-09T18:00:52Z",
-      "lastSeen": "2026-12-09T18:00:52Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "f5b768e14f05",
-          "sourceLabel": "Google News — Iran Israel",
-          "sourceName": "Google News — Iran Israel",
-          "sourceType": "middle-east-conflict",
-          "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments ",
-          "summary": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
-          "summary_snippet": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
-          "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaC0wTHNFNXdhUFBmdmZ2UlFUQmdBdVpURW56dFl6ZXVvSDJqb2RsbW9sZlY2a3ltWkdSMklyVjZXczI0RVdnbTZnVjhwVEtwRWZNaG8yRTNIUGRFLTBzQXo2b0JFcWdYR3Z4cjByR0dSMS1mRWJDVkVBNmtfOFRvLW82aGhQM0ExcVVwYXhaX2dFWGxkN3ZKWmwwRy1aUHlyTEpiNTNPc2RUNnJqX0E0RnVibVlua3g1TGUxcmd3bTliWFpjOUlJbFZieWpfN3ZFRFh1Z0s5NA?oc=5",
-          "time": "2026-12-09T18:00:52Z",
-          "published_date": "2026-12-09T18:00:52Z",
-          "publishedDate": "2026-12-09T18:00:52Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "a182b1e43476",
-          "sourceLabel": "Google News — Iran Israel",
-          "sourceName": "Google News — Iran Israel",
-          "sourceType": "middle-east-conflict",
-          "title": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments ",
-          "summary": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
-          "summary_snippet": "Yemen's Houthis struck one of the Saudi capital's tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. | via ANC 24/7 Link to full story in the comments section. Facebook",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGkyNVpXX1V5eG12c1d6V3p6cnFfdVJjX1h3bTBVcmFqcTgwNFpDV3ZMWjZrRTFENkwwVHc5a2J6UGhRZFFMb0RJUF9VT3g3eFphaVBibURPOU5BQVdDTWYxbWJXWlRlSW80ZG04REVpSk1Md1NJbmFUb2hKQURPQzBPd0Y3VTFBWGhzVEtzajZqQU5PVWR1UmVxYnhXOFFObDZqWEttUFBLYV81SGhlY3lvZ2ROSkpkRlFpWG8wMTRCTTNCT0kyODR5UDdMUjB4WWZOd3Z3?oc=5",
-          "time": "2026-12-09T18:00:52Z",
-          "published_date": "2026-12-09T18:00:52Z",
-          "publishedDate": "2026-12-09T18:00:52Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
         }
       ]
     },
@@ -935,12 +906,12 @@
       "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5"
       ],
       "reports": [
         {
           "title": "NATO says ‘prepared’ for any threat over possible Iranian strikes on US military targets in Europe - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5",
           "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
           "time": "Wed, 19 Aug 2026 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: Anadolu Ajansı",
@@ -1085,40 +1056,6 @@
       ]
     },
     {
-      "id": "0f10f42d81a615e0",
-      "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
-      "lastSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5",
-          "published_date": "Wed, 12 Nov 2025 08:00:00 GMT",
-          "time": "Wed, 12 Nov 2025 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "0851150399382d38",
       "title": "Hegseth cautions that ICC may investigate US boat strikes in Latin America - Al Jazeera",
       "category": "general",
@@ -1180,6 +1117,40 @@
           "sourceLabel": "PBS",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "fc5d7083c2586de5",
+      "title": "Spotlight on Gaza - Welcome to the United Nations",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "gaza"
+      ],
+      "firstSeen": "Wed, 11 Mar 2026 19:34:36 GMT",
+      "lastSeen": "Wed, 11 Mar 2026 19:34:36 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JODM2WHFNV3U5d29QeFRsWmVfWElFTEhKU0JwOEMzOVdzRlV5eHotMEhoNnE5TmdXMTBDSVFsdUFRZDFINUJPenNOVmdES1FE?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Spotlight on Gaza - Welcome to the United Nations",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JODM2WHFNV3U5d29QeFRsWmVfWElFTEhKU0JwOEMzOVdzRlV5eHotMEhoNnE5TmdXMTBDSVFsdUFRZDFINUJPenNOVmdES1FE?oc=5",
+          "published_date": "Wed, 11 Mar 2026 19:34:36 GMT",
+          "time": "Wed, 11 Mar 2026 19:34:36 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Welcome to the United Nations",
+          "summary": "Fallback discovery via Google News RSS; publisher: Welcome to the United Nations",
+          "source": "Welcome to the United Nations",
+          "sourceLabel": "Welcome to the United Nations",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1249,6 +1220,40 @@
       ]
     },
     {
+      "id": "23e7cffbae1722f4",
+      "title": "WATCH: Trump hosts Hanukkah reception at the White House - PBS",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "uk"
+      ],
+      "firstSeen": "Wed, 09 Dec 2026 23:00:45 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 23:00:45 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElnZkJzN1hueVNmZ0wxWFVaQjVfSzRTd1JzTGtJUWhmemVCUW1jbkU1TzAxQUhfWmw5bGxLQ0Nvc1FRdG92TXNBZWlvS3dQcVZWWVpmVm9zd1dtcXhIczQyTzJxamtTN1Z4RDEwZXlLNnZqSDJ0RDFTWEVTQUlsLWk3N1RDLWpzN0JzcTNQbFl3QXc4VXQ3dA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "WATCH: Trump hosts Hanukkah reception at the White House - PBS",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElnZkJzN1hueVNmZ0wxWFVaQjVfSzRTd1JzTGtJUWhmemVCUW1jbkU1TzAxQUhfWmw5bGxLQ0Nvc1FRdG92TXNBZWlvS3dQcVZWWVpmVm9zd1dtcXhIczQyTzJxamtTN1Z4RDEwZXlLNnZqSDJ0RDFTWEVTQUlsLWk3N1RDLWpzN0JzcTNQbFl3QXc4VXQ3dA?oc=5",
+          "published_date": "Wed, 09 Dec 2026 23:00:45 GMT",
+          "time": "Wed, 09 Dec 2026 23:00:45 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
+          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
+          "source": "PBS",
+          "sourceLabel": "PBS",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "8a8a9645a0b76441",
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Reuters",
       "category": "general",
@@ -1274,70 +1279,6 @@
           "summary": "Fallback discovery via Google News RSS; publisher: Reuters",
           "source": "Reuters",
           "sourceLabel": "Reuters",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "d1b2ed90ab6479f0",
-      "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Yahoo",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 22:30:05 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 22:30:05 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFNTNXBab1Vqb1ZPTzVKa1FReEFwU2pPc284U0lXRUJ6MHE0U3VGLXZRTjh6UjZ6THIxV2N3OEV6UktHRTVhY3lVYVNVX0dnMkRpNGhzRjcxTDJVaDFFUjdKT1JjMEp5YXZNT2YzRnZHNjVUdEhjR01NTFAxSl9POUtDTWVkTENJbEdEOEdueEFkV1VQb0ctNQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFNTNXBab1Vqb1ZPTzVKa1FReEFwU2pPc284U0lXRUJ6MHE0U3VGLXZRTjh6UjZ6THIxV2N3OEV6UktHRTVhY3lVYVNVX0dnMkRpNGhzRjcxTDJVaDFFUjdKT1JjMEp5YXZNT2YzRnZHNjVUdEhjR01NTFAxSl9POUtDTWVkTENJbEdEOEdueEFkV1VQb0ctNQ?oc=5",
-          "published_date": "Wed, 09 Dec 2026 22:30:05 GMT",
-          "time": "Wed, 09 Dec 2026 22:30:05 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Yahoo",
-          "summary": "Fallback discovery via Google News RSS; publisher: Yahoo",
-          "source": "Yahoo",
-          "sourceLabel": "Yahoo",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "7f28ce051236991f",
-      "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 22:11:47 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 22:11:47 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
-          "published_date": "Wed, 09 Dec 2026 22:11:47 GMT",
-          "time": "Wed, 09 Dec 2026 22:11:47 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "source": "Al Jazeera",
-          "sourceLabel": "Al Jazeera",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -1377,8 +1318,8 @@
       ]
     },
     {
-      "id": "6d94236e8c614375",
-      "title": "NASA unveils Moon base design for humans to live on - NonStop Local KHQ",
+      "id": "d2459205b67fdf1e",
+      "title": "NASA unveils Moon base design for humans to live on - wyomingnewsnow.tv",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -1390,50 +1331,18 @@
       "firstSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
       "lastSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlozZ0UxRTd2QldpUVpzeFEyaGFrS2Jka2pmZjdOcC1qVS1zd3ZRV1VtUXhBbnhxUXVjM3o1NVM2UVNia1dxbjlXY1lsdnd1QXdjajJkTG95LWhLSUdWTTlQb3dSSFdRR25hbjduaXRqd1FYZkhRQnJZR1pPSGtCdmpEaDA1ZENsOFlacDB3TTRqVWNSTV9sczBzLXpOb2VxNTEzZVBtZlRnZkhmdG9xa0RCc1RFMVZTOXRVQktrajdYcDIyNjlNYjFmeFExTGE4UEZZ?oc=5"
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQTVBMnpJQWpqc0Nsc2RjUVlwdkRpNkFTaV81bnhHam1xWlNnRmVKblNJTlVGblBwcGJ5NGRHcHExYjBvOUJaVUVFSW5Sc0FMaTNTY0l3SnktUXhNUVc3NkNYSm9rbnJhVXhUT044OXpremxNYmRFSGVzQTJ4ZTBVM0U2Y0VBS0VLTlNnbWZ4ZE9jRG04UmhzNGJ4ZW5XbDd6dXBPZkczckEtY0hua2xDTmxGeE00TUxOc2lwczJ0MnBkRDVHYzIzdThIQlI2WTkzeUoxeUk3TUhzSEZyNFE?oc=5"
       ],
       "reports": [
         {
-          "title": "NASA unveils Moon base design for humans to live on - NonStop Local KHQ",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlozZ0UxRTd2QldpUVpzeFEyaGFrS2Jka2pmZjdOcC1qVS1zd3ZRV1VtUXhBbnhxUXVjM3o1NVM2UVNia1dxbjlXY1lsdnd1QXdjajJkTG95LWhLSUdWTTlQb3dSSFdRR25hbjduaXRqd1FYZkhRQnJZR1pPSGtCdmpEaDA1ZENsOFlacDB3TTRqVWNSTV9sczBzLXpOb2VxNTEzZVBtZlRnZkhmdG9xa0RCc1RFMVZTOXRVQktrajdYcDIyNjlNYjFmeFExTGE4UEZZ?oc=5",
+          "title": "NASA unveils Moon base design for humans to live on - wyomingnewsnow.tv",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQTVBMnpJQWpqc0Nsc2RjUVlwdkRpNkFTaV81bnhHam1xWlNnRmVKblNJTlVGblBwcGJ5NGRHcHExYjBvOUJaVUVFSW5Sc0FMaTNTY0l3SnktUXhNUVc3NkNYSm9rbnJhVXhUT044OXpremxNYmRFSGVzQTJ4ZTBVM0U2Y0VBS0VLTlNnbWZ4ZE9jRG04UmhzNGJ4ZW5XbDd6dXBPZkczckEtY0hua2xDTmxGeE00TUxOc2lwczJ0MnBkRDVHYzIzdThIQlI2WTkzeUoxeUk3TUhzSEZyNFE?oc=5",
           "published_date": "Wed, 09 Dec 2026 18:48:26 GMT",
           "time": "Wed, 09 Dec 2026 18:48:26 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NonStop Local KHQ",
-          "summary": "Fallback discovery via Google News RSS; publisher: NonStop Local KHQ",
-          "source": "NonStop Local KHQ",
-          "sourceLabel": "NonStop Local KHQ",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "b6f9d16d40bd3eee",
-      "title": "NASA unveils Moon base design for humans to live on - The Sanford Herald",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0JEVkV3TnZSa0EycFYwdGk4SWotRFZ6bzNsWHVYdGR6Z2llTmF2dzJ5S1VVZk5KYTFSdFlSelNuQzV6aGJCYXltbWE4dGRWRzFKSWVBeUpZWjl4UHBJbTUtc0xqWFh0b251amJWYjFoUDd3SEZkc3M4SzRseEI3cm5SWkNVMFk1dk9wRnRRSVpjaTU5LUpLR0tNQmRiT1lPSGRnX0NKNzJtNGg1V3p0QUdVM2FweW44Vk5pdU5rLXRCRzAxRWg0NnI3WUJuTVJrbDQzTVVHZi01SFdRT2c?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA unveils Moon base design for humans to live on - The Sanford Herald",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0JEVkV3TnZSa0EycFYwdGk4SWotRFZ6bzNsWHVYdGR6Z2llTmF2dzJ5S1VVZk5KYTFSdFlSelNuQzV6aGJCYXltbWE4dGRWRzFKSWVBeUpZWjl4UHBJbTUtc0xqWFh0b251amJWYjFoUDd3SEZkc3M4SzRseEI3cm5SWkNVMFk1dk9wRnRRSVpjaTU5LUpLR0tNQmRiT1lPSGRnX0NKNzJtNGg1V3p0QUdVM2FweW44Vk5pdU5rLXRCRzAxRWg0NnI3WUJuTVJrbDQzTVVHZi01SFdRT2c?oc=5",
-          "published_date": "Wed, 09 Dec 2026 18:48:26 GMT",
-          "time": "Wed, 09 Dec 2026 18:48:26 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Sanford Herald",
-          "summary": "Fallback discovery via Google News RSS; publisher: The Sanford Herald",
-          "source": "The Sanford Herald",
-          "sourceLabel": "The Sanford Herald",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: wyomingnewsnow.tv",
+          "summary": "Fallback discovery via Google News RSS; publisher: wyomingnewsnow.tv",
+          "source": "wyomingnewsnow.tv",
+          "sourceLabel": "wyomingnewsnow.tv",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
@@ -1451,8 +1360,8 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 17:35:50 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 17:35:50 GMT",
+      "firstSeen": "Wed, 09 Dec 2026 16:35:50 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 16:35:50 GMT",
       "urls": [
         "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5"
       ],
@@ -1460,8 +1369,8 @@
         {
           "title": "NASA-Italy Moon Base Deal: Italy Will Build the First Home on the Moon - Diplomacy and Law",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5",
-          "published_date": "Wed, 09 Dec 2026 17:35:50 GMT",
-          "time": "Wed, 09 Dec 2026 17:35:50 GMT",
+          "published_date": "Wed, 09 Dec 2026 16:35:50 GMT",
+          "time": "Wed, 09 Dec 2026 16:35:50 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
           "summary": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
           "source": "Diplomacy and Law",
@@ -1505,9 +1414,9 @@
       ]
     },
     {
-      "id": "99d3fbdcc8fb6ead",
-      "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
-      "category": "conflict",
+      "id": "734850ae7dbbb0db",
+      "title": "Trump Remarks at Second Hanukkah Reception at White House - C-SPAN",
+      "category": "general",
       "confidence": "low",
       "reportCount": 1,
       "sourceCount": 1,
@@ -1517,153 +1426,23 @@
       "anchors": [
         "uk"
       ],
-      "firstSeen": "Wed, 09 Dec 2026 12:24:05 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 12:24:05 GMT",
+      "firstSeen": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 05:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG1UNExHdnUxcV81YTJzYzZSMVdGdVhYUDVsb1ZQd0t4MVlYVHV3Z1U4N3hSeXpxanVrMHA4ajNSeEtMZjdPZ21hdE1naTNxeHhhQ3hYOWlLVkRZZVUyemVWSUcteVB6cDFwVVNfUkV0cl9DS3Fnc0VnWXU3TExNR1lMU2d4bDRGV1o1SjVNR2d0WjJhcDRlM1ZuYUFUTFVhdkZVc1oxRjlUSW9YeTVYM1RYb0c?oc=5"
       ],
       "reports": [
         {
-          "title": "US military strikes drug vessel in Caribbean Sea, killing six people - UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLU3dvY0dWRFl6b2JsLUpxNHF5YXVycHQ4ODNDV0l5dVVrODZmUjFMeUxobVdoVERnbkVJV2U3RUJiaVBaQTkwbG1yQzljYmpGSVB1ZkdSNk0yV1pob1VMSTNzZDdVSGdMVVdqQ29Lc01heEJtVU80?oc=5",
-          "published_date": "Wed, 09 Dec 2026 12:24:05 GMT",
-          "time": "Wed, 09 Dec 2026 12:24:05 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
-          "summary": "Fallback discovery via Google News RSS; publisher: UkrMedia News",
-          "source": "UkrMedia News",
-          "sourceLabel": "UkrMedia News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "d02415e5e3301008",
-      "title": "Costa Rica makes record-breaking drug seizure off the Pacific coast with help from U.S. - CBS News",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 12:13:44 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 12:13:44 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjl5YXJWWEE2ODdsbmVSWmh0VG54NjhfMU0wOTNMYWRSV1FXLXNDWW0yblBXY3BPTVYxVGR6N0lDU0t1VFlzdDFDcUZyWVlpNm9RLUlhUEh6Ni1UemtKenlOTzVRVHduNWxNQmpTWV82ZG1iMHp5bWlEeDRGdUQ2YmZUd2stUjdZYVE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Costa Rica makes record-breaking drug seizure off the Pacific coast with help from U.S. - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjl5YXJWWEE2ODdsbmVSWmh0VG54NjhfMU0wOTNMYWRSV1FXLXNDWW0yblBXY3BPTVYxVGR6N0lDU0t1VFlzdDFDcUZyWVlpNm9RLUlhUEh6Ni1UemtKenlOTzVRVHduNWxNQmpTWV82ZG1iMHp5bWlEeDRGdUQ2YmZUd2stUjdZYVE?oc=5",
-          "published_date": "Wed, 09 Dec 2026 12:13:44 GMT",
-          "time": "Wed, 09 Dec 2026 12:13:44 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CBS News",
-          "summary": "Fallback discovery via Google News RSS; publisher: CBS News",
-          "source": "CBS News",
-          "sourceLabel": "CBS News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "1d791296788e94dd",
-      "title": "America is spending $3.5 billion a day in interest on the national debt—and Trump’s grand plan for tariff revenues doesn’t even cover 20% of the cost - Fortune",
-      "category": "economic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "america"
-      ],
-      "firstSeen": "Wed, 09 Dec 2026 11:54:00 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 11:54:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "America is spending $3.5 billion a day in interest on the national debt—and Trump’s grand plan for tariff revenues doesn’t even cover 20% of the cost - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5",
-          "published_date": "Wed, 09 Dec 2026 11:54:00 GMT",
-          "time": "Wed, 09 Dec 2026 11:54:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Fortune",
-          "summary": "Fallback discovery via Google News RSS; publisher: Fortune",
-          "source": "Fortune",
-          "sourceLabel": "Fortune",
+          "title": "Trump Remarks at Second Hanukkah Reception at White House - C-SPAN",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG1UNExHdnUxcV81YTJzYzZSMVdGdVhYUDVsb1ZQd0t4MVlYVHV3Z1U4N3hSeXpxanVrMHA4ajNSeEtMZjdPZ21hdE1naTNxeHhhQ3hYOWlLVkRZZVUyemVWSUcteVB6cDFwVVNfUkV0cl9DS3Fnc0VnWXU3TExNR1lMU2d4bDRGV1o1SjVNR2d0WjJhcDRlM1ZuYUFUTFVhdkZVc1oxRjlUSW9YeTVYM1RYb0c?oc=5",
+          "published_date": "Wed, 09 Dec 2026 05:00:00 GMT",
+          "time": "Wed, 09 Dec 2026 05:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: C-SPAN",
+          "summary": "Fallback discovery via Google News RSS; publisher: C-SPAN",
+          "source": "C-SPAN",
+          "sourceLabel": "C-SPAN",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "b302c766b181232d",
-      "title": "NASA picks Rocket Lab and Impulse Space as first vendors for Geospace Dynamics Constellation - CASRAI",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 03:03:02 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 03:03:02 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEd4T3gtblpqQlNJQ2JMQ2RvOUlCT3Q0Q3Y4Nm1XZ2ZFZXZVUUxQTElPQXlpcXhvdkVWQzNFQ05lOFBtdVE2cEhOejlpNzVuc2IybXJUSEJCUUxZS0w3R0JzaGpvNmkxQTA1X1VaM2o2Ny1YdGhXMDRzSm1KakE2SEUweW5YQjA3bXByeGJERG5nQWktUWc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA picks Rocket Lab and Impulse Space as first vendors for Geospace Dynamics Constellation - CASRAI",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEd4T3gtblpqQlNJQ2JMQ2RvOUlCT3Q0Q3Y4Nm1XZ2ZFZXZVUUxQTElPQXlpcXhvdkVWQzNFQ05lOFBtdVE2cEhOejlpNzVuc2IybXJUSEJCUUxZS0w3R0JzaGpvNmkxQTA1X1VaM2o2Ny1YdGhXMDRzSm1KakE2SEUweW5YQjA3bXByeGJERG5nQWktUWc?oc=5",
-          "published_date": "Wed, 09 Dec 2026 03:03:02 GMT",
-          "time": "Wed, 09 Dec 2026 03:03:02 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CASRAI",
-          "summary": "Fallback discovery via Google News RSS; publisher: CASRAI",
-          "source": "CASRAI",
-          "sourceLabel": "CASRAI",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "fd2550c45b918f54",
-      "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’ - Al Jazeera",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 01:26:03 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 01:26:03 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUhBX0ZCVUxzUEpScndtb3lnNVZObVJSRGZuVWpHUTVCYllaaFpLYlFFNnkydTRZYV9rSWpQTDRHUFNkenlxNmlNRTJZV3lVOGZ0OVQ3a2FrTjh0cUNoLW05dEF2M3VubExqZ25PcnNDU2laR2x5RUdtZ2hhcDlnVmtFNUh0ak5WRFVKc1hnX0xwSzdOM0xRZ2t6cTFGUFk4a0hsTWZIdjRyRE3SAbABQVVfeXFMUGJ2bmJCY2dmUVdPRFZaSmZiWWEyY0duNmpHbG1NcnV3Mkk0TjVyM01XcENUX0JTeXRKNW1WRDVadWVaZnUxeVJLNDhCb0o4LTFYcVFPUFhnVlFfV1VlczkybXBjc1FkRVduOUxrbzM5OFF3SjZ4UGlxSUNMdEp4c29wX2ZoczlaamlpTnB1Z3BUZlJ4U2hWYngwNmt2OGpoTFlpYUtWek9FS0ZHWVBiMlQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’ - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUhBX0ZCVUxzUEpScndtb3lnNVZObVJSRGZuVWpHUTVCYllaaFpLYlFFNnkydTRZYV9rSWpQTDRHUFNkenlxNmlNRTJZV3lVOGZ0OVQ3a2FrTjh0cUNoLW05dEF2M3VubExqZ25PcnNDU2laR2x5RUdtZ2hhcDlnVmtFNUh0ak5WRFVKc1hnX0xwSzdOM0xRZ2t6cTFGUFk4a0hsTWZIdjRyRE3SAbABQVVfeXFMUGJ2bmJCY2dmUVdPRFZaSmZiWWEyY0duNmpHbG1NcnV3Mkk0TjVyM01XcENUX0JTeXRKNW1WRDVadWVaZnUxeVJLNDhCb0o4LTFYcVFPUFhnVlFfV1VlczkybXBjc1FkRVduOUxrbzM5OFF3SjZ4UGlxSUNMdEp4c29wX2ZoczlaamlpTnB1Z3BUZlJ4U2hWYngwNmt2OGpoTFlpYUtWek9FS0ZHWVBiMlQ?oc=5",
-          "published_date": "Wed, 09 Dec 2026 01:26:03 GMT",
-          "time": "Wed, 09 Dec 2026 01:26:03 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "source": "Al Jazeera",
-          "sourceLabel": "Al Jazeera",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1696,6 +1475,38 @@
           "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "949a03f0a97ff1fd",
+      "title": "US military launches operations with Ecuador’s forces against ‘narco-terrorists’ - The Hill",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 04 Mar 2026 08:00:00 GMT",
+      "lastSeen": "Wed, 04 Mar 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHl5MWI2eWZnNGxjQXFqLUtEUDFrNkNpNkVlZmZWTnF5cjd5cXEyZ0RpU1FsTHJ4R0o1MFJXNkM2dWZZWkM0RFo2SGNaWXl1emZ6U1RhMDBtOGtEY2hGa0dfVkoyMjJScEUzRDFEREcwREpqZEtkZVE2UWJNNUtJblBXR0N0UdIBiwFBVV95cUxNY0RQYTllRjJHcks2dWRiQVJtZE9TTkJmZGZDR0lpelRjc1Z3TVhZTDVualFIMDM4UW92WE5vS1ZRenJoamtMYldtNVQ2d1hvbENCVkpqcUpHOWtsLXdad293X3Zrc2xJN3JMOW82Qk0ydktBY29PTDY2RFNZUnVvRGFIZmpWcnBWX2Y0?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "US military launches operations with Ecuador’s forces against ‘narco-terrorists’ - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHl5MWI2eWZnNGxjQXFqLUtEUDFrNkNpNkVlZmZWTnF5cjd5cXEyZ0RpU1FsTHJ4R0o1MFJXNkM2dWZZWkM0RFo2SGNaWXl1emZ6U1RhMDBtOGtEY2hGa0dfVkoyMjJScEUzRDFEREcwREpqZEtkZVE2UWJNNUtJblBXR0N0UdIBiwFBVV95cUxNY0RQYTllRjJHcks2dWRiQVJtZE9TTkJmZGZDR0lpelRjc1Z3TVhZTDVualFIMDM4UW92WE5vS1ZRenJoamtMYldtNVQ2d1hvbENCVkpqcUpHOWtsLXdad293X3Zrc2xJN3JMOW82Qk0ydktBY29PTDY2RFNZUnVvRGFIZmpWcnBWX2Y0?oc=5",
+          "published_date": "Wed, 04 Mar 2026 08:00:00 GMT",
+          "time": "Wed, 04 Mar 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Hill",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Hill",
+          "source": "The Hill",
+          "sourceLabel": "The Hill",
+          "sourceType": "fallback-news",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1762,38 +1573,6 @@
           "sourceLabel": "European Command (.mil)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "8cefa4bd864e9969",
-      "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5",
-          "published_date": "Wed, 02 Sep 2026 07:00:00 GMT",
-          "time": "Wed, 02 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
-          "summary": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
-          "source": "US Southern Command (SOUTHCOM) (.mil)",
-          "sourceLabel": "US Southern Command (SOUTHCOM) (.mil)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1995,40 +1774,6 @@
       ]
     },
     {
-      "id": "b6368c4e1b113a3c",
-      "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
-      "lastSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
-          "published_date": "Tue, 29 Nov 2022 08:00:00 GMT",
-          "time": "Tue, 29 Nov 2022 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "9727722a688cd52a",
       "title": "Security Council LIVE: Updates on Gaza, West Bank amid regional tensions - UN News",
       "category": "general",
@@ -2121,14 +1866,14 @@
           "source": "The Hill",
           "sourceLabel": "The Hill",
           "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
     },
     {
-      "id": "89df052c30096af7",
-      "title": "US SOUTHCOM to Visit Belize - Greater Belize Media",
+      "id": "e50b0b93d6017927",
+      "title": "‘This is unprecedented’: Trump’s media bans upend White House coverage - Poynter",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -2137,23 +1882,23 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE45MFdfR0Z5V0lIRTJnMUt2clBLcG05dC1na01jaElVd2xKNldadTNVSHVaMWh6M3NhdnNYM29OeVJ5REt6U3h1RVltVkc3WFRyRHhRaVVzVUJrUW12UlJCdGtGeHd2SXlESFE?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPekFXNnRsOWZ0dG5BQVI1YVJwYzdyS29yVkdxaDU0T080c0NCWU8zdVZyQnV6dXU3QldEZk1taWIzS3FwaWxvRVA4dDVfNE51cVh2ZmRfTUtCSG1fRW1DLXhoR1NITURmSlBrc1duUVJDNzZaMC14UWFvZzdWOWtyZEE0Q2h6Yk5uQ1A3bmVOSzM?oc=5"
       ],
       "reports": [
         {
-          "title": "US SOUTHCOM to Visit Belize - Greater Belize Media",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45MFdfR0Z5V0lIRTJnMUt2clBLcG05dC1na01jaElVd2xKNldadTNVSHVaMWh6M3NhdnNYM29OeVJ5REt6U3h1RVltVkc3WFRyRHhRaVVzVUJrUW12UlJCdGtGeHd2SXlESFE?oc=5",
-          "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "time": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Greater Belize Media",
-          "summary": "Fallback discovery via Google News RSS; publisher: Greater Belize Media",
-          "source": "Greater Belize Media",
-          "sourceLabel": "Greater Belize Media",
+          "title": "‘This is unprecedented’: Trump’s media bans upend White House coverage - Poynter",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPekFXNnRsOWZ0dG5BQVI1YVJwYzdyS29yVkdxaDU0T080c0NCWU8zdVZyQnV6dXU3QldEZk1taWIzS3FwaWxvRVA4dDVfNE51cVh2ZmRfTUtCSG1fRW1DLXhoR1NITURmSlBrc1duUVJDNzZaMC14UWFvZzdWOWtyZEE0Q2h6Yk5uQ1A3bmVOSzM?oc=5",
+          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Poynter",
+          "summary": "Fallback discovery via Google News RSS; publisher: Poynter",
+          "source": "Poynter",
+          "sourceLabel": "Poynter",
           "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "fallbackFor": "X @WhiteHouse",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2255,38 +2000,6 @@
       ]
     },
     {
-      "id": "85107df82e2ac8ec",
-      "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUE?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "580f467738d0c693",
       "title": "White House launches 'Trump TV' after ban on major news outlets - NPR",
       "category": "general",
@@ -2312,6 +2025,38 @@
           "summary": "Fallback discovery via Google News RSS; publisher: NPR",
           "source": "NPR",
           "sourceLabel": "NPR",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "85107df82e2ac8ec",
+      "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5",
+          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
+          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
+          "source": "PBS",
+          "sourceLabel": "PBS",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -2833,8 +2578,109 @@
       ]
     },
     {
-      "id": "957ab5e29d55f459",
-      "title": "Dana White: Barack Obama gave me ‘presidential slapping’ after Josh Hokit’s Michelle comment - New York Post",
+      "id": "bd7d27b8ebfb779a",
+      "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato",
+        "russia"
+      ],
+      "firstSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
+      "lastSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5",
+          "published_date": "Tue, 07 Nov 2023 08:00:00 GMT",
+          "time": "Tue, 07 Nov 2023 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "90c2e7589701f036",
+      "title": "White House defends Trump comment to let Iran 'take out' LA and San Diego - BBC",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93cEtTcmRaQm04RTdROTUtUm80V214eGRjaDlLcGh5d0NLcG9Ud1VnM1Vhc1hpTzV5VDI1ZjQ4ZHZqLVZReGFHX2xFOXVEeTVJWThpVm1HNWRQdkU?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "White House defends Trump comment to let Iran 'take out' LA and San Diego - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93cEtTcmRaQm04RTdROTUtUm80V214eGRjaDlLcGh5d0NLcG9Ud1VnM1Vhc1hpTzV5VDI1ZjQ4ZHZqLVZReGFHX2xFOXVEeTVJWThpVm1HNWRQdkU?oc=5",
+          "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "time": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: BBC",
+          "summary": "Fallback discovery via Google News RSS; publisher: BBC",
+          "source": "BBC",
+          "sourceLabel": "BBC",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "414a18814d96b5f3",
+      "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5",
+          "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "time": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
+          "summary": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
+          "source": "Times of San Diego",
+          "sourceLabel": "Times of San Diego",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "088eb82dc58f9a39",
+      "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -2843,23 +2689,151 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Tue, 08 Dec 2026 20:00:00 GMT",
-      "lastSeen": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "firstSeen": "Tue, 06 Jan 2026 17:29:02 GMT",
+      "lastSeen": "Tue, 06 Jan 2026 17:29:02 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhMY01qd2hZWUZqMy1KYW9FUTBGa1o2azhDa0N0MXkzcHg1UmZWanFTdU1JSlJFTENxQWxUVWx4YW5YWGVERW1ydGJpbGZZUk4tSXBvRGFZbzhfVjJfT21DSlVlWEVVZVllX0JtWDBxOUJFRmMxaDJYOFd0NVNtUU5Uam4yWi03MmJYQ05TLWo1TjNpcmpLQnROU0ZUWnRlODVFNDlRbWdXYTVXbmNTc1pZcDE0YVlSSVdR?oc=5"
+        "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5"
       ],
       "reports": [
         {
-          "title": "Dana White: Barack Obama gave me ‘presidential slapping’ after Josh Hokit’s Michelle comment - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhMY01qd2hZWUZqMy1KYW9FUTBGa1o2azhDa0N0MXkzcHg1UmZWanFTdU1JSlJFTENxQWxUVWx4YW5YWGVERW1ydGJpbGZZUk4tSXBvRGFZbzhfVjJfT21DSlVlWEVVZVllX0JtWDBxOUJFRmMxaDJYOFd0NVNtUU5Uam4yWi03MmJYQ05TLWo1TjNpcmpLQnROU0ZUWnRlODVFNDlRbWdXYTVXbmNTc1pZcDE0YVlSSVdR?oc=5",
-          "published_date": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "time": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: New York Post",
-          "summary": "Fallback discovery via Google News RSS; publisher: New York Post",
-          "source": "New York Post",
-          "sourceLabel": "New York Post",
+          "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5",
+          "published_date": "Tue, 06 Jan 2026 17:29:02 GMT",
+          "time": "Tue, 06 Jan 2026 17:29:02 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "source": "The White House (.gov)",
+          "sourceLabel": "The White House (.gov)",
           "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
+          "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "43314375fc6ba191",
+      "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5",
+          "published_date": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "77f41e1122b218fa",
+      "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026 - NASA Science (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 01 Dec 2026 16:17:34 GMT",
+      "lastSeen": "Tue, 01 Dec 2026 16:17:34 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmV6czFITURQMmdFYTVNam1wQzFaaWVWMEV3amxUZV9YaHpCTHIydlA3SzF6SHB6T2pJLVhjbHZjWk96UHVreUx6b2tUYXMzR2xUdkJPZVpWSTBSZkpsdmE2RjJFLWJlaXpSbUpqZHkzaFVzN015T2o2X1RyMVNGdkFuOG9USUpscHluUktFQUcyVHJpb0xRWVpKZ0QzY2huR3JDX0ZoVmU5QU0?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026 - NASA Science (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmV6czFITURQMmdFYTVNam1wQzFaaWVWMEV3amxUZV9YaHpCTHIydlA3SzF6SHB6T2pJLVhjbHZjWk96UHVreUx6b2tUYXMzR2xUdkJPZVpWSTBSZkpsdmE2RjJFLWJlaXpSbUpqZHkzaFVzN015T2o2X1RyMVNGdkFuOG9USUpscHluUktFQUcyVHJpb0xRWVpKZ0QzY2huR3JDX0ZoVmU5QU0?oc=5",
+          "published_date": "Tue, 01 Dec 2026 16:17:34 GMT",
+          "time": "Tue, 01 Dec 2026 16:17:34 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "source": "NASA Science (.gov)",
+          "sourceLabel": "NASA Science (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "28376748d2c561fd",
+      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5",
+          "published_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "time": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "7c63cce33963a098",
+      "title": "The White House Announces White House Ballroom Construction to Begin - The White House (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Thu, 31 Jul 2025 07:00:00 GMT",
+      "lastSeen": "Thu, 31 Jul 2025 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVZuOVhQdlUybVBqR1V4UVRHNjNWLVlSLVZGZTFRNHVqc3dRYTdDMTVKRFBiTWNibjNGdUN4cXZiZTU4SHUtV2JCYzl2ZzRFZUZmcUFLZ1pVOG5ORXVaSzdrR1puQVBVTmFwVEg1ZnFqS1VUX1htdnZyNFV1NnAxS2pNWUhaZHc4bnNvb0xsRmY3YVpNVVhoUkJBWTIxNUZoeWpfT2FQWlJxUEp0YmpmcVNncWdvQ2NEQUFmQkdzQ3NKekk?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "The White House Announces White House Ballroom Construction to Begin - The White House (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVZuOVhQdlUybVBqR1V4UVRHNjNWLVlSLVZGZTFRNHVqc3dRYTdDMTVKRFBiTWNibjNGdUN4cXZiZTU4SHUtV2JCYzl2ZzRFZUZmcUFLZ1pVOG5ORXVaSzdrR1puQVBVTmFwVEg1ZnFqS1VUX1htdnZyNFV1NnAxS2pNWUhaZHc4bnNvb0xsRmY3YVpNVVhoUkJBWTIxNUZoeWpfT2FQWlJxUEp0YmpmcVNncWdvQ2NEQUFmQkdzQ3NKekk?oc=5",
+          "published_date": "Thu, 31 Jul 2025 07:00:00 GMT",
+          "time": "Thu, 31 Jul 2025 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "source": "The White House (.gov)",
+          "sourceLabel": "The White House (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
