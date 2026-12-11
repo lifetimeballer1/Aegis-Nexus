@@ -1,199 +1,230 @@
 {
-  "updatedAt": "2026-12-10T11:15:27.211901Z",
+  "updatedAt": "2026-12-11T04:27:15.756928Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
     {
-      "id": "51e1a776173478c7",
-      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-      "category": "conflict",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
+      "id": "4ecdfd88f7c4d222",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "category": "general",
+      "confidence": "high",
+      "reportCount": 3,
+      "sourceCount": 3,
       "sources": [
         "bbc.co.uk",
+        "news.google.com",
+        "rfi.fr"
+      ],
+      "anchors": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T20:31:17Z",
+      "lastSeen": "2026-12-11T00:12:22Z",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
+        "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu"
+      ],
+      "reports": [
+        {
+          "id": "05d4f51dd1de",
+          "sourceLabel": "BBC World",
+          "sourceName": "BBC World",
+          "sourceType": "international",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+          "summary_snippet": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+          "source": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-11T00:12:22Z",
+          "published_date": "2026-12-11T00:12:22Z",
+          "publishedDate": "2026-12-11T00:12:22Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "f2786a471acf",
+          "sourceLabel": "Google News — World Politics",
+          "sourceName": "Google News — World Politics",
+          "sourceType": "world-politics",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country? - BBC",
+          "summary": "Gadi Eisenkot is Israel's new PM – how could it change the country? BBC",
+          "summary_snippet": "Gadi Eisenkot is Israel's new PM – how could it change the country? BBC",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
+          "time": "2026-12-11T00:12:22Z",
+          "published_date": "2026-12-11T00:12:22Z",
+          "publishedDate": "2026-12-11T00:12:22Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_world_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "e58d009a7173",
+          "sourceLabel": "RFI World",
+          "sourceName": "RFI World",
+          "sourceType": "international",
+          "title": "Who is Israel's new PM Gadi Eisenkot and what could change after Netanyahu?",
+          "summary": "Gadi Eisenkot has become Israel’s prime minister, unseating Benjamin Netanyahu, the country’s longest-serving leader. A former army chief who broke with Netanyahu during the Gaza war, Eisenkot has pledged to investigate the failures before the 7 October 2023 attacks and curb settler violence in the occupied West Bank. So who is Eisenkot and how much can he change with a minority government?",
+          "summary_snippet": "Gadi Eisenkot has become Israel’s prime minister, unseating Benjamin Netanyahu, the country’s longest-serving leader. A former army chief who broke with Netanyahu during the Gaza war, Eisenkot has pledged to investigate the failures before the 7 October 2023 attacks and curb settler violence in the occupied West Bank. So who is Eisenkot and how much can he change with a minority government?",
+          "source": "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu",
+          "url": "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu",
+          "time": "2026-12-10T20:31:17Z",
+          "published_date": "2026-12-10T20:31:17Z",
+          "publishedDate": "2026-12-10T20:31:17Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "rfi_world",
+            "sourceUrl": "https://www.rfi.fr/en/general/rss",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "afe99a62c9079dab",
+      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 3,
+      "sourceCount": 1,
+      "sources": [
         "news.google.com"
       ],
       "anchors": [
-        "colombia"
+        "gaza",
+        "iran",
+        "israel"
       ],
-      "firstSeen": "2026-12-10T05:57:00Z",
-      "lastSeen": "2026-12-10T06:07:39Z",
+      "firstSeen": "2026-12-10T22:46:29Z",
+      "lastSeen": "2026-12-11T01:47:52Z",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5"
       ],
       "reports": [
         {
-          "id": "7478f997a84c",
-          "sourceLabel": "BBC World",
-          "sourceName": "BBC World",
-          "sourceType": "international",
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "summary_snippet": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "source": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-10T06:07:39Z",
-          "published_date": "2026-12-10T06:07:39Z",
-          "publishedDate": "2026-12-10T06:07:39Z",
-          "tag": "Breaking",
+          "id": "6e4037bea888",
+          "sourceLabel": "Google News — World Politics",
+          "sourceName": "Google News — World Politics",
+          "sourceType": "world-politics",
+          "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+          "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
+          "summary_snippet": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+          "time": "2026-12-11T01:47:52Z",
+          "published_date": "2026-12-11T01:47:52Z",
+          "publishedDate": "2026-12-11T01:47:52Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "sourceId": "google_news_world_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "ed3d28f2ffdd",
-          "sourceLabel": "Google News — Americas Counter Cartel Coalition",
-          "sourceName": "Google News — Americas Counter Cartel Coalition",
-          "sourceType": "counter-cartel",
-          "title": "Colombia president says his helicopter targeted in drone attack - The Guardian",
-          "summary": "Colombia president says his helicopter targeted in drone attack The Guardian",
-          "summary_snippet": "Colombia president says his helicopter targeted in drone attack The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
-          "time": "2026-12-10T05:57:00Z",
-          "published_date": "2026-12-10T05:57:00Z",
-          "publishedDate": "2026-12-10T05:57:00Z",
-          "tag": "Breaking",
+          "id": "c0ca52217162",
+          "sourceLabel": "Google News — World Politics",
+          "sourceName": "Google News — World Politics",
+          "sourceType": "world-politics",
+          "title": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Al-Monitor",
+          "summary": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy Al-Monitor",
+          "summary_snippet": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy Al-Monitor",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
+          "time": "2026-12-10T23:50:47Z",
+          "published_date": "2026-12-10T23:50:47Z",
+          "publishedDate": "2026-12-10T23:50:47Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_americas_counter_cartel_coalition",
-            "sourceUrl": "https://news.google.com/rss/search?q=%22Americas+Counter+Cartel+Coalition%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_world_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "04f769891a39",
+          "sourceLabel": "Google News — World Politics",
+          "sourceName": "Google News — World Politics",
+          "sourceType": "world-politics",
+          "title": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy - Internazionale",
+          "summary": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy Internazionale",
+          "summary_snippet": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy Internazionale",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5",
+          "time": "2026-12-10T22:46:29Z",
+          "published_date": "2026-12-10T22:46:29Z",
+          "publishedDate": "2026-12-10T22:46:29Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_world_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
       ]
     },
     {
-      "id": "98a8b14fa3777e80",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "id": "b75cb2dc793060e1",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
-        "bbc.co.uk",
-        "news.google.com"
+        "theguardian.com",
+        "foxnews.com"
       ],
-      "anchors": [],
-      "firstSeen": "2026-12-10T00:27:23Z",
-      "lastSeen": "2026-12-10T00:27:23Z",
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "2026-12-10T22:53:40Z",
+      "lastSeen": "2026-12-10T23:43:53Z",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5"
+        "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+        "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
       ],
       "reports": [
         {
-          "id": "ae1f2a80d64b",
-          "sourceLabel": "BBC World",
-          "sourceName": "BBC World",
-          "sourceType": "international",
-          "title": "Why this super El Niño is raising new questions about our changing climate",
-          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-          "summary_snippet": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-          "source": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-10T00:27:23Z",
-          "published_date": "2026-12-10T00:27:23Z",
-          "publishedDate": "2026-12-10T00:27:23Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "06e6146d733d",
-          "sourceLabel": "Google News — Climate Security",
-          "sourceName": "Google News — Climate Security",
-          "sourceType": "climate-hazard",
-          "title": "Why this super El Niño is raising new questions about our changing climate - BBC",
-          "summary": "Why this super El Niño is raising new questions about our changing climate BBC",
-          "summary_snippet": "Why this super El Niño is raising new questions about our changing climate BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTFU4R2pTLTg0eFo1Y1A4enAxLXg4RzM0Z2ZYalJyLU5kMF9sNWJ3b3diRWlzdHRpYmxGZ2N3dHlhZ2hxb3VqdXlsaS1KSHdhUEYyQzFnYU1DWEE?oc=5",
-          "time": "2026-12-10T00:27:23Z",
-          "published_date": "2026-12-10T00:27:23Z",
-          "publishedDate": "2026-12-10T00:27:23Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "64987ba3b1f8a27d",
-      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists - The Guardian",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "theguardian.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-10T00:01:12Z",
-      "lastSeen": "2026-12-10T00:03:00Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
-        "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
-      ],
-      "reports": [
-        {
-          "id": "5e0ab3dc7658",
-          "sourceLabel": "Google News — Climate Security",
-          "sourceName": "Google News — Climate Security",
-          "sourceType": "climate-hazard",
-          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists - The Guardian",
-          "summary": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists The Guardian",
-          "summary_snippet": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZmSHc2NE9NWjB4UWlRTjdiM2I5OXJ6a3EyTURHTV92YVFFR0lRckhyT1IzZ01XbTFWRGhHdE9lRUY0TjdJRmExdlRhcS1vMF9JbWRQcUFycUgyRFBrTWdfQ3dmM1J6Wlc3T2psOG5iZnl0d0pzUkxSWVdJaVVMWVZYeFVjbXVneDdJY0pDdThVdzg5WmtUak5tUGdGQmRMZzhPUldpM1o?oc=5",
-          "time": "2026-12-10T00:03:00Z",
-          "published_date": "2026-12-10T00:03:00Z",
-          "publishedDate": "2026-12-10T00:03:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "5adb862fec7e",
+          "id": "29a9585d78c6",
           "sourceLabel": "Guardian World",
           "sourceName": "Guardian World",
           "sourceType": "international",
-          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-          "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in",
-          "summary_snippet": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in",
-          "source": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-          "time": "2026-12-10T00:01:12Z",
-          "published_date": "2026-12-10T00:01:12Z",
-          "publishedDate": "2026-12-10T00:01:12Z",
+          "title": "US House passes fourth war powers resolution in effort to end Iran war",
+          "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congres",
+          "summary_snippet": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congres",
+          "source": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "time": "2026-12-10T23:43:53Z",
+          "published_date": "2026-12-10T23:43:53Z",
+          "publishedDate": "2026-12-10T23:43:53Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -201,6 +232,236 @@
           "credit": {
             "sourceId": "guardian_world",
             "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "730c0a8aa107",
+          "sourceLabel": "Fox News Politics",
+          "sourceName": "Fox News Politics",
+          "sourceType": "us-politics",
+          "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+          "summary": "The House of Representatives passed its fourth Iran war powers resolution, directing Trump to end military operations unless Congress authorizes them.",
+          "summary_snippet": "The House of Representatives passed its fourth Iran war powers resolution, directing Trump to end military operations unless Congress authorizes them.",
+          "source": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+          "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+          "time": "2026-12-10T22:53:40Z",
+          "published_date": "2026-12-10T22:53:40Z",
+          "publishedDate": "2026-12-10T22:53:40Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "fox_news_politics",
+            "sourceUrl": "https://moxie.foxnews.com/google-publisher/politics.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2144c6f025095150",
+      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+      "category": "economic",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "channelnewsasia.com"
+      ],
+      "anchors": [
+        "china"
+      ],
+      "firstSeen": "2026-12-10T19:34:00Z",
+      "lastSeen": "2026-12-10T22:44:15Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+        "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686"
+      ],
+      "reports": [
+        {
+          "id": "bde3c9999eb9",
+          "sourceLabel": "Google News — China Economy / Trade",
+          "sourceName": "Google News — China Economy / Trade",
+          "sourceType": "china-economics",
+          "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+          "summary": "Trump Says US Will Extend Its Trade Truce With China Bloomberg.com",
+          "summary_snippet": "Trump Says US Will Extend Its Trade Truce With China Bloomberg.com",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+          "time": "2026-12-10T22:44:15Z",
+          "published_date": "2026-12-10T22:44:15Z",
+          "publishedDate": "2026-12-10T22:44:15Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "9c30dc44ea24",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Trump says will extend China trade truce",
+          "summary": "US President Donald Trump said the US and China will extend their trade truce, which was due to expire in January, ahead of his expected meeting with Chinese President Xi Jinping at the G20 summit.",
+          "summary_snippet": "US President Donald Trump said the US and China will extend their trade truce, which was due to expire in January, ahead of his expected meeting with Chinese President Xi Jinping at the G20 summit.",
+          "source": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+          "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+          "time": "2026-12-10T19:34:00Z",
+          "published_date": "2026-12-10T19:34:00Z",
+          "publishedDate": "2026-12-10T19:34:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8c55b85f9e414e79",
+      "title": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world - CNN",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T20:22:42Z",
+      "lastSeen": "2026-12-10T21:49:35Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "b8a06449a237",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world - CNN",
+          "summary": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world CNN",
+          "summary_snippet": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world CNN",
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
+          "time": "2026-12-10T21:49:35Z",
+          "published_date": "2026-12-10T21:49:35Z",
+          "publishedDate": "2026-12-10T21:49:35Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "89dc90bb3179",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
+          "summary_snippet": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
+          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "time": "2026-12-10T20:22:42Z",
+          "published_date": "2026-12-10T20:22:42Z",
+          "publishedDate": "2026-12-10T20:22:42Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e4ae086014bcc654",
+      "title": "Sindarov beats Gukesh to become world chess champion",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "aljazeera.com",
+        "channelnewsasia.com"
+      ],
+      "anchors": [
+        "uk"
+      ],
+      "firstSeen": "2026-12-10T19:30:00Z",
+      "lastSeen": "2026-12-10T20:42:20Z",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+        "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731"
+      ],
+      "reports": [
+        {
+          "id": "b37546627547",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Sindarov beats Gukesh to become world chess champion",
+          "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
+          "summary_snippet": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
+          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+          "time": "2026-12-10T20:42:20Z",
+          "published_date": "2026-12-10T20:42:20Z",
+          "publishedDate": "2026-12-10T20:42:20Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "2ce5090f2d28",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Uzbekistan’s Sindarov beats Gukesh to win world chess title",
+          "summary": "",
+          "summary_snippet": "",
+          "source": "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731",
+          "url": "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731",
+          "time": "2026-12-10T19:30:00Z",
+          "published_date": "2026-12-10T19:30:00Z",
+          "publishedDate": "2026-12-10T19:30:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
             "feedFormat": "rss"
           }
         }
@@ -304,54 +565,6 @@
       ]
     },
     {
-      "id": "b6368c4e1b113a3c",
-      "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Mon, 19 Jul 2021 07:00:00 GMT",
-      "lastSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkxLV1ZvZDlhdVA4Q1VxajFrU3NObTF2V0VOVFEycnVnaFU3Vzk4REhHQk5ac2dqLWdKSWlaUFRiR3NYazdmczk3Qlk2SEpGUU1VVWdBYjhPMml4eGRfckNWVlJvSlZqU1ZpLXpfX1YtOUpQUS1XTkNQTG9hU3BuTUFCbElfWTFfbjFPcHMwMWs5OWJJZWFCSGllVmhFUQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
-          "published_date": "Tue, 29 Nov 2022 08:00:00 GMT",
-          "time": "Tue, 29 Nov 2022 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "Statement - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkxLV1ZvZDlhdVA4Q1VxajFrU3NObTF2V0VOVFEycnVnaFU3Vzk4REhHQk5ac2dqLWdKSWlaUFRiR3NYazdmczk3Qlk2SEpGUU1VVWdBYjhPMml4eGRfckNWVlJvSlZqU1ZpLXpfX1YtOUpQUS1XTkNQTG9hU3BuTUFCbElfWTFfbjFPcHMwMWs5OWJJZWFCSGllVmhFUQ?oc=5",
-          "published_date": "Mon, 19 Jul 2021 07:00:00 GMT",
-          "time": "Mon, 19 Jul 2021 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "61c53cd5f04eb7ec",
       "title": "Joint statement - North Atlantic Treaty Organization | NATO",
       "category": "diplomatic",
@@ -437,56 +650,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
           "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
           "time": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "d4032f4cad0427a7",
-      "title": "Relations with Ukraine - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato",
-        "uk",
-        "ukraine"
-      ],
-      "firstSeen": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Thu, 16 Dec 2021 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
-        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRjExd3RUdzZ4eVpCQnFIYThqNG1Jd29GQzRieU5xZzZBVVo1Z05sNXZIMXlFWEk4RkZ0WU1xb2I4ek9zaGVOWGpIdjhTcnJLczJ3aUI1ZlBwRHNMY2QyRmNpdXZFR3NPMWl2NVVnT3lGUkZ4ZlNSUTJDNmRZLWNUOHNxRDhwd0xzellWczJLLVA5UmE3R1B3ZGxfUnd0V0k2b3NfX2czZHFzUXN4OGJ6ajhtQzlQQXlibl96VGRmcFptdXF4SjRqd3ZWeDJPTW00TWpjbzZLWEI4dVRxeXZkSmZ6SEdoVjJISnBJQ0VERHdpeFhKc1NBalRB?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Relations with Ukraine - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
-          "published_date": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "time": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "Statement by the North Atlantic Council on the situation in and around Ukraine - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRjExd3RUdzZ4eVpCQnFIYThqNG1Jd29GQzRieU5xZzZBVVo1Z05sNXZIMXlFWEk4RkZ0WU1xb2I4ek9zaGVOWGpIdjhTcnJLczJ3aUI1ZlBwRHNMY2QyRmNpdXZFR3NPMWl2NVVnT3lGUkZ4ZlNSUTJDNmRZLWNUOHNxRDhwd0xzellWczJLLVA5UmE3R1B3ZGxfUnd0V0k2b3NfX2czZHFzUXN4OGJ6ajhtQzlQQXlibl96VGRmcFptdXF4SjRqd3ZWeDJPTW00TWpjbzZLWEI4dVRxeXZkSmZ6SEdoVjJISnBJQ0VERHdpeFhKc1NBalRB?oc=5",
-          "published_date": "Thu, 16 Dec 2021 08:00:00 GMT",
-          "time": "Thu, 16 Dec 2021 08:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -595,6 +758,275 @@
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "4066761cb0024bb4",
+      "title": "CNN News Central - CNN",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-10T22:44:28Z",
+      "lastSeen": "2026-12-10T22:44:30Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "0a219869a65f",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "CNN News Central - CNN",
+          "summary": "CNN News Central CNN",
+          "summary_snippet": "CNN News Central CNN",
+          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
+          "time": "2026-12-10T22:44:30Z",
+          "published_date": "2026-12-10T22:44:30Z",
+          "publishedDate": "2026-12-10T22:44:30Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "dd544f7a5451",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "CNN News Central - CNN",
+          "summary": "CNN News Central CNN",
+          "summary_snippet": "CNN News Central CNN",
+          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5",
+          "time": "2026-12-10T22:44:28Z",
+          "published_date": "2026-12-10T22:44:28Z",
+          "publishedDate": "2026-12-10T22:44:28Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "929f8a3506ef7ec4",
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "aljazeera.com"
+      ],
+      "anchors": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T21:08:34Z",
+      "lastSeen": "2026-12-10T21:44:43Z",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "ea04a564033a",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
+          "summary_snippet": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
+          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+          "time": "2026-12-10T21:44:43Z",
+          "published_date": "2026-12-10T21:44:43Z",
+          "publishedDate": "2026-12-10T21:44:43Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "e009c9f56e8d",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
+          "summary_snippet": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
+          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "time": "2026-12-10T21:08:34Z",
+          "published_date": "2026-12-10T21:08:34Z",
+          "publishedDate": "2026-12-10T21:08:34Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "66b14603e80daec3",
+      "title": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings - Dawan Africa",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "mali",
+        "somalia"
+      ],
+      "firstSeen": "2026-12-10T19:49:04Z",
+      "lastSeen": "2026-12-10T20:59:12Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "f21d47e5df31",
+          "sourceLabel": "Google News — Somalia Security",
+          "sourceName": "Google News — Somalia Security",
+          "sourceType": "africa-conflict",
+          "title": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings - Dawan Africa",
+          "summary": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings Dawan Africa",
+          "summary_snippet": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings Dawan Africa",
+          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
+          "time": "2026-12-10T20:59:12Z",
+          "published_date": "2026-12-10T20:59:12Z",
+          "publishedDate": "2026-12-10T20:59:12Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_somalia_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "280a87bfd2d8",
+          "sourceLabel": "Google News — Somalia Security",
+          "sourceName": "Google News — Somalia Security",
+          "sourceType": "africa-conflict",
+          "title": "Somalia accuses UAE is financing Baidoa war - Dawan Africa",
+          "summary": "Somalia accuses UAE is financing Baidoa war Dawan Africa",
+          "summary_snippet": "Somalia accuses UAE is financing Baidoa war Dawan Africa",
+          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5",
+          "time": "2026-12-10T19:49:04Z",
+          "published_date": "2026-12-10T19:49:04Z",
+          "publishedDate": "2026-12-10T19:49:04Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_somalia_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14c4f715a8ccb84a",
+      "title": "CNN.com - Transcripts - CNN",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-10T17:00:00Z",
+      "lastSeen": "2026-12-10T18:28:17Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "685cd21010b5",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "CNN.com - Transcripts - CNN",
+          "summary": "CNN.com - Transcripts CNN",
+          "summary_snippet": "CNN.com - Transcripts CNN",
+          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
+          "time": "2026-12-10T18:28:17Z",
+          "published_date": "2026-12-10T18:28:17Z",
+          "publishedDate": "2026-12-10T18:28:17Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "3731138468b5",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "CNN.com - Transcripts - CNN",
+          "summary": "CNN.com - Transcripts CNN",
+          "summary_snippet": "CNN.com - Transcripts CNN",
+          "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5",
+          "time": "2026-12-10T17:00:00Z",
+          "published_date": "2026-12-10T17:00:00Z",
+          "publishedDate": "2026-12-10T17:00:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
         }
       ]
     },
@@ -906,12 +1338,12 @@
       "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5"
       ],
       "reports": [
         {
           "title": "NATO says ‘prepared’ for any threat over possible Iranian strikes on US military targets in Europe - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5",
           "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
           "time": "Wed, 19 Aug 2026 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: Anadolu Ajansı",
@@ -1019,6 +1451,38 @@
           "sourceLabel": "CBS News",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8b603ee68e428df5",
+      "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5",
+          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1286,8 +1750,8 @@
       ]
     },
     {
-      "id": "4866b710c5aac15a",
-      "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low - Fox News",
+      "id": "a74be84ba03a710e",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test - NASA (.gov)",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -1296,53 +1760,21 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 19:59:12 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 19:59:12 GMT",
+      "firstSeen": "Wed, 09 Dec 2026 19:54:04 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 19:54:04 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGFZbF94VTJJT2ZnWjhvSTdZLW4yLUN1T28tVlZKdnRMaGRnSXpySDJ1VjlZanBibTJhaWg5M3pGeGFMYzlGa2FlamVJR1JodGxyX3Jxak5TZzgzcG5nZmxHWU9UQXhvOGo4dDlnQjJfM3FNc0llckR6UTFheVA4X1FOSUNjZzNxcVdRYkgzdUwtTm1Qbk9tTXIzQ2F5RlNiQVFsXzE3Rkhlc1E0LS1VajgzZEpvTUNXWHY40gHAAUFVX3lxTFA2Y2RHcThXcU16NXJ1RmN4RVdSYWpIRUZGSGNRdUp1TUFxMzBzaTcwWk4yOEJROUlzRXFhYXRQLTNRLUFsOTkxMmxOd29PeHl1a2w0bDloRmlYWkJJTkk4NG5ZLTBLakZMeURDejBLSG1SRVNjRE5KRG1vUzdxMG91UUlsZFNGRm9qOHNadnRfdGNlWjlWdlBZZ1NHdDVYcTBYdFJ3NElyWmRZb0FSUUVNdktQSVZrME05SVJRVFRQOQ?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1piOGNSbmJZaE5uRmVZa3hfUEZocExlc05jc0Rla3UwX0JtYTJmcTVWazdwS1VjbUJ6UHBRQ3JXSkhzWFJzVmJuUUJ2QzlERzNlbm1PSEJOX015aWtKeTE0NmJyNXN0cGFDUFlaZ0FETWpnZER1R0p6RlV5U183ejJ4Wnptb1JGcTllQ0pKMUdfa2dQcmsxaQ?oc=5"
       ],
       "reports": [
         {
-          "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGFZbF94VTJJT2ZnWjhvSTdZLW4yLUN1T28tVlZKdnRMaGRnSXpySDJ1VjlZanBibTJhaWg5M3pGeGFMYzlGa2FlamVJR1JodGxyX3Jxak5TZzgzcG5nZmxHWU9UQXhvOGo4dDlnQjJfM3FNc0llckR6UTFheVA4X1FOSUNjZzNxcVdRYkgzdUwtTm1Qbk9tTXIzQ2F5RlNiQVFsXzE3Rkhlc1E0LS1VajgzZEpvTUNXWHY40gHAAUFVX3lxTFA2Y2RHcThXcU16NXJ1RmN4RVdSYWpIRUZGSGNRdUp1TUFxMzBzaTcwWk4yOEJROUlzRXFhYXRQLTNRLUFsOTkxMmxOd29PeHl1a2w0bDloRmlYWkJJTkk4NG5ZLTBLakZMeURDejBLSG1SRVNjRE5KRG1vUzdxMG91UUlsZFNGRm9qOHNadnRfdGNlWjlWdlBZZ1NHdDVYcTBYdFJ3NElyWmRZb0FSUUVNdktQSVZrME05SVJRVFRQOQ?oc=5",
-          "published_date": "Wed, 09 Dec 2026 19:59:12 GMT",
-          "time": "Wed, 09 Dec 2026 19:59:12 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Fox News",
-          "summary": "Fallback discovery via Google News RSS; publisher: Fox News",
-          "source": "Fox News",
-          "sourceLabel": "Fox News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "d2459205b67fdf1e",
-      "title": "NASA unveils Moon base design for humans to live on - wyomingnewsnow.tv",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 18:48:26 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQTVBMnpJQWpqc0Nsc2RjUVlwdkRpNkFTaV81bnhHam1xWlNnRmVKblNJTlVGblBwcGJ5NGRHcHExYjBvOUJaVUVFSW5Sc0FMaTNTY0l3SnktUXhNUVc3NkNYSm9rbnJhVXhUT044OXpremxNYmRFSGVzQTJ4ZTBVM0U2Y0VBS0VLTlNnbWZ4ZE9jRG04UmhzNGJ4ZW5XbDd6dXBPZkczckEtY0hua2xDTmxGeE00TUxOc2lwczJ0MnBkRDVHYzIzdThIQlI2WTkzeUoxeUk3TUhzSEZyNFE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA unveils Moon base design for humans to live on - wyomingnewsnow.tv",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQTVBMnpJQWpqc0Nsc2RjUVlwdkRpNkFTaV81bnhHam1xWlNnRmVKblNJTlVGblBwcGJ5NGRHcHExYjBvOUJaVUVFSW5Sc0FMaTNTY0l3SnktUXhNUVc3NkNYSm9rbnJhVXhUT044OXpremxNYmRFSGVzQTJ4ZTBVM0U2Y0VBS0VLTlNnbWZ4ZE9jRG04UmhzNGJ4ZW5XbDd6dXBPZkczckEtY0hua2xDTmxGeE00TUxOc2lwczJ0MnBkRDVHYzIzdThIQlI2WTkzeUoxeUk3TUhzSEZyNFE?oc=5",
-          "published_date": "Wed, 09 Dec 2026 18:48:26 GMT",
-          "time": "Wed, 09 Dec 2026 18:48:26 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: wyomingnewsnow.tv",
-          "summary": "Fallback discovery via Google News RSS; publisher: wyomingnewsnow.tv",
-          "source": "wyomingnewsnow.tv",
-          "sourceLabel": "wyomingnewsnow.tv",
+          "title": "NASA Invites Media to Artemis III Short Stack Tanking Test - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1piOGNSbmJZaE5uRmVZa3hfUEZocExlc05jc0Rla3UwX0JtYTJmcTVWazdwS1VjbUJ6UHBRQ3JXSkhzWFJzVmJuUUJ2QzlERzNlbm1PSEJOX015aWtKeTE0NmJyNXN0cGFDUFlaZ0FETWpnZER1R0p6RlV5U183ejJ4Wnptb1JGcTllQ0pKMUdfa2dQcmsxaQ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 19:54:04 GMT",
+          "time": "Wed, 09 Dec 2026 19:54:04 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
@@ -1350,8 +1782,8 @@
       ]
     },
     {
-      "id": "acbf67da345e7e21",
-      "title": "NASA-Italy Moon Base Deal: Italy Will Build the First Home on the Moon - Diplomacy and Law",
+      "id": "82799f75416b36c1",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -1360,21 +1792,21 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 16:35:50 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 16:35:50 GMT",
+      "firstSeen": "Wed, 09 Dec 2026 17:36:02 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 17:36:02 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5"
       ],
       "reports": [
         {
-          "title": "NASA-Italy Moon Base Deal: Italy Will Build the First Home on the Moon - Diplomacy and Law",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81TUo3X3kxc05mcV95dGZXcTB0YTRUbEFyckptX0Y2N3c3M2xlb01BUzRMblVvOGF5S2R6WlBFdmJxUG9WckpKZmp5UVZuWHg4U3dUVmpneHpTcVRvMkZMRElHYkxVRmI4cUREVnRvUQ?oc=5",
-          "published_date": "Wed, 09 Dec 2026 16:35:50 GMT",
-          "time": "Wed, 09 Dec 2026 16:35:50 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
-          "summary": "Fallback discovery via Google News RSS; publisher: Diplomacy and Law",
-          "source": "Diplomacy and Law",
-          "sourceLabel": "Diplomacy and Law",
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
+          "published_date": "Wed, 09 Dec 2026 17:36:02 GMT",
+          "time": "Wed, 09 Dec 2026 17:36:02 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "source": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "sourceLabel": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
@@ -1414,8 +1846,8 @@
       ]
     },
     {
-      "id": "734850ae7dbbb0db",
-      "title": "Trump Remarks at Second Hanukkah Reception at White House - C-SPAN",
+      "id": "8d422ef75f243b38",
+      "title": "Remarks: Donald Trump Attends a Second Hanukkah Reception at the White House - Factba.se - Roll Call",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -1429,18 +1861,18 @@
       "firstSeen": "Wed, 09 Dec 2026 05:00:00 GMT",
       "lastSeen": "Wed, 09 Dec 2026 05:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG1UNExHdnUxcV81YTJzYzZSMVdGdVhYUDVsb1ZQd0t4MVlYVHV3Z1U4N3hSeXpxanVrMHA4ajNSeEtMZjdPZ21hdE1naTNxeHhhQ3hYOWlLVkRZZVUyemVWSUcteVB6cDFwVVNfUkV0cl9DS3Fnc0VnWXU3TExNR1lMU2d4bDRGV1o1SjVNR2d0WjJhcDRlM1ZuYUFUTFVhdkZVc1oxRjlUSW9YeTVYM1RYb0c?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnl0dExRanMtdDh5OU80ZlhfMzdRVy05SzY1UExCZHJUT0ZMaUc2TkNEVTRCcFZ0NDZNQk51NWk0SnlWb2E3SDZaclFRMVN3V01Cemc5U25YVkNDR0tLMXhmNm41THNsNUxqQUJUQXNhWGh1LXNOX2RJQlp0Tk5TVHFnbmVEV2VkRU82b095YjZya0pjb0p2VDAzZFRZX0xhdEFCeURXOEdMYkhfZmhDZ1FNc3lUQVFZT01OSHlWQQ?oc=5"
       ],
       "reports": [
         {
-          "title": "Trump Remarks at Second Hanukkah Reception at White House - C-SPAN",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG1UNExHdnUxcV81YTJzYzZSMVdGdVhYUDVsb1ZQd0t4MVlYVHV3Z1U4N3hSeXpxanVrMHA4ajNSeEtMZjdPZ21hdE1naTNxeHhhQ3hYOWlLVkRZZVUyemVWSUcteVB6cDFwVVNfUkV0cl9DS3Fnc0VnWXU3TExNR1lMU2d4bDRGV1o1SjVNR2d0WjJhcDRlM1ZuYUFUTFVhdkZVc1oxRjlUSW9YeTVYM1RYb0c?oc=5",
+          "title": "Remarks: Donald Trump Attends a Second Hanukkah Reception at the White House - Factba.se - Roll Call",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnl0dExRanMtdDh5OU80ZlhfMzdRVy05SzY1UExCZHJUT0ZMaUc2TkNEVTRCcFZ0NDZNQk51NWk0SnlWb2E3SDZaclFRMVN3V01Cemc5U25YVkNDR0tLMXhmNm41THNsNUxqQUJUQXNhWGh1LXNOX2RJQlp0Tk5TVHFnbmVEV2VkRU82b095YjZya0pjb0p2VDAzZFRZX0xhdEFCeURXOEdMYkhfZmhDZ1FNc3lUQVFZT01OSHlWQQ?oc=5",
           "published_date": "Wed, 09 Dec 2026 05:00:00 GMT",
           "time": "Wed, 09 Dec 2026 05:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: C-SPAN",
-          "summary": "Fallback discovery via Google News RSS; publisher: C-SPAN",
-          "source": "C-SPAN",
-          "sourceLabel": "C-SPAN",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Roll Call",
+          "summary": "Fallback discovery via Google News RSS; publisher: Roll Call",
+          "source": "Roll Call",
+          "sourceLabel": "Roll Call",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -1610,6 +2042,38 @@
       ]
     },
     {
+      "id": "aa029d4d125f5b1e",
+      "title": "Trump is using a $500M no-bid contract to build his White House ballroom - The Washington Post",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpOZk11NjBhVlNtSGJsTDcyMnA0Yy1PSzg4WlIyUy12Y19lVjh1WngwVlpGS1NzTmhBUXVoT21ZcVR4ZDI4MnpFdDJoX05oY1docVRpenlPandpUnhMNUJPQmtUVC1pQW5adFJ0SHBxTl9ReXc4cURkLVJhR09tZ2hSellTMWkzTHlIb3BXemw1UzlkQ3hVbV8zWUlVZFNnV3Bpd0dsSEU1QjZKdzVTWlln?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump is using a $500M no-bid contract to build his White House ballroom - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpOZk11NjBhVlNtSGJsTDcyMnA0Yy1PSzg4WlIyUy12Y19lVjh1WngwVlpGS1NzTmhBUXVoT21ZcVR4ZDI4MnpFdDJoX05oY1docVRpenlPandpUnhMNUJPQmtUVC1pQW5adFJ0SHBxTl9ReXc4cURkLVJhR09tZ2hSellTMWkzTHlIb3BXemw1UzlkQ3hVbV8zWUlVZFNnV3Bpd0dsSEU1QjZKdzVTWlln?oc=5",
+          "published_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "time": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Washington Post",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Washington Post",
+          "source": "The Washington Post",
+          "sourceLabel": "The Washington Post",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "fcd2c34449d21a25",
       "title": "Next NATO summit in Albania in doubt amid US reluctance and low defence spending - Reuters",
       "category": "diplomatic",
@@ -1774,6 +2238,40 @@
       ]
     },
     {
+      "id": "b6368c4e1b113a3c",
+      "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
+      "lastSeen": "Tue, 29 Nov 2022 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Statement by NATO Foreign Ministers - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFh4ZkYwdENWVEhrOUpUSGtxVUZZV1RvLU05UUhGYVVwTV9PSWlXSFE4MFFmbjZyYUFlZVVxMjBCODFMeWk0VHRVeHVSV3o2RDg2MUUwdFZzb28yRGN0bzVKTklvUmlDVWUtMHpLRjNnZHdHTW56YXJER2VoSlFaVlVDX1FRa3ZIclJDdzl5NDdfZ0d1UXBhaF93MUx0MFdHczZRY1BndzFBX1ZSdWlCUGVPdFRNUFk1T2VzU2F2N3Y?oc=5",
+          "published_date": "Tue, 29 Nov 2022 08:00:00 GMT",
+          "time": "Tue, 29 Nov 2022 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "9727722a688cd52a",
       "title": "Security Council LIVE: Updates on Gaza, West Bank amid regional tensions - UN News",
       "category": "general",
@@ -1872,8 +2370,8 @@
       ]
     },
     {
-      "id": "e50b0b93d6017927",
-      "title": "‘This is unprecedented’: Trump’s media bans upend White House coverage - Poynter",
+      "id": "e58f3fd17458ecba",
+      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom - NASA (.gov)",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -1882,23 +2380,23 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "firstSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPekFXNnRsOWZ0dG5BQVI1YVJwYzdyS29yVkdxaDU0T080c0NCWU8zdVZyQnV6dXU3QldEZk1taWIzS3FwaWxvRVA4dDVfNE51cVh2ZmRfTUtCSG1fRW1DLXhoR1NITURmSlBrc1duUVJDNzZaMC14UWFvZzdWOWtyZEE0Q2h6Yk5uQ1A3bmVOSzM?oc=5"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnRDaVdtY3BaRGdCdkROZU5OMm9LMzBYX21iOFVoYThJVEwyem90UWpBZlk1MVlmeWVKd0RfVUZwTUVlM05WWTFadVkyY1FMb293MTJGODdSWUVfaDFLcXVqSWF2dEVIOG5pUFkway1CTUwyeUdXUlQ1Z25qd1dMNXdB?oc=5"
       ],
       "reports": [
         {
-          "title": "‘This is unprecedented’: Trump’s media bans upend White House coverage - Poynter",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPekFXNnRsOWZ0dG5BQVI1YVJwYzdyS29yVkdxaDU0T080c0NCWU8zdVZyQnV6dXU3QldEZk1taWIzS3FwaWxvRVA4dDVfNE51cVh2ZmRfTUtCSG1fRW1DLXhoR1NITURmSlBrc1duUVJDNzZaMC14UWFvZzdWOWtyZEE0Q2h6Yk5uQ1A3bmVOSzM?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Poynter",
-          "summary": "Fallback discovery via Google News RSS; publisher: Poynter",
-          "source": "Poynter",
-          "sourceLabel": "Poynter",
+          "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnRDaVdtY3BaRGdCdkROZU5OMm9LMzBYX21iOFVoYThJVEwyem90UWpBZlk1MVlmeWVKd0RfVUZwTUVlM05WWTFadVkyY1FMb293MTJGODdSWUVfaDFLcXVqSWF2dEVIOG5pUFkway1CTUwyeUdXUlQ1Z25qd1dMNXdB?oc=5",
+          "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "time": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
+          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1968,102 +2466,6 @@
       ]
     },
     {
-      "id": "7540dbe4323f3bcc",
-      "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
-      "category": "political",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "580f467738d0c693",
-      "title": "White House launches 'Trump TV' after ban on major news outlets - NPR",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRllOUVRILTZsSndKZl9hRWVKMjdBZGJvdjIwblpKNlVPTEdsU1RlSGF1TEJveWMxWkFHREpCSnh5eXpFdVF2anJnWF9tU2tsc29jdmVsd2xSYWpCVDVreEx1Y2NCdzJZMjhVT055YW9jc1d0d25raDBBUVRPS25aeQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House launches 'Trump TV' after ban on major news outlets - NPR",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRllOUVRILTZsSndKZl9hRWVKMjdBZGJvdjIwblpKNlVPTEdsU1RlSGF1TEJveWMxWkFHREpCSnh5eXpFdVF2anJnWF9tU2tsc29jdmVsd2xSYWpCVDVreEx1Y2NCdzJZMjhVT055YW9jc1d0d25raDBBUVRPS25aeQ?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NPR",
-          "summary": "Fallback discovery via Google News RSS; publisher: NPR",
-          "source": "NPR",
-          "sourceLabel": "NPR",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "85107df82e2ac8ec",
-      "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: Trump addresses 2026 United Nations General Assembly - PBS",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlfMEZKSnZWZFVuUEJJUnBsWXA3NWpmSXI0aFl3dTUtcHFmOVJ4MmF6QmxWLXBCVDZ3eGFCeVhYQTh2V2piam8wR1JnYWdBYVJvR0hFU203UFZEMFJqMWw0aFc1aUxyZmNTNGpJVkdVU1hzR2hjUmxpNC1wZVJFWWRQMDlPdWxmdTEtRjhSQXNmeFktYkVHS1pEVFNDcUHSAaQBQVVfeXFMTTNpMXhPNXBsSFdCdnhSem52YWt6SUVCdjc3RHRhSGRlSlNsRV9ZRGp2bmx4ZS1YVzZXNW9hUUxTaHJLRG9lcW5vdjVGMWE5ZEh6dHFKTzVmZzQ4Mk52WENMUUVMQlZ5MTU4M2RKV205MmVtaXlYZzhnRDFLVGxadXhQVWJJSGhkblpiRWpSWll5bWp3T2c1cThxWFlQak8zX3ZuSHY?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "7515df52bb3b7500",
       "title": "White House Launches ‘Trump TV’ Amid Feud With Press - Time Magazine",
       "category": "general",
@@ -2089,6 +2491,38 @@
           "summary": "Fallback discovery via Google News RSS; publisher: Time Magazine",
           "source": "Time Magazine",
           "sourceLabel": "Time Magazine",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "7540dbe4323f3bcc",
+      "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
+      "category": "political",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5",
+          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "source": "The White House (.gov)",
+          "sourceLabel": "The White House (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -2258,38 +2692,6 @@
       ]
     },
     {
-      "id": "a287a6765e82b807",
-      "title": "NASA’s Terra Mission to End - NASA Science (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUpsVTZ1UmZ1T1BkdFhOTUF5ZU50SXZ3MENIdGgxRXdlS3ViZW5id2hiY1dkS1MzY2hIYjlaNElaSzJ6TDJGWmh6em4yTzJPOFhVLXVlUHQxUGZsU1B6WXhwemVkOWFwRU1RZW45R1R4cDEtck9FTzRBa1dUZWhJVXJMc0NCelBTMlE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s Terra Mission to End - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUpsVTZ1UmZ1T1BkdFhOTUF5ZU50SXZ3MENIdGgxRXdlS3ViZW5id2hiY1dkS1MzY2hIYjlaNElaSzJ6TDJGWmh6em4yTzJPOFhVLXVlUHQxUGZsU1B6WXhwemVkOWFwRU1RZW45R1R4cDEtck9FTzRBa1dUZWhJVXJMc0NCelBTMlE?oc=5",
-          "published_date": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "time": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "446f548096f458d7",
       "title": "US military kills two men in new strike on vessel in eastern Pacific - Al Jazeera",
       "category": "conflict",
@@ -2413,6 +2815,38 @@
           "sourceLabel": "Welcome to the United Nations",
           "sourceType": "fallback-news",
           "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "5ab26488e9d5f822",
+      "title": "A new report contradicts public statements from the White House on Air Force One - NPR",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUW9yLUl0TWFLaHhfUnZ4ZmlBQlA2UGdPZ24zbGdrdmpmc05TUnUzUEhTTW1fakhMQVpHWU5XRnFlLVFXV3VuVXlzR0wzbkFZX0VoVERwbzFNaHVIRjVFSkthaWJmLXVrcHRMVnh5WmpsRHI0Y3o0V3JDSFBzR0dHZQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "A new report contradicts public statements from the White House on Air Force One - NPR",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUW9yLUl0TWFLaHhfUnZ4ZmlBQlA2UGdPZ24zbGdrdmpmc05TUnUzUEhTTW1fakhMQVpHWU5XRnFlLVFXV3VuVXlzR0wzbkFZX0VoVERwbzFNaHVIRjVFSkthaWJmLXVrcHRMVnh5WmpsRHI0Y3o0V3JDSFBzR0dHZQ?oc=5",
+          "published_date": "Tue, 11 Aug 2026 07:00:00 GMT",
+          "time": "Tue, 11 Aug 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NPR",
+          "summary": "Fallback discovery via Google News RSS; publisher: NPR",
+          "source": "NPR",
+          "sourceLabel": "NPR",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2647,38 +3081,6 @@
       ]
     },
     {
-      "id": "414a18814d96b5f3",
-      "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5",
-          "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
-          "summary": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
-          "source": "Times of San Diego",
-          "sourceLabel": "Times of San Diego",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "088eb82dc58f9a39",
       "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
       "category": "general",
@@ -2689,8 +3091,8 @@
         "news.google.com"
       ],
       "anchors": [],
-      "firstSeen": "Tue, 06 Jan 2026 17:29:02 GMT",
-      "lastSeen": "Tue, 06 Jan 2026 17:29:02 GMT",
+      "firstSeen": "Tue, 06 Jan 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 06 Jan 2026 08:00:00 GMT",
       "urls": [
         "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5"
       ],
@@ -2698,136 +3100,8 @@
         {
           "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5",
-          "published_date": "Tue, 06 Jan 2026 17:29:02 GMT",
-          "time": "Tue, 06 Jan 2026 17:29:02 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "43314375fc6ba191",
-      "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5",
-          "published_date": "Tue, 01 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 01 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "77f41e1122b218fa",
-      "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026 - NASA Science (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 01 Dec 2026 16:17:34 GMT",
-      "lastSeen": "Tue, 01 Dec 2026 16:17:34 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmV6czFITURQMmdFYTVNam1wQzFaaWVWMEV3amxUZV9YaHpCTHIydlA3SzF6SHB6T2pJLVhjbHZjWk96UHVreUx6b2tUYXMzR2xUdkJPZVpWSTBSZkpsdmE2RjJFLWJlaXpSbUpqZHkzaFVzN015T2o2X1RyMVNGdkFuOG9USUpscHluUktFQUcyVHJpb0xRWVpKZ0QzY2huR3JDX0ZoVmU5QU0?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026 - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmV6czFITURQMmdFYTVNam1wQzFaaWVWMEV3amxUZV9YaHpCTHIydlA3SzF6SHB6T2pJLVhjbHZjWk96UHVreUx6b2tUYXMzR2xUdkJPZVpWSTBSZkpsdmE2RjJFLWJlaXpSbUpqZHkzaFVzN015T2o2X1RyMVNGdkFuOG9USUpscHluUktFQUcyVHJpb0xRWVpKZ0QzY2huR3JDX0ZoVmU5QU0?oc=5",
-          "published_date": "Tue, 01 Dec 2026 16:17:34 GMT",
-          "time": "Tue, 01 Dec 2026 16:17:34 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "28376748d2c561fd",
-      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5",
-          "published_date": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "time": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "7c63cce33963a098",
-      "title": "The White House Announces White House Ballroom Construction to Begin - The White House (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Thu, 31 Jul 2025 07:00:00 GMT",
-      "lastSeen": "Thu, 31 Jul 2025 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVZuOVhQdlUybVBqR1V4UVRHNjNWLVlSLVZGZTFRNHVqc3dRYTdDMTVKRFBiTWNibjNGdUN4cXZiZTU4SHUtV2JCYzl2ZzRFZUZmcUFLZ1pVOG5ORXVaSzdrR1puQVBVTmFwVEg1ZnFqS1VUX1htdnZyNFV1NnAxS2pNWUhaZHc4bnNvb0xsRmY3YVpNVVhoUkJBWTIxNUZoeWpfT2FQWlJxUEp0YmpmcVNncWdvQ2NEQUFmQkdzQ3NKekk?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "The White House Announces White House Ballroom Construction to Begin - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVZuOVhQdlUybVBqR1V4UVRHNjNWLVlSLVZGZTFRNHVqc3dRYTdDMTVKRFBiTWNibjNGdUN4cXZiZTU4SHUtV2JCYzl2ZzRFZUZmcUFLZ1pVOG5ORXVaSzdrR1puQVBVTmFwVEg1ZnFqS1VUX1htdnZyNFV1NnAxS2pNWUhaZHc4bnNvb0xsRmY3YVpNVVhoUkJBWTIxNUZoeWpfT2FQWlJxUEp0YmpmcVNncWdvQ2NEQUFmQkdzQ3NKekk?oc=5",
-          "published_date": "Thu, 31 Jul 2025 07:00:00 GMT",
-          "time": "Thu, 31 Jul 2025 07:00:00 GMT",
+          "published_date": "Tue, 06 Jan 2026 08:00:00 GMT",
+          "time": "Tue, 06 Jan 2026 08:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
           "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
           "source": "The White House (.gov)",
