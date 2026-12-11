@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:27:15.957986Z",
+  "updatedAt": "2026-12-11T21:11:56.680194Z",
   "availableSamples": 288,
-  "availableHours": 1975.0,
+  "availableHours": 1989.9,
   "series": [
-    {
-      "updatedAt": "2026-09-27T22:19:09.455904Z",
-      "tension": 38,
-      "delta": -1.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-09-28T00:52:09.831468Z",
       "tension": 39,
@@ -1443,6 +1437,12 @@
       "tension": 37,
       "delta": -1.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-11T21:11:56.680194Z",
+      "tension": 39,
+      "delta": 2.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
@@ -1453,32 +1453,32 @@
     "24h": {
       "available": true,
       "samples": 2,
-      "start": "2026-12-10T11:15:27.461723Z",
-      "end": "2026-12-11T04:27:15.957986Z",
-      "startTension": 38,
-      "endTension": 37,
-      "delta": -1.0,
-      "trend": "STABLE"
+      "start": "2026-12-11T04:27:15.957986Z",
+      "end": "2026-12-11T21:11:56.680194Z",
+      "startTension": 37,
+      "endTension": 39,
+      "delta": 2.0,
+      "trend": "UP"
     },
     "7d": {
       "available": true,
-      "samples": 12,
-      "start": "2026-12-04T09:50:57.842395Z",
-      "end": "2026-12-11T04:27:15.957986Z",
+      "samples": 11,
+      "start": "2026-12-05T01:10:36.722975Z",
+      "end": "2026-12-11T21:11:56.680194Z",
       "startTension": 38,
-      "endTension": 37,
-      "delta": -1.0,
+      "endTension": 39,
+      "delta": 1.0,
       "trend": "STABLE"
     },
     "30d": {
       "available": true,
-      "samples": 80,
-      "start": "2026-11-11T09:16:25.426563Z",
-      "end": "2026-12-11T04:27:15.957986Z",
-      "startTension": 39,
-      "endTension": 37,
-      "delta": -2.0,
-      "trend": "DOWN"
+      "samples": 79,
+      "start": "2026-11-11T23:28:35.625986Z",
+      "end": "2026-12-11T21:11:56.680194Z",
+      "startTension": 38,
+      "endTension": 39,
+      "delta": 1.0,
+      "trend": "STABLE"
     }
   }
 }

@@ -1,406 +1,705 @@
 {
-  "updatedAt": "2026-12-11T04:27:15.756928Z",
+  "updatedAt": "2026-12-11T21:11:56.518524Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
     {
-      "id": "4ecdfd88f7c4d222",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "category": "general",
-      "confidence": "high",
-      "reportCount": 3,
-      "sourceCount": 3,
-      "sources": [
-        "bbc.co.uk",
-        "news.google.com",
-        "rfi.fr"
-      ],
-      "anchors": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-10T20:31:17Z",
-      "lastSeen": "2026-12-11T00:12:22Z",
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
-        "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu"
-      ],
-      "reports": [
-        {
-          "id": "05d4f51dd1de",
-          "sourceLabel": "BBC World",
-          "sourceName": "BBC World",
-          "sourceType": "international",
-          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-          "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-          "summary_snippet": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-          "source": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-11T00:12:22Z",
-          "published_date": "2026-12-11T00:12:22Z",
-          "publishedDate": "2026-12-11T00:12:22Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f2786a471acf",
-          "sourceLabel": "Google News — World Politics",
-          "sourceName": "Google News — World Politics",
-          "sourceType": "world-politics",
-          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country? - BBC",
-          "summary": "Gadi Eisenkot is Israel's new PM – how could it change the country? BBC",
-          "summary_snippet": "Gadi Eisenkot is Israel's new PM – how could it change the country? BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NenUycDhzX3FzSUR0d3I4YVFoalFJZFp2ZHk2cXdZOVlqSWIwSkwtZFp1WkRRYVZIZk1XRXRDeFhvX2x3N1UxV3FVcnZzNEo3V0ZZc2tEZjJlVDQ?oc=5",
-          "time": "2026-12-11T00:12:22Z",
-          "published_date": "2026-12-11T00:12:22Z",
-          "publishedDate": "2026-12-11T00:12:22Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_world_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "e58d009a7173",
-          "sourceLabel": "RFI World",
-          "sourceName": "RFI World",
-          "sourceType": "international",
-          "title": "Who is Israel's new PM Gadi Eisenkot and what could change after Netanyahu?",
-          "summary": "Gadi Eisenkot has become Israel’s prime minister, unseating Benjamin Netanyahu, the country’s longest-serving leader. A former army chief who broke with Netanyahu during the Gaza war, Eisenkot has pledged to investigate the failures before the 7 October 2023 attacks and curb settler violence in the occupied West Bank. So who is Eisenkot and how much can he change with a minority government?",
-          "summary_snippet": "Gadi Eisenkot has become Israel’s prime minister, unseating Benjamin Netanyahu, the country’s longest-serving leader. A former army chief who broke with Netanyahu during the Gaza war, Eisenkot has pledged to investigate the failures before the 7 October 2023 attacks and curb settler violence in the occupied West Bank. So who is Eisenkot and how much can he change with a minority government?",
-          "source": "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu",
-          "url": "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu",
-          "time": "2026-12-10T20:31:17Z",
-          "published_date": "2026-12-10T20:31:17Z",
-          "publishedDate": "2026-12-10T20:31:17Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "rfi_world",
-            "sourceUrl": "https://www.rfi.fr/en/general/rss",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "afe99a62c9079dab",
-      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "id": "14561a92d760b826",
+      "title": "Green forest fire notification in South Sudan",
       "category": "general",
       "confidence": "low",
-      "reportCount": 3,
+      "reportCount": 20,
       "sourceCount": 1,
       "sources": [
-        "news.google.com"
+        "gdacs.org"
       ],
       "anchors": [
-        "gaza",
-        "iran",
-        "israel"
+        "ethiopia",
+        "sudan"
       ],
-      "firstSeen": "2026-12-10T22:46:29Z",
-      "lastSeen": "2026-12-11T01:47:52Z",
+      "firstSeen": "2026-12-11T12:22:37Z",
+      "lastSeen": "2026-12-11T20:12:30Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5"
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034398",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034405",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034393",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034355",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034357",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034402",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034361"
       ],
       "reports": [
         {
-          "id": "6e4037bea888",
-          "sourceLabel": "Google News — World Politics",
-          "sourceName": "Google News — World Politics",
-          "sourceType": "world-politics",
-          "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-          "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
-          "summary_snippet": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
-          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-          "time": "2026-12-11T01:47:52Z",
-          "published_date": "2026-12-11T01:47:52Z",
-          "publishedDate": "2026-12-11T01:47:52Z",
+          "id": "cc820e40e99a",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 05/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "summary_snippet": "On 05/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034398",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034398",
+          "time": "2026-12-11T20:12:30Z",
+          "published_date": "2026-12-11T20:12:30Z",
+          "publishedDate": "2026-12-11T20:12:30Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_world_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "c0ca52217162",
-          "sourceLabel": "Google News — World Politics",
-          "sourceName": "Google News — World Politics",
-          "sourceType": "world-politics",
-          "title": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Al-Monitor",
-          "summary": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy Al-Monitor",
-          "summary_snippet": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy Al-Monitor",
-          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5",
-          "time": "2026-12-10T23:50:47Z",
-          "published_date": "2026-12-10T23:50:47Z",
-          "publishedDate": "2026-12-10T23:50:47Z",
+          "id": "a08c71dcf01e",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 05/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "summary_snippet": "On 05/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370",
+          "time": "2026-12-11T20:10:55Z",
+          "published_date": "2026-12-11T20:10:55Z",
+          "publishedDate": "2026-12-11T20:10:55Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_world_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "04f769891a39",
-          "sourceLabel": "Google News — World Politics",
-          "sourceName": "Google News — World Politics",
-          "sourceType": "world-politics",
-          "title": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy - Internazionale",
-          "summary": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy Internazionale",
-          "summary_snippet": "Analysis-Israel’s new leader offers Trump openings on Gaza, Iran diplomacy Internazionale",
-          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekxnMGw3cVlTSFJHYTJ6YnA1ZVdTekFNNl9ib252ZmdyS3BpX21RU2Z0REltTzZKdHNJTEdTcHZEcmhHUkx6b0R2QVE4REozdzRNVHd1TERqc3NvUWhtOXJKNzlWXzRpbkZ5d1BvRWlwcW1oaGdnYVd4dWItb3hHN0xkVTBzZ0dxVVZrZTd3VlJJRVU5dHg5NDlrZGtaLWE3ZjJIb01aQzRJd1hjcGJOa2FSZHJpUDhqekFta2haeFdTUVdtek5kR2VQbW9KQU9nNnNR?oc=5",
-          "time": "2026-12-10T22:46:29Z",
-          "published_date": "2026-12-10T22:46:29Z",
-          "publishedDate": "2026-12-10T22:46:29Z",
+          "id": "22013f33432d",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 05/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "summary_snippet": "On 05/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034405",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034405",
+          "time": "2026-12-11T20:10:46Z",
+          "published_date": "2026-12-11T20:10:46Z",
+          "publishedDate": "2026-12-11T20:10:46Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_world_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "f15f6cb97da4",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan, Central African Republic",
+          "summary": "On 06/12/2026, a forest fire started in South Sudan, Central African Republic, until 10/12/2026.",
+          "summary_snippet": "On 06/12/2026, a forest fire started in South Sudan, Central African Republic, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034393",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034393",
+          "time": "2026-12-11T20:09:55Z",
+          "published_date": "2026-12-11T20:09:55Z",
+          "publishedDate": "2026-12-11T20:09:55Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "13da4f842a5e",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 07/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034355",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034355",
+          "time": "2026-12-11T20:08:08Z",
+          "published_date": "2026-12-11T20:08:08Z",
+          "publishedDate": "2026-12-11T20:08:08Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "ac8ed4113d4c",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 07/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in South Sudan, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034357",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034357",
+          "time": "2026-12-11T20:06:43Z",
+          "published_date": "2026-12-11T20:06:43Z",
+          "publishedDate": "2026-12-11T20:06:43Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "7aacf550f6e5",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 07/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034402",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034402",
+          "time": "2026-12-11T20:05:55Z",
+          "published_date": "2026-12-11T20:05:55Z",
+          "publishedDate": "2026-12-11T20:05:55Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "7cd7045e2840",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 07/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034361",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034361",
+          "time": "2026-12-11T20:05:52Z",
+          "published_date": "2026-12-11T20:05:52Z",
+          "publishedDate": "2026-12-11T20:05:52Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         }
       ]
     },
     {
-      "id": "b75cb2dc793060e1",
-      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "id": "63911faedc3456cf",
+      "title": "Green forest fire notification in Central African Republic",
       "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
+      "confidence": "low",
+      "reportCount": 6,
+      "sourceCount": 1,
       "sources": [
-        "theguardian.com",
-        "foxnews.com"
+        "gdacs.org"
       ],
-      "anchors": [
-        "iran"
-      ],
-      "firstSeen": "2026-12-10T22:53:40Z",
-      "lastSeen": "2026-12-10T23:43:53Z",
+      "anchors": [],
+      "firstSeen": "2026-12-11T16:02:17Z",
+      "lastSeen": "2026-12-11T20:13:25Z",
       "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-        "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034372",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034392",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034389",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034350",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349"
       ],
       "reports": [
         {
-          "id": "29a9585d78c6",
-          "sourceLabel": "Guardian World",
-          "sourceName": "Guardian World",
-          "sourceType": "international",
-          "title": "US House passes fourth war powers resolution in effort to end Iran war",
-          "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congres",
-          "summary_snippet": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress. The war powers resolution introduced by Republican congres",
-          "source": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-          "time": "2026-12-10T23:43:53Z",
-          "published_date": "2026-12-10T23:43:53Z",
-          "publishedDate": "2026-12-10T23:43:53Z",
+          "id": "691597203de8",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 05/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "summary_snippet": "On 05/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034372",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034372",
+          "time": "2026-12-11T20:13:25Z",
+          "published_date": "2026-12-11T20:13:25Z",
+          "publishedDate": "2026-12-11T20:13:25Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "guardian_world",
-            "sourceUrl": "https://www.theguardian.com/world/rss",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "730c0a8aa107",
+          "id": "d0e2467ca910",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 09/12/2026, a forest fire started in Central African Republic, until 11/12/2026.",
+          "summary_snippet": "On 09/12/2026, a forest fire started in Central African Republic, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
+          "time": "2026-12-11T20:03:22Z",
+          "published_date": "2026-12-11T20:03:22Z",
+          "publishedDate": "2026-12-11T20:03:22Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "30f1d4595cba",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 06/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "summary_snippet": "On 06/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034392",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034392",
+          "time": "2026-12-11T16:07:47Z",
+          "published_date": "2026-12-11T16:07:47Z",
+          "publishedDate": "2026-12-11T16:07:47Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "017966794b2b",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 07/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034389",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034389",
+          "time": "2026-12-11T16:05:32Z",
+          "published_date": "2026-12-11T16:05:32Z",
+          "publishedDate": "2026-12-11T16:05:32Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "37d9541ad4c5",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 08/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "summary_snippet": "On 08/12/2026, a forest fire started in Central African Republic, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034350",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034350",
+          "time": "2026-12-11T16:04:08Z",
+          "published_date": "2026-12-11T16:04:08Z",
+          "publishedDate": "2026-12-11T16:04:08Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "cf4979e0fb4b",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 08/12/2026, a forest fire started in Central African Republic, until 11/12/2026.",
+          "summary_snippet": "On 08/12/2026, a forest fire started in Central African Republic, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349",
+          "time": "2026-12-11T16:02:17Z",
+          "published_date": "2026-12-11T16:02:17Z",
+          "publishedDate": "2026-12-11T16:02:17Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1f6fad37b6107570",
+      "title": "Green forest fire notification in Ghana",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 4,
+      "sourceCount": 1,
+      "sources": [
+        "gdacs.org"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-11T16:05:53Z",
+      "lastSeen": "2026-12-11T20:14:50Z",
+      "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034407",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034406",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034404",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034363"
+      ],
+      "reports": [
+        {
+          "id": "275e8b4dccd8",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Ghana",
+          "summary": "On 04/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "summary_snippet": "On 04/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034407",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034407",
+          "time": "2026-12-11T20:14:50Z",
+          "published_date": "2026-12-11T20:14:50Z",
+          "publishedDate": "2026-12-11T20:14:50Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "9024b5e04e74",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Ghana",
+          "summary": "On 04/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "summary_snippet": "On 04/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034406",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034406",
+          "time": "2026-12-11T20:14:46Z",
+          "published_date": "2026-12-11T20:14:46Z",
+          "publishedDate": "2026-12-11T20:14:46Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "93324bf17490",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Ghana",
+          "summary": "On 06/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "summary_snippet": "On 06/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034404",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034404",
+          "time": "2026-12-11T20:08:34Z",
+          "published_date": "2026-12-11T20:08:34Z",
+          "publishedDate": "2026-12-11T20:08:34Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "15404447307a",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Ghana",
+          "summary": "On 07/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Ghana, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034363",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034363",
+          "time": "2026-12-11T16:05:53Z",
+          "published_date": "2026-12-11T16:05:53Z",
+          "publishedDate": "2026-12-11T16:05:53Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f4bef1a266999855",
+      "title": "Green forest fire notification in Australia",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 4,
+      "sourceCount": 1,
+      "sources": [
+        "gdacs.org"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-11T12:13:57Z",
+      "lastSeen": "2026-12-11T20:08:42Z",
+      "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034394",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034391",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034388",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034390"
+      ],
+      "reports": [
+        {
+          "id": "0deb28cc9e7c",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Australia",
+          "summary": "On 06/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "summary_snippet": "On 06/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034394",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034394",
+          "time": "2026-12-11T20:08:42Z",
+          "published_date": "2026-12-11T20:08:42Z",
+          "publishedDate": "2026-12-11T20:08:42Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "0ab278dc0ef2",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Australia",
+          "summary": "On 07/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034391",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034391",
+          "time": "2026-12-11T20:05:41Z",
+          "published_date": "2026-12-11T20:05:41Z",
+          "publishedDate": "2026-12-11T20:05:41Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "668397c17d53",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Australia",
+          "summary": "On 08/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "summary_snippet": "On 08/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034388",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034388",
+          "time": "2026-12-11T20:03:49Z",
+          "published_date": "2026-12-11T20:03:49Z",
+          "publishedDate": "2026-12-11T20:03:49Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "8dcacd23c018",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Australia",
+          "summary": "On 07/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Australia, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034390",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034390",
+          "time": "2026-12-11T12:13:57Z",
+          "published_date": "2026-12-11T12:13:57Z",
+          "publishedDate": "2026-12-11T12:13:57Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1dc816109c3a9915",
+      "title": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists'",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 3,
+      "sourceCount": 2,
+      "sources": [
+        "foxnews.com",
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-11T18:23:39Z",
+      "lastSeen": "2026-12-11T18:23:39Z",
+      "urls": [
+        "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU1nT1ZkQUtoUW9tYkNCTWdwYW56OXlTaUhHWGd3enZPZzN6VWhUaGxOUVFQVVZFbEJXbGVaSlRuS3BURDFOMm8weGNueThFeGhzeGdtLS02WGZ5ZGRHM3d6RExxQzVWLVBIQk9TVHFXRlNreU1rcmpWT3VSWURRUmVxVFI?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzJNV1Z3bmxsVXBnY2dYQ2R4dXlSRWlyOE03b1BPOWJTZVkzY0NScHFJeUVNTFlheFJqQVdjS0cwMHFWalRxR29ZTVdrVWdsc05uOUJRQk5XampWUGl0SG5ESWdZT0RfWklnTUIyUEhZakZQbklMdmhhSDhuYUlOdDFRT1QyUFM2X0syZjZvVm5VZw?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "293995225e69",
           "sourceLabel": "Fox News Politics",
           "sourceName": "Fox News Politics",
           "sourceType": "us-politics",
-          "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
-          "summary": "The House of Representatives passed its fourth Iran war powers resolution, directing Trump to end military operations unless Congress authorizes them.",
-          "summary_snippet": "The House of Representatives passed its fourth Iran war powers resolution, directing Trump to end military operations unless Congress authorizes them.",
-          "source": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
-          "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
-          "time": "2026-12-10T22:53:40Z",
-          "published_date": "2026-12-10T22:53:40Z",
-          "publishedDate": "2026-12-10T22:53:40Z",
-          "tag": "World",
+          "title": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists'",
+          "summary": "The United States military conducted a deadly strike against a low-profile vessel on Friday, killing two alleged \"narco-terrorists,\" according to U.S. Southern Command.",
+          "summary_snippet": "The United States military conducted a deadly strike against a low-profile vessel on Friday, killing two alleged \"narco-terrorists,\" according to U.S. Southern Command.",
+          "source": "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+          "url": "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+          "time": "2026-12-11T18:23:39Z",
+          "published_date": "2026-12-11T18:23:39Z",
+          "publishedDate": "2026-12-11T18:23:39Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
             "sourceId": "fox_news_politics",
             "sourceUrl": "https://moxie.foxnews.com/google-publisher/politics.xml",
             "feedFormat": "rss"
           }
-        }
-      ]
-    },
-    {
-      "id": "2144c6f025095150",
-      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
-      "category": "economic",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "channelnewsasia.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "2026-12-10T19:34:00Z",
-      "lastSeen": "2026-12-10T22:44:15Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-        "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686"
-      ],
-      "reports": [
+        },
         {
-          "id": "bde3c9999eb9",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
-          "sourceType": "china-economics",
-          "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
-          "summary": "Trump Says US Will Extend Its Trade Truce With China Bloomberg.com",
-          "summary_snippet": "Trump Says US Will Extend Its Trade Truce With China Bloomberg.com",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-          "time": "2026-12-10T22:44:15Z",
-          "published_date": "2026-12-10T22:44:15Z",
-          "publishedDate": "2026-12-10T22:44:15Z",
-          "tag": "World",
+          "id": "d01a84c83a5f",
+          "sourceLabel": "Google News — SOUTHCOM",
+          "sourceName": "Google News — SOUTHCOM",
+          "sourceType": "southcom-news",
+          "title": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' - AOL.com",
+          "summary": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' AOL.com",
+          "summary_snippet": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' AOL.com",
+          "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU1nT1ZkQUtoUW9tYkNCTWdwYW56OXlTaUhHWGd3enZPZzN6VWhUaGxOUVFQVVZFbEJXbGVaSlRuS3BURDFOMm8weGNueThFeGhzeGdtLS02WGZ5ZGRHM3d6RExxQzVWLVBIQk9TVHFXRlNreU1rcmpWT3VSWURRUmVxVFI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU1nT1ZkQUtoUW9tYkNCTWdwYW56OXlTaUhHWGd3enZPZzN6VWhUaGxOUVFQVVZFbEJXbGVaSlRuS3BURDFOMm8weGNueThFeGhzeGdtLS02WGZ5ZGRHM3d6RExxQzVWLVBIQk9TVHFXRlNreU1rcmpWT3VSWURRUmVxVFI?oc=5",
+          "time": "2026-12-11T18:23:39Z",
+          "published_date": "2026-12-11T18:23:39Z",
+          "publishedDate": "2026-12-11T18:23:39Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "china_economy",
-            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_southcom",
+            "sourceUrl": "https://news.google.com/rss/search?q=SOUTHCOM+US+Southern+Command+military+Caribbean+Eastern+Pacific+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "9c30dc44ea24",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
-          "sourceType": "news",
-          "title": "Trump says will extend China trade truce",
-          "summary": "US President Donald Trump said the US and China will extend their trade truce, which was due to expire in January, ahead of his expected meeting with Chinese President Xi Jinping at the G20 summit.",
-          "summary_snippet": "US President Donald Trump said the US and China will extend their trade truce, which was due to expire in January, ahead of his expected meeting with Chinese President Xi Jinping at the G20 summit.",
-          "source": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
-          "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
-          "time": "2026-12-10T19:34:00Z",
-          "published_date": "2026-12-10T19:34:00Z",
-          "publishedDate": "2026-12-10T19:34:00Z",
-          "tag": "World",
+          "id": "226b84d8b5b7",
+          "sourceLabel": "Google News — Joint Task Force Western Hemisphere",
+          "sourceName": "Google News — Joint Task Force Western Hemisphere",
+          "sourceType": "counter-cartel",
+          "title": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' - Yahoo",
+          "summary": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' Yahoo",
+          "summary_snippet": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists' Yahoo",
+          "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzJNV1Z3bmxsVXBnY2dYQ2R4dXlSRWlyOE03b1BPOWJTZVkzY0NScHFJeUVNTFlheFJqQVdjS0cwMHFWalRxR29ZTVdrVWdsc05uOUJRQk5XampWUGl0SG5ESWdZT0RfWklnTUIyUEhZakZQbklMdmhhSDhuYUlOdDFRT1QyUFM2X0syZjZvVm5VZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzJNV1Z3bmxsVXBnY2dYQ2R4dXlSRWlyOE03b1BPOWJTZVkzY0NScHFJeUVNTFlheFJqQVdjS0cwMHFWalRxR29ZTVdrVWdsc05uOUJRQk5XampWUGl0SG5ESWdZT0RfWklnTUIyUEhZakZQbklMdmhhSDhuYUlOdDFRT1QyUFM2X0syZjZvVm5VZw?oc=5",
+          "time": "2026-12-11T18:23:39Z",
+          "published_date": "2026-12-11T18:23:39Z",
+          "publishedDate": "2026-12-11T18:23:39Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "sourceId": "google_news_joint_task_force_western_hemisphere",
+            "sourceUrl": "https://news.google.com/rss/search?q=%22Joint+Task+Force+Western+Hemisphere%22+cartel+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
       ]
     },
     {
-      "id": "8c55b85f9e414e79",
-      "title": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world - CNN",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "aljazeera.com"
-      ],
-      "anchors": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-10T20:22:42Z",
-      "lastSeen": "2026-12-10T21:49:35Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss"
-      ],
-      "reports": [
-        {
-          "id": "b8a06449a237",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world - CNN",
-          "summary": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world CNN",
-          "summary_snippet": "Gadi Eisenkot is Israel’s prime minister leader. Here’s what it means for the US and the world CNN",
-          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpza1dONnJsNmthV1YxYjlaVkpmblA4b2cwYTZSRlNHM01lOFNNdVdPUk1sUGw4RURuQi1zTFVPUVpmYll0LVpNeVFRNHkwbFU2MG1pWUFPbmozOTZPelBDXzhVc3RabHAtUUtWXy04TEVOYTd1ODFEQ1NVZWhLWkZvdmdVYS0wNW8xcEVtUXJmYXIyOHdJb0xoN3hlNDJic0gyZGJ1ci1aUQ?oc=5",
-          "time": "2026-12-10T21:49:35Z",
-          "published_date": "2026-12-10T21:49:35Z",
-          "publishedDate": "2026-12-10T21:49:35Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "89dc90bb3179",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
-          "sourceType": "international",
-          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-          "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
-          "summary_snippet": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
-          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-          "time": "2026-12-10T20:22:42Z",
-          "published_date": "2026-12-10T20:22:42Z",
-          "publishedDate": "2026-12-10T20:22:42Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e4ae086014bcc654",
-      "title": "Sindarov beats Gukesh to become world chess champion",
+      "id": "97687c6552405fc4",
+      "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
@@ -412,26 +711,26 @@
       "anchors": [
         "uk"
       ],
-      "firstSeen": "2026-12-10T19:30:00Z",
-      "lastSeen": "2026-12-10T20:42:20Z",
+      "firstSeen": "2026-12-11T19:17:00Z",
+      "lastSeen": "2026-12-11T20:23:05Z",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
-        "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731"
+        "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+        "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301"
       ],
       "reports": [
         {
-          "id": "b37546627547",
+          "id": "6545838777c3",
           "sourceLabel": "Al Jazeera",
           "sourceName": "Al Jazeera",
           "sourceType": "international",
-          "title": "Sindarov beats Gukesh to become world chess champion",
-          "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
-          "summary_snippet": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
-          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
-          "time": "2026-12-10T20:42:20Z",
-          "published_date": "2026-12-10T20:42:20Z",
-          "publishedDate": "2026-12-10T20:42:20Z",
+          "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+          "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
+          "summary_snippet": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
+          "source": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+          "time": "2026-12-11T20:23:05Z",
+          "published_date": "2026-12-11T20:23:05Z",
+          "publishedDate": "2026-12-11T20:23:05Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -443,18 +742,18 @@
           }
         },
         {
-          "id": "2ce5090f2d28",
+          "id": "15b54e465b97",
           "sourceLabel": "CNA World",
           "sourceName": "CNA World",
           "sourceType": "news",
-          "title": "Uzbekistan’s Sindarov beats Gukesh to win world chess title",
+          "title": "UK's Burnham details 54 events with Man City figures after criticism of support for club's owners",
           "summary": "",
           "summary_snippet": "",
-          "source": "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731",
-          "url": "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731",
-          "time": "2026-12-10T19:30:00Z",
-          "published_date": "2026-12-10T19:30:00Z",
-          "publishedDate": "2026-12-10T19:30:00Z",
+          "source": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
+          "url": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
+          "time": "2026-12-11T19:17:00Z",
+          "published_date": "2026-12-11T19:17:00Z",
+          "publishedDate": "2026-12-11T19:17:00Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -462,6 +761,213 @@
           "credit": {
             "sourceId": "cna_world",
             "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6f51ce625b41f0db",
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff - Al Jazeera",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "2026-12-11T19:44:03Z",
+      "lastSeen": "2026-12-11T19:50:58Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
+        "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "952060a840c9",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff - Al Jazeera",
+          "summary": "US Dems make last-minute push to stop Iran war funding in shutdown standoff Al Jazeera",
+          "summary_snippet": "US Dems make last-minute push to stop Iran war funding in shutdown standoff Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
+          "time": "2026-12-11T19:50:58Z",
+          "published_date": "2026-12-11T19:50:58Z",
+          "publishedDate": "2026-12-11T19:50:58Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "b74d3117cafe",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+          "summary_snippet": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+          "source": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+          "time": "2026-12-11T19:44:03Z",
+          "published_date": "2026-12-11T19:44:03Z",
+          "publishedDate": "2026-12-11T19:44:03Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d8b9c10dcfb8cff9",
+      "title": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans",
+      "category": "diplomatic",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "rfi.fr",
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-11T17:01:36Z",
+      "lastSeen": "2026-12-11T17:01:36Z",
+      "urls": [
+        "https://www.rfi.fr/en/international/20261211-taliban-gain-diplomatic-foothold-in-europe-as-governments-push-to-deport-afghans",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQajdtVDNLOVhZRlVPLWxsNVRoR2h3Q3cxVWV0RHVTdk93dWcwLXE0QU1QaVdCdmZmNGI1Mkg1aE1iY094TVBJNlloYjFBZVdfS3hHWXk4d1htOG10VzV4dXIyWHNsM3pFZEV3cWVsc2ZNYU1zdkQwYXp0TXlkWDdYdm1RSk1DaTJDbElTYTg1bElqTnIzT19zN3FZTFhfRjI2dk5Pa2ZobjQ4RTdjWUdUYVJtY3JodTVoZlNkVGwyeTRkQ3M?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "c18d095e3833",
+          "sourceLabel": "RFI World",
+          "sourceName": "RFI World",
+          "sourceType": "international",
+          "title": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans",
+          "summary": "Despite European countries not formally recognising the Taliban government in Afghanistan, the regime's representatives are establishing a diplomatic presence in Europe as governments negotiate over the deportation of Afghan nationals. Germany and Norway have already accredited envoys from Kabul, while France has not ruled out accepting representatives of the regime. An RFI investigation reveals how these contacts ar",
+          "summary_snippet": "Despite European countries not formally recognising the Taliban government in Afghanistan, the regime's representatives are establishing a diplomatic presence in Europe as governments negotiate over the deportation of Afghan nationals. Germany and Norway have already accredited envoys from Kabul, while France has not ruled out accepting representatives of the regime. An RFI investigation reveals how these contacts ar",
+          "source": "https://www.rfi.fr/en/international/20261211-taliban-gain-diplomatic-foothold-in-europe-as-governments-push-to-deport-afghans",
+          "url": "https://www.rfi.fr/en/international/20261211-taliban-gain-diplomatic-foothold-in-europe-as-governments-push-to-deport-afghans",
+          "time": "2026-12-11T17:01:36Z",
+          "published_date": "2026-12-11T17:01:36Z",
+          "publishedDate": "2026-12-11T17:01:36Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "rfi_world",
+            "sourceUrl": "https://www.rfi.fr/en/general/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "7435fbe54e63",
+          "sourceLabel": "Google News — Afghanistan Security",
+          "sourceName": "Google News — Afghanistan Security",
+          "sourceType": "south-asia-conflict",
+          "title": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans - RFI",
+          "summary": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans RFI",
+          "summary_snippet": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans RFI",
+          "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQajdtVDNLOVhZRlVPLWxsNVRoR2h3Q3cxVWV0RHVTdk93dWcwLXE0QU1QaVdCdmZmNGI1Mkg1aE1iY094TVBJNlloYjFBZVdfS3hHWXk4d1htOG10VzV4dXIyWHNsM3pFZEV3cWVsc2ZNYU1zdkQwYXp0TXlkWDdYdm1RSk1DaTJDbElTYTg1bElqTnIzT19zN3FZTFhfRjI2dk5Pa2ZobjQ4RTdjWUdUYVJtY3JodTVoZlNkVGwyeTRkQ3M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQajdtVDNLOVhZRlVPLWxsNVRoR2h3Q3cxVWV0RHVTdk93dWcwLXE0QU1QaVdCdmZmNGI1Mkg1aE1iY094TVBJNlloYjFBZVdfS3hHWXk4d1htOG10VzV4dXIyWHNsM3pFZEV3cWVsc2ZNYU1zdkQwYXp0TXlkWDdYdm1RSk1DaTJDbElTYTg1bElqTnIzT19zN3FZTFhfRjI2dk5Pa2ZobjQ4RTdjWUdUYVJtY3JodTVoZlNkVGwyeTRkQ3M?oc=5",
+          "time": "2026-12-11T17:01:36Z",
+          "published_date": "2026-12-11T17:01:36Z",
+          "publishedDate": "2026-12-11T17:01:36Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_afghanistan_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14745441549e6fea",
+      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "theguardian.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-11T15:58:29Z",
+      "lastSeen": "2026-12-11T16:40:42Z",
+      "urls": [
+        "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BSnRFMENaa21SLUpQU2xvcmxKZkt3VDRCTTZ1U2hnRXNIMXI4Y3d4RTlkdzJpeUJZT01YenlERmxvY0lCYjNkTTZPekZVbHNFajhlczZnYXB4eUxVOVhLNVpESEt1MEFzOUFTZ0xCMzFTUzRvRXoxZW9SNA?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "5a4dfcf8f6c7",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
+          "sourceType": "international",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are",
+          "summary_snippet": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are",
+          "source": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "time": "2026-12-11T16:40:42Z",
+          "published_date": "2026-12-11T16:40:42Z",
+          "publishedDate": "2026-12-11T16:40:42Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "dbe6bb7051f3",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine-Russia war latest: 25 killed in bus attacks as Russia ramps up strikes and general killed in Kyiv - Yahoo News UK",
+          "summary": "Ukraine-Russia war latest: 25 killed in bus attacks as Russia ramps up strikes and general killed in Kyiv Yahoo News UK",
+          "summary_snippet": "Ukraine-Russia war latest: 25 killed in bus attacks as Russia ramps up strikes and general killed in Kyiv Yahoo News UK",
+          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BSnRFMENaa21SLUpQU2xvcmxKZkt3VDRCTTZ1U2hnRXNIMXI4Y3d4RTlkdzJpeUJZT01YenlERmxvY0lCYjNkTTZPekZVbHNFajhlczZnYXB4eUxVOVhLNVpESEt1MEFzOUFTZ0xCMzFTUzRvRXoxZW9SNA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BSnRFMENaa21SLUpQU2xvcmxKZkt3VDRCTTZ1U2hnRXNIMXI4Y3d4RTlkdzJpeUJZT01YenlERmxvY0lCYjNkTTZPekZVbHNFajhlczZnYXB4eUxVOVhLNVpESEt1MEFzOUFTZ0xCMzFTUzRvRXoxZW9SNA?oc=5",
+          "time": "2026-12-11T15:58:29Z",
+          "published_date": "2026-12-11T15:58:29Z",
+          "publishedDate": "2026-12-11T15:58:29Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -613,54 +1119,6 @@
       ]
     },
     {
-      "id": "cab09a0d85b19b11",
-      "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Fri, 08 Nov 2024 08:00:00 GMT",
-      "lastSeen": "Thu, 22 Apr 2021 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
-          "published_date": "Fri, 08 Nov 2024 08:00:00 GMT",
-          "time": "Fri, 08 Nov 2024 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
-          "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "time": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "9dbe1492b2c609c1",
       "title": "Statement of condemnation by the North Atlantic Council of Russia's malicious cyber activities - North Atlantic Treaty Organization | NATO",
       "category": "diplomatic",
@@ -762,269 +1220,203 @@
       ]
     },
     {
-      "id": "4066761cb0024bb4",
-      "title": "CNN News Central - CNN",
+      "id": "257ab65e4f281f17",
+      "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
       "category": "general",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
       "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-10T22:44:28Z",
-      "lastSeen": "2026-12-10T22:44:30Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "0a219869a65f",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN News Central - CNN",
-          "summary": "CNN News Central CNN",
-          "summary_snippet": "CNN News Central CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTQ2RHFDVzd4V1BpMFJZelJGdzZmellwbkJMeFRhRG1uSVhlZ25ma2ZNLTNfZE1UbUpJTkt1dUxjdGF2a1NTVC1WR2hDTlZkRXhMQXIxRkFLS1VSVWY3eFEwNUVjOFptNnVNUU1mNng?oc=5",
-          "time": "2026-12-10T22:44:30Z",
-          "published_date": "2026-12-10T22:44:30Z",
-          "publishedDate": "2026-12-10T22:44:30Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "dd544f7a5451",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN News Central - CNN",
-          "summary": "CNN News Central CNN",
-          "summary_snippet": "CNN News Central CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdExhVG1weHFPQzduUndpMHVjTVZuS2I1Nzl2SlY0dlpoMW15WTI5eTd4X3NLc1g1b0I0UDVaSHdfTkVvNk5WX056UzhaeFJVRzBWVWJnNnZRajd0dVVjR0FCTmgyQ1AzeGZuRVlBT0I?oc=5",
-          "time": "2026-12-10T22:44:28Z",
-          "published_date": "2026-12-10T22:44:28Z",
-          "publishedDate": "2026-12-10T22:44:28Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "929f8a3506ef7ec4",
-      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "aljazeera.com"
+        "theguardian.com"
       ],
       "anchors": [
-        "israel"
+        "uk"
       ],
-      "firstSeen": "2026-12-10T21:08:34Z",
-      "lastSeen": "2026-12-10T21:44:43Z",
+      "firstSeen": "2026-12-11T20:49:41Z",
+      "lastSeen": "2026-12-11T21:04:42Z",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss"
+        "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+        "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
       ],
       "reports": [
         {
-          "id": "ea04a564033a",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "id": "77e0f3c631ef",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
           "sourceType": "international",
-          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-          "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
-          "summary_snippet": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
-          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-          "time": "2026-12-10T21:44:43Z",
-          "published_date": "2026-12-10T21:44:43Z",
-          "publishedDate": "2026-12-10T21:44:43Z",
-          "tag": "World",
+          "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+          "summary": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Aerial footage shows a heavy police presence, where officers have put up crime scene tape and a number of evidence markers. At least one person was killed and another injured in the shooting at the Milwaukee Islamic Dawah Center, ABC News has report",
+          "summary_snippet": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Aerial footage shows a heavy police presence, where officers have put up crime scene tape and a number of evidence markers. At least one person was killed and another injured in the shooting at the Milwaukee Islamic Dawah Center, ABC News has report",
+          "source": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "time": "2026-12-11T21:04:42Z",
+          "published_date": "2026-12-11T21:04:42Z",
+          "publishedDate": "2026-12-11T21:04:42Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "e009c9f56e8d",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "id": "4afa966d3c49",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
           "sourceType": "international",
-          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-          "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
-          "summary_snippet": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
-          "source": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-          "time": "2026-12-10T21:08:34Z",
-          "published_date": "2026-12-10T21:08:34Z",
-          "publishedDate": "2026-12-10T21:08:34Z",
-          "tag": "World",
+          "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
+          "summary": "Spokesperson for mayor of Wisconsin city says ‘there appear to be multiple victims’ Milwaukee Islamic center shooting – latest updates Police were responding to a shooting at the Milwaukee Islamic Da’wa Center on Friday afternoon, with the local mayor saying there could be “multiple victims”. Officers responded to shooting at the Islamic center. “There appear to be multiple victims of a shooting,” said Jeff Fleming, ",
+          "summary_snippet": "Spokesperson for mayor of Wisconsin city says ‘there appear to be multiple victims’ Milwaukee Islamic center shooting – latest updates Police were responding to a shooting at the Milwaukee Islamic Da’wa Center on Friday afternoon, with the local mayor saying there could be “multiple victims”. Officers responded to shooting at the Islamic center. “There appear to be multiple victims of a shooting,” said Jeff Fleming, ",
+          "source": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "time": "2026-12-11T20:49:41Z",
+          "published_date": "2026-12-11T20:49:41Z",
+          "publishedDate": "2026-12-11T20:49:41Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
             "feedFormat": "rss"
           }
         }
       ]
     },
     {
-      "id": "66b14603e80daec3",
-      "title": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings - Dawan Africa",
+      "id": "486a5dd995190ac9",
+      "title": "Green forest fire notification in Togo",
       "category": "general",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
       "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "mali",
-        "somalia"
-      ],
-      "firstSeen": "2026-12-10T19:49:04Z",
-      "lastSeen": "2026-12-10T20:59:12Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "f21d47e5df31",
-          "sourceLabel": "Google News — Somalia Security",
-          "sourceName": "Google News — Somalia Security",
-          "sourceType": "africa-conflict",
-          "title": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings - Dawan Africa",
-          "summary": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings Dawan Africa",
-          "summary_snippet": "Experts in Mogadishu Examine Climate Threats to Somalia’s Historic Buildings Dawan Africa",
-          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFFMa29uS2xGUndmekk4TW43X21GT2ZsWnI0X2U0TV84YTVqb1VYS1FXRTlPOFFCeUhYVEF6SUttV1YyTFIySlVELXNMV0p5bEZ3X0VpN3F4V2x2R1UtTkxVcVc5UEM0VDFDakdTUkhJdmlhTWhYQmVoZ1Z3cFczUnNMT0dvNk5zbWNBUU5XY1VsTlhRY0pDd2RycnFPRlhaMmRyNXdZN0s?oc=5",
-          "time": "2026-12-10T20:59:12Z",
-          "published_date": "2026-12-10T20:59:12Z",
-          "publishedDate": "2026-12-10T20:59:12Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_somalia_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "280a87bfd2d8",
-          "sourceLabel": "Google News — Somalia Security",
-          "sourceName": "Google News — Somalia Security",
-          "sourceType": "africa-conflict",
-          "title": "Somalia accuses UAE is financing Baidoa war - Dawan Africa",
-          "summary": "Somalia accuses UAE is financing Baidoa war Dawan Africa",
-          "summary_snippet": "Somalia accuses UAE is financing Baidoa war Dawan Africa",
-          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUEtUbjlGTEdpZ2JjaGhoNlJFZnVDQldnWHJ0X2x5QTRPWTNVYzRZTEFobWpWS3E0ZWZUU2tKQVJOWVljVUFCQ2NnaFNhdHZkbXVlLXh4c0RTd1B6emJSYWU5dHB4OVVUaDItMUZ5dHJoMldiVEJzaXJrM0ZHQQ?oc=5",
-          "time": "2026-12-10T19:49:04Z",
-          "published_date": "2026-12-10T19:49:04Z",
-          "publishedDate": "2026-12-10T19:49:04Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_somalia_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "14c4f715a8ccb84a",
-      "title": "CNN.com - Transcripts - CNN",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
+        "gdacs.org"
       ],
       "anchors": [],
-      "firstSeen": "2026-12-10T17:00:00Z",
-      "lastSeen": "2026-12-10T18:28:17Z",
+      "firstSeen": "2026-12-11T16:05:06Z",
+      "lastSeen": "2026-12-11T20:08:03Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5"
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034359"
       ],
       "reports": [
         {
-          "id": "685cd21010b5",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN.com - Transcripts - CNN",
-          "summary": "CNN.com - Transcripts CNN",
-          "summary_snippet": "CNN.com - Transcripts CNN",
-          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRE9XQnkzMEJQTncxcEFURXBqSEtyV094LTEtRG9ZSTJLQ2Y5cDRod0c2MHlDakFYUVR2YWdJbjlick1DbmMwYTJlWlhqaTQ0d0RxdkRTV25rYkVZa2g3a2NJaEtPZmxNa0M1M1FjOC14NU0?oc=5",
-          "time": "2026-12-10T18:28:17Z",
-          "published_date": "2026-12-10T18:28:17Z",
-          "publishedDate": "2026-12-10T18:28:17Z",
+          "id": "1dc385f6beb1",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Togo",
+          "summary": "On 07/12/2026, a forest fire started in Togo, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Togo, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403",
+          "time": "2026-12-11T20:08:03Z",
+          "published_date": "2026-12-11T20:08:03Z",
+          "publishedDate": "2026-12-11T20:08:03Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "3731138468b5",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "CNN.com - Transcripts - CNN",
-          "summary": "CNN.com - Transcripts CNN",
-          "summary_snippet": "CNN.com - Transcripts CNN",
-          "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOTJEZks4MC1mT2otWExDVmFFb3pOVDVzTWtRQmJnSWVoLVRjYkdaZV9GSmxpT18zOWtVRGRwaWlTWS1Cd2F1SDhzdjRTdG5hT21CT3Z5eXFSMENBWl9FSnprdUdwNjl4cTNtdmVJYw?oc=5",
-          "time": "2026-12-10T17:00:00Z",
-          "published_date": "2026-12-10T17:00:00Z",
-          "publishedDate": "2026-12-10T17:00:00Z",
+          "id": "5c9bca03ef80",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Togo",
+          "summary": "On 07/12/2026, a forest fire started in Togo, until 11/12/2026.",
+          "summary_snippet": "On 07/12/2026, a forest fire started in Togo, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034359",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034359",
+          "time": "2026-12-11T16:05:06Z",
+          "published_date": "2026-12-11T16:05:06Z",
+          "publishedDate": "2026-12-11T16:05:06Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "65d9b6fe5acd7523",
+      "title": "Green forest fire notification in Nigeria",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "gdacs.org"
+      ],
+      "anchors": [
+        "niger",
+        "nigeria"
+      ],
+      "firstSeen": "2026-12-11T16:02:41Z",
+      "lastSeen": "2026-12-11T16:09:26Z",
+      "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034395",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034348"
+      ],
+      "reports": [
+        {
+          "id": "0eace6314ab8",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Nigeria",
+          "summary": "On 06/12/2026, a forest fire started in Nigeria, until 10/12/2026.",
+          "summary_snippet": "On 06/12/2026, a forest fire started in Nigeria, until 10/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034395",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034395",
+          "time": "2026-12-11T16:09:26Z",
+          "published_date": "2026-12-11T16:09:26Z",
+          "publishedDate": "2026-12-11T16:09:26Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "94ecc67d9122",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Nigeria",
+          "summary": "On 08/12/2026, a forest fire started in Nigeria, until 11/12/2026.",
+          "summary_snippet": "On 08/12/2026, a forest fire started in Nigeria, until 11/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034348",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034348",
+          "time": "2026-12-11T16:02:41Z",
+          "published_date": "2026-12-11T16:02:41Z",
+          "publishedDate": "2026-12-11T16:02:41Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
             "feedFormat": "rss"
           }
         }
@@ -1154,38 +1546,6 @@
           "sourceLabel": "TRT World",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "136efe652145c845",
-      "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZjY5SE9HcmNRY3JIZHVHdEowaVIxQllYby1OSjhPUVBGWEVGYjV0RnlmYXZsVUNxTkoteTh2QzloX0RrODQwdGpaaWduUC1VVlgwYTMzNE5mVGNBdU1ha0x5eXZiYS1yZFhmMzFSd3dXV0hscnF4S1drbmJZSTY4a1R5TnlBNkE3N01Ld1lmb0JnSFlodEdJU3ZBMWI?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZjY5SE9HcmNRY3JIZHVHdEowaVIxQllYby1OSjhPUVBGWEVGYjV0RnlmYXZsVUNxTkoteTh2QzloX0RrODQwdGpaaWduUC1VVlgwYTMzNE5mVGNBdU1ha0x5eXZiYS1yZFhmMzFSd3dXV0hscnF4S1drbmJZSTY4a1R5TnlBNkE3N01Ld1lmb0JnSFlodEdJU3ZBMWI?oc=5",
-          "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "time": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "source": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceLabel": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1338,12 +1698,12 @@
       "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5"
       ],
       "reports": [
         {
           "title": "NATO says ‘prepared’ for any threat over possible Iranian strikes on US military targets in Europe - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcjFUa3l4WVppeE12amkyRGFQTGp3bl9TQmJsSjNIalhVdkNoX0tuMWo2Q19JclpQSldHNXRmaDNPX3VNbXlKSkthM3JQYUNWVkNIRUJaTGdrY3VUYVU0VkRldTlJWGM3eDM4Ukw2ME1tWHRRR21vSWo2cVM0VzFqYWxZbVFHMi1pSkdXSXd1eXc5dGYyWkNPbTd6UzhWQnl0eFV2QXROX2ZCenA1UFNUVHA0NXJBcGtfc0dvekZ4ejNmS0J2eWtTQTNuMmx4RXl6?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHNEUzQ2MXFRc3ZVRExUTDVGYXpZY3BUWm0tVUJRMTZjREJJNHVWLWQ5VmpjNTV1dERFVTQ5c2VsOUlIVXN5VXZoTGxyLUpGY0hqY1c4UlVwMTljeDNSMG9GTlBHV0xqRERQZ1F3V0p0Ri1sbEw1OHUxX2d3aVF4VDhvbV9qMGRtcF9CZ1BvVm1GZGU3WU83bVYxMS1lSlNWa0ZiUFpWdy1FbWZ5dko3OEtiYnk2cjBMUnZhR05hZ04zdFYxU1RlNW1iZw?oc=5",
           "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
           "time": "Wed, 19 Aug 2026 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: Anadolu Ajansı",
@@ -1387,38 +1747,6 @@
           "sourceLabel": "Al Jazeera",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "bb7f969471d7d0cd",
-      "title": "NASA Researchers Create 3D Maps of California to Assess Wildfire Risk - NASA Science (.gov)",
-      "category": "disaster",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFhRcVZJSko5YkVqQWRlMUxRQnBsNmV6TkhQeC1va0xQRXFXLTUyRm1JUWxSYzJpUjZpSmkxVnhTZkhGOFVXbWRTcERCcFllMVpOM2NWWHFweFdlVUYwREJaLVlwYm1Kd2R5eDd4TUlGMUFJVVpEMkRIWDg5TnljMmpoQ0FZT0phcEZrSWY1SUZrUQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA Researchers Create 3D Maps of California to Assess Wildfire Risk - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFhRcVZJSko5YkVqQWRlMUxRQnBsNmV6TkhQeC1va0xQRXFXLTUyRm1JUWxSYzJpUjZpSmkxVnhTZkhGOFVXbWRTcERCcFllMVpOM2NWWHFweFdlVUYwREJaLVlwYm1Kd2R5eDd4TUlGMUFJVVpEMkRIWDg5TnljMmpoQ0FZT0phcEZrSWY1SUZrUQ?oc=5",
-          "published_date": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "time": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1488,33 +1816,35 @@
       ]
     },
     {
-      "id": "2c2a5831b2698340",
-      "title": "Reporters Committee statement on judge’s order blocking White House ban on CNN, MS NOW, Politico - Reporters Committee for Freedom of the Press",
-      "category": "general",
+      "id": "0f10f42d81a615e0",
+      "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
       "confidence": "low",
       "reportCount": 1,
       "sourceCount": 1,
       "sources": [
         "news.google.com"
       ],
-      "anchors": [],
-      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
+      "lastSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhS3FpVUhxWGpHcHkwUlJRQmhncTdSMXVjVE5GNC14QjJmdzRyNzdlR1dINVUxaTdIbkJ5Q1pnWklwOF9GUlhWWDR0RVpQOU5mczItOWFzYi1fUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5"
       ],
       "reports": [
         {
-          "title": "Reporters Committee statement on judge’s order blocking White House ban on CNN, MS NOW, Politico - Reporters Committee for Freedom of the Press",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhS3FpVUhxWGpHcHkwUlJRQmhncTdSMXVjVE5GNC14QjJmdzRyNzdlR1dINVUxaTdIbkJ5Q1pnWklwOF9GUlhWWDR0RVpQOU5mczItOWFzYi1fUQ?oc=5",
-          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Reporters Committee for Freedom of the Press",
-          "summary": "Fallback discovery via Google News RSS; publisher: Reporters Committee for Freedom of the Press",
-          "source": "Reporters Committee for Freedom of the Press",
-          "sourceLabel": "Reporters Committee for Freedom of the Press",
+          "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5",
+          "published_date": "Wed, 12 Nov 2025 08:00:00 GMT",
+          "time": "Wed, 12 Nov 2025 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
           "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
+          "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1875,6 +2205,38 @@
           "sourceLabel": "Roll Call",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "fd2550c45b918f54",
+      "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’ - Al Jazeera",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 09 Dec 2026 01:26:03 GMT",
+      "lastSeen": "Wed, 09 Dec 2026 01:26:03 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUhBX0ZCVUxzUEpScndtb3lnNVZObVJSRGZuVWpHUTVCYllaaFpLYlFFNnkydTRZYV9rSWpQTDRHUFNkenlxNmlNRTJZV3lVOGZ0OVQ3a2FrTjh0cUNoLW05dEF2M3VubExqZ25PcnNDU2laR2x5RUdtZ2hhcDlnVmtFNUh0ak5WRFVKc1hnX0xwSzdOM0xRZ2t6cTFGUFk4a0hsTWZIdjRyRE3SAbABQVVfeXFMUGJ2bmJCY2dmUVdPRFZaSmZiWWEyY0duNmpHbG1NcnV3Mkk0TjVyM01XcENUX0JTeXRKNW1WRDVadWVaZnUxeVJLNDhCb0o4LTFYcVFPUFhnVlFfV1VlczkybXBjc1FkRVduOUxrbzM5OFF3SjZ4UGlxSUNMdEp4c29wX2ZoczlaamlpTnB1Z3BUZlJ4U2hWYngwNmt2OGpoTFlpYUtWek9FS0ZHWVBiMlQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’ - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUhBX0ZCVUxzUEpScndtb3lnNVZObVJSRGZuVWpHUTVCYllaaFpLYlFFNnkydTRZYV9rSWpQTDRHUFNkenlxNmlNRTJZV3lVOGZ0OVQ3a2FrTjh0cUNoLW05dEF2M3VubExqZ25PcnNDU2laR2x5RUdtZ2hhcDlnVmtFNUh0ak5WRFVKc1hnX0xwSzdOM0xRZ2t6cTFGUFk4a0hsTWZIdjRyRE3SAbABQVVfeXFMUGJ2bmJCY2dmUVdPRFZaSmZiWWEyY0duNmpHbG1NcnV3Mkk0TjVyM01XcENUX0JTeXRKNW1WRDVadWVaZnUxeVJLNDhCb0o4LTFYcVFPUFhnVlFfV1VlczkybXBjc1FkRVduOUxrbzM5OFF3SjZ4UGlxSUNMdEp4c29wX2ZoczlaamlpTnB1Z3BUZlJ4U2hWYngwNmt2OGpoTFlpYUtWek9FS0ZHWVBiMlQ?oc=5",
+          "published_date": "Wed, 09 Dec 2026 01:26:03 GMT",
+          "time": "Wed, 09 Dec 2026 01:26:03 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "source": "Al Jazeera",
+          "sourceLabel": "Al Jazeera",
+          "sourceType": "fallback-news",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2370,38 +2732,6 @@
       ]
     },
     {
-      "id": "e58f3fd17458ecba",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnRDaVdtY3BaRGdCdkROZU5OMm9LMzBYX21iOFVoYThJVEwyem90UWpBZlk1MVlmeWVKd0RfVUZwTUVlM05WWTFadVkyY1FMb293MTJGODdSWUVfaDFLcXVqSWF2dEVIOG5pUFkway1CTUwyeUdXUlQ1Z25qd1dMNXdB?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbnRDaVdtY3BaRGdCdkROZU5OMm9LMzBYX21iOFVoYThJVEwyem90UWpBZlk1MVlmeWVKd0RfVUZwTUVlM05WWTFadVkyY1FMb293MTJGODdSWUVfaDFLcXVqSWF2dEVIOG5pUFkway1CTUwyeUdXUlQ1Z25qd1dMNXdB?oc=5",
-          "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "time": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "59f45d206bb07aa8",
       "title": "CNN, MS NOW and Politico file lawsuit against Trump's White House ban - BBC",
       "category": "general",
@@ -2429,70 +2759,6 @@
           "sourceLabel": "BBC",
           "sourceType": "fallback-news",
           "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "8d5df0f12ac0e302",
-      "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: BBC",
-          "summary": "Fallback discovery via Google News RSS; publisher: BBC",
-          "source": "BBC",
-          "sourceLabel": "BBC",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "7515df52bb3b7500",
-      "title": "White House Launches ‘Trump TV’ Amid Feud With Press - Time Magazine",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUpndHVYVjNmR2JwYXdrYWxneFNycUYyOTVCejJISWVOdmFGT0xEUlMtZGhOV2lJR2x2VVVRV1NlVzRuaHc0TFpua1ctS2hoMW1PdTJlcmJSX0JsVm9valEwNHpQOF9KeWhwbTdIRkVjU1hCdjRNWUxyZHJYUk9yQ0JtbDExR2JhWUVLWGRxNWlYVGlXdDVN?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House Launches ‘Trump TV’ Amid Feud With Press - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUpndHVYVjNmR2JwYXdrYWxneFNycUYyOTVCejJISWVOdmFGT0xEUlMtZGhOV2lJR2x2VVVRV1NlVzRuaHc0TFpua1ctS2hoMW1PdTJlcmJSX0JsVm9valEwNHpQOF9KeWhwbTdIRkVjU1hCdjRNWUxyZHJYUk9yQ0JtbDExR2JhWUVLWGRxNWlYVGlXdDVN?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Time Magazine",
-          "summary": "Fallback discovery via Google News RSS; publisher: Time Magazine",
-          "source": "Time Magazine",
-          "sourceLabel": "Time Magazine",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2594,40 +2860,6 @@
       ]
     },
     {
-      "id": "118de3f0584192c9",
-      "title": "NATO official: KFOR will remain deployed where security is most needed - Kosovo Online",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEg0eVpMbzRvY3ZhVi10SGhxaGp4OHliTGsxZTdxbWg3R0tLVGFXeTIybDNoS1BVd3M2d2EtZGhtcHZCMm5GU0Y3YXpEZVFpa29ZZHMxNmM1T1V4Z0NrVXNWMW1VRW4tOE9LVnJIZk5VczlSS2ZleVRLX3NicXNhWDc5RktaRFJEZFVkcm14VkNnQjRIdkt1cEw4OFdYcFBrVGdYS0NrT3Z1Q0lLZmM4akp4Nmw3a2ZERU9hTVpUdTQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NATO official: KFOR will remain deployed where security is most needed - Kosovo Online",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEg0eVpMbzRvY3ZhVi10SGhxaGp4OHliTGsxZTdxbWg3R0tLVGFXeTIybDNoS1BVd3M2d2EtZGhtcHZCMm5GU0Y3YXpEZVFpa29ZZHMxNmM1T1V4Z0NrVXNWMW1VRW4tOE9LVnJIZk5VczlSS2ZleVRLX3NicXNhWDc5RktaRFJEZFVkcm14VkNnQjRIdkt1cEw4OFdYcFBrVGdYS0NrT3Z1Q0lLZmM4akp4Nmw3a2ZERU9hTVpUdTQ?oc=5",
-          "published_date": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "time": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Kosovo Online",
-          "summary": "Fallback discovery via Google News RSS; publisher: Kosovo Online",
-          "source": "Kosovo Online",
-          "sourceLabel": "Kosovo Online",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "120126f8c01ae97c",
       "title": "‘Business as usual is a business of death’: UN adopts road safety pledge over US objection - UN News",
       "category": "general",
@@ -2692,6 +2924,38 @@
       ]
     },
     {
+      "id": "a287a6765e82b807",
+      "title": "NASA’s Terra Mission to End - NASA Science (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUpsVTZ1UmZ1T1BkdFhOTUF5ZU50SXZ3MENIdGgxRXdlS3ViZW5id2hiY1dkS1MzY2hIYjlaNElaSzJ6TDJGWmh6em4yTzJPOFhVLXVlUHQxUGZsU1B6WXhwemVkOWFwRU1RZW45R1R4cDEtck9FTzRBa1dUZWhJVXJMc0NCelBTMlE?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA’s Terra Mission to End - NASA Science (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUpsVTZ1UmZ1T1BkdFhOTUF5ZU50SXZ3MENIdGgxRXdlS3ViZW5id2hiY1dkS1MzY2hIYjlaNElaSzJ6TDJGWmh6em4yTzJPOFhVLXVlUHQxUGZsU1B6WXhwemVkOWFwRU1RZW45R1R4cDEtck9FTzRBa1dUZWhJVXJMc0NCelBTMlE?oc=5",
+          "published_date": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "time": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "source": "NASA Science (.gov)",
+          "sourceLabel": "NASA Science (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "446f548096f458d7",
       "title": "US military kills two men in new strike on vessel in eastern Pacific - Al Jazeera",
       "category": "conflict",
@@ -2751,38 +3015,6 @@
           "sourceLabel": "The White House (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "49d19cdfe521d036",
-      "title": "WATCH: New White House press secretary Katie Zacharia takes few questions in short first briefing - PBS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: New White House press secretary Katie Zacharia takes few questions in short first briefing - PBS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5",
-          "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -3012,6 +3244,38 @@
       ]
     },
     {
+      "id": "5a3e75f517a4099c",
+      "title": "Southcom Says Caribbean Strike on Suspected Drug Boat Killed 2 as Death Toll From Campaign Keeps Climbing - Military.com",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 08 Dec 2026 12:33:42 GMT",
+      "lastSeen": "Tue, 08 Dec 2026 12:33:42 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjU0eHd0RC1QZjA2T0xqWC1RSHRtcWpMbzVsUEFGLTRLUzIxcHZOZEd2N05RU1YtRFI2VEVyZHVnSlFyeTB3RTFHWHFBWlNycVNnQlVSamxnV0p0RmpUN2k4a0VNX3ZrYzRxb1laX3NWOXYyaDBnQ1NYZlhsVXRDNVVIRFBvcXBJN0wxbV9HTlBnalZCencwQmltd3dXd0c4d1p3?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Southcom Says Caribbean Strike on Suspected Drug Boat Killed 2 as Death Toll From Campaign Keeps Climbing - Military.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjU0eHd0RC1QZjA2T0xqWC1RSHRtcWpMbzVsUEFGLTRLUzIxcHZOZEd2N05RU1YtRFI2VEVyZHVnSlFyeTB3RTFHWHFBWlNycVNnQlVSamxnV0p0RmpUN2k4a0VNX3ZrYzRxb1laX3NWOXYyaDBnQ1NYZlhsVXRDNVVIRFBvcXBJN0wxbV9HTlBnalZCencwQmltd3dXd0c4d1p3?oc=5",
+          "published_date": "Tue, 08 Dec 2026 12:33:42 GMT",
+          "time": "Tue, 08 Dec 2026 12:33:42 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Military.com",
+          "summary": "Fallback discovery via Google News RSS; publisher: Military.com",
+          "source": "Military.com",
+          "sourceLabel": "Military.com",
+          "sourceType": "fallback-news",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "bd7d27b8ebfb779a",
       "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
       "category": "diplomatic",
@@ -3081,6 +3345,38 @@
       ]
     },
     {
+      "id": "414a18814d96b5f3",
+      "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump comments on attacks on San Diego and Los Angeles spark clash between critics, White House - Times of San Diego",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWdiZFZxM2tRWllEQ0ZMRGhTUFRESFNxRExvNkh4cXc5UHhUS3I4c3dCWVlwa1RLLXhnQ05McV9IbzBNYzdlQmtUcFpvRzRkdGV2cUF6OTFiS3dZQ1pJa25FVHVjcG11NVVmVUhMLWtuaFRCZVBpazlQX3pLLUVfdkcyMDhQZUhEQ1I4a0lOTEJjQ1ZwUDRocHNR?oc=5",
+          "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "time": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
+          "summary": "Fallback discovery via Google News RSS; publisher: Times of San Diego",
+          "source": "Times of San Diego",
+          "sourceLabel": "Times of San Diego",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "088eb82dc58f9a39",
       "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
       "category": "general",
@@ -3108,6 +3404,70 @@
           "sourceLabel": "The White House (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "43314375fc6ba191",
+      "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Selects Blue Origin as Mars Telecommunications Network Provider - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3U0MUFqREpxdEJvbjZSYXpKVGhzbS1OeE1XZ2d3Q00yellQNGNxZTJEOERXQXJiejZNTHF6eXpkV0xiVXE0YWtrMWpZaHlnSHltNjdGN29XX2FGVTFJVXdQcWpZWjFsTlZ6MlRMXzllRVoxenhFeTZ4eE4ySld5RFRNTEJ1b203TEMtSkxPOUxzM0RWbXhoN0JWUFFlbmd2OTBiR2xR?oc=5",
+          "published_date": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "28376748d2c561fd",
+      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBiaF8wc3IxMUFSd2drWUIxS2pyQUR2bWc1RVl4Mzg1M2FJN1ZSdlJyMzJ1Y1ZPVVpHcDFCS083ME4zLUpCUW1kb2tNYnZudXFHSmN4a28yU2ZkUVpYbzFWbzViSWVDUnFjVXdXbURsUmpxZW14SWN2dTRCS1RWV01lYm8tdzBLcGVQUnN5bUNLZGpseUkxMjItd2U1bVFoeUkxRmhXVQ?oc=5",
+          "published_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "time": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
