@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T21:11:56.680194Z",
+  "updatedAt": "2026-12-12T11:02:52.998901Z",
   "availableSamples": 288,
-  "availableHours": 1989.9,
+  "availableHours": 2001.8,
   "series": [
-    {
-      "updatedAt": "2026-09-28T00:52:09.831468Z",
-      "tension": 39,
-      "delta": 1.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-09-28T06:07:55.115835Z",
       "tension": 38,
@@ -1443,6 +1437,12 @@
       "tension": 39,
       "delta": 2.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-12T11:02:52.998901Z",
+      "tension": 38,
+      "delta": -1.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
@@ -1453,30 +1453,30 @@
     "24h": {
       "available": true,
       "samples": 2,
-      "start": "2026-12-11T04:27:15.957986Z",
-      "end": "2026-12-11T21:11:56.680194Z",
-      "startTension": 37,
-      "endTension": 39,
-      "delta": 2.0,
-      "trend": "UP"
+      "start": "2026-12-11T21:11:56.680194Z",
+      "end": "2026-12-12T11:02:52.998901Z",
+      "startTension": 39,
+      "endTension": 38,
+      "delta": -1.0,
+      "trend": "STABLE"
     },
     "7d": {
       "available": true,
-      "samples": 11,
-      "start": "2026-12-05T01:10:36.722975Z",
-      "end": "2026-12-11T21:11:56.680194Z",
-      "startTension": 38,
-      "endTension": 39,
-      "delta": 1.0,
-      "trend": "STABLE"
+      "samples": 10,
+      "start": "2026-12-07T12:11:50.639887Z",
+      "end": "2026-12-12T11:02:52.998901Z",
+      "startTension": 40,
+      "endTension": 38,
+      "delta": -2.0,
+      "trend": "DOWN"
     },
     "30d": {
       "available": true,
-      "samples": 79,
-      "start": "2026-11-11T23:28:35.625986Z",
-      "end": "2026-12-11T21:11:56.680194Z",
-      "startTension": 38,
-      "endTension": 39,
+      "samples": 78,
+      "start": "2026-11-12T12:16:56.427026Z",
+      "end": "2026-12-12T11:02:52.998901Z",
+      "startTension": 37,
+      "endTension": 38,
       "delta": 1.0,
       "trend": "STABLE"
     }
