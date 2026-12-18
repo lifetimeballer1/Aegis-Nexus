@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:46:30.673303Z",
+  "updatedAt": "2026-12-18T01:50:32.951144Z",
   "availableSamples": 288,
-  "availableHours": 2088.0,
+  "availableHours": 2088.6,
   "series": [
-    {
-      "updatedAt": "2026-09-30T21:14:30.721399Z",
-      "tension": 36,
-      "delta": -2.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-10-01T00:36:30.636685Z",
       "tension": 37,
@@ -1443,14 +1437,20 @@
       "tension": 37,
       "delta": 0.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-18T01:50:32.951144Z",
+      "tension": 37,
+      "delta": 0.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
       "available": true,
       "samples": 2,
-      "start": "2026-12-17T19:04:32.112198Z",
-      "end": "2026-12-17T22:46:30.673303Z",
+      "start": "2026-12-17T22:46:30.673303Z",
+      "end": "2026-12-18T01:50:32.951144Z",
       "startTension": 37,
       "endTension": 37,
       "delta": 0.0,
@@ -1459,18 +1459,18 @@
     "24h": {
       "available": true,
       "samples": 5,
-      "start": "2026-12-17T01:08:43.686093Z",
-      "end": "2026-12-17T22:46:30.673303Z",
-      "startTension": 39,
+      "start": "2026-12-17T07:10:48.673743Z",
+      "end": "2026-12-18T01:50:32.951144Z",
+      "startTension": 38,
       "endTension": 37,
-      "delta": -2.0,
-      "trend": "DOWN"
+      "delta": -1.0,
+      "trend": "STABLE"
     },
     "7d": {
       "available": true,
-      "samples": 15,
+      "samples": 16,
       "start": "2026-12-11T04:27:15.957986Z",
-      "end": "2026-12-17T22:46:30.673303Z",
+      "end": "2026-12-18T01:50:32.951144Z",
       "startTension": 37,
       "endTension": 37,
       "delta": 0.0,
@@ -1479,12 +1479,12 @@
     "30d": {
       "available": true,
       "samples": 69,
-      "start": "2026-11-18T01:28:11.780946Z",
-      "end": "2026-12-17T22:46:30.673303Z",
-      "startTension": 39,
+      "start": "2026-11-18T08:45:53.351799Z",
+      "end": "2026-12-18T01:50:32.951144Z",
+      "startTension": 38,
       "endTension": 37,
-      "delta": -2.0,
-      "trend": "DOWN"
+      "delta": -1.0,
+      "trend": "STABLE"
     }
   }
 }
