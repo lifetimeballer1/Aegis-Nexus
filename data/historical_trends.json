@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:45:18.991301Z",
+  "updatedAt": "2026-12-19T12:50:31.674591Z",
   "availableSamples": 288,
-  "availableHours": 2094.1,
+  "availableHours": 2090.9,
   "series": [
-    {
-      "updatedAt": "2026-10-04T22:38:17.201341Z",
-      "tension": 38,
-      "delta": 0.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-10-05T01:15:46.561138Z",
       "tension": 37,
@@ -1443,34 +1437,34 @@
       "tension": 38,
       "delta": -1.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-19T12:50:31.674591Z",
+      "tension": 38,
+      "delta": 0.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": true,
-      "samples": 2,
-      "start": "2026-12-19T01:29:53.658004Z",
-      "end": "2026-12-19T06:45:18.991301Z",
-      "startTension": 39,
-      "endTension": 38,
-      "delta": -1.0,
-      "trend": "STABLE"
+      "available": false,
+      "reason": "Only 1 samples in requested window"
     },
     "24h": {
       "available": true,
       "samples": 6,
-      "start": "2026-12-18T07:20:08.909109Z",
-      "end": "2026-12-19T06:45:18.991301Z",
-      "startTension": 37,
+      "start": "2026-12-18T14:00:39.895579Z",
+      "end": "2026-12-19T12:50:31.674591Z",
+      "startTension": 38,
       "endTension": 38,
-      "delta": 1.0,
+      "delta": 0.0,
       "trend": "STABLE"
     },
     "7d": {
       "available": true,
       "samples": 20,
-      "start": "2026-12-12T11:02:52.998901Z",
-      "end": "2026-12-19T06:45:18.991301Z",
+      "start": "2026-12-13T02:47:31.163712Z",
+      "end": "2026-12-19T12:50:31.674591Z",
       "startTension": 38,
       "endTension": 38,
       "delta": 0.0,
@@ -1478,9 +1472,9 @@
     },
     "30d": {
       "available": true,
-      "samples": 72,
+      "samples": 73,
       "start": "2026-11-19T21:52:14.317855Z",
-      "end": "2026-12-19T06:45:18.991301Z",
+      "end": "2026-12-19T12:50:31.674591Z",
       "startTension": 39,
       "endTension": 38,
       "delta": -1.0,
