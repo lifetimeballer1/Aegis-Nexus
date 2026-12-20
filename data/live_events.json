@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:29:46.655465Z",
+  "updatedAt": "2026-12-20T13:40:16.408727Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
@@ -68,8 +68,219 @@
       ]
     },
     {
-      "id": "c2d08d5b2dcd0ebb",
-      "title": "Three survivors rescued after US boat strike in Pacific - Al Jazeera",
+      "id": "d51374f402ad549b",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "theguardian.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-20T12:08:00Z",
+      "lastSeen": "2026-12-20T13:30:12Z",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE42TFpVLWR0MmI1Q2FyNUNFMUlweG96cFR3SmVkQTFPYXdhUUpBeTNSNmpEc250b1JuTmNZUjZ4cHJGYmNiRW5HOWtVZmpzZ2NFcXc4NmdBOUJDRnpLS21vLUJYb2xHdExJdmlUN3hnTzByUVZBS2t1VVdYeE8zdw?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "9db0a3b13ae9",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
+          "sourceType": "international",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "summary": "Series of incidents in Europe signal an apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv.",
+          "summary_snippet": "Series of incidents in Europe signal an apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv.",
+          "source": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "time": "2026-12-20T13:30:12Z",
+          "published_date": "2026-12-20T13:30:12Z",
+          "publishedDate": "2026-12-20T13:30:12Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "649fc3c8c708",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Russia says Ukraine has launched a second attack on Crimean bridge - The Journal",
+          "summary": "Russia says Ukraine has launched a second attack on Crimean bridge The Journal",
+          "summary_snippet": "Russia says Ukraine has launched a second attack on Crimean bridge The Journal",
+          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42TFpVLWR0MmI1Q2FyNUNFMUlweG96cFR3SmVkQTFPYXdhUUpBeTNSNmpEc250b1JuTmNZUjZ4cHJGYmNiRW5HOWtVZmpzZ2NFcXc4NmdBOUJDRnpLS21vLUJYb2xHdExJdmlUN3hnTzByUVZBS2t1VVdYeE8zdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42TFpVLWR0MmI1Q2FyNUNFMUlweG96cFR3SmVkQTFPYXdhUUpBeTNSNmpEc250b1JuTmNZUjZ4cHJGYmNiRW5HOWtVZmpzZ2NFcXc4NmdBOUJDRnpLS21vLUJYb2xHdExJdmlUN3hnTzByUVZBS2t1VVdYeE8zdw?oc=5",
+          "time": "2026-12-20T12:08:00Z",
+          "published_date": "2026-12-20T12:08:00Z",
+          "publishedDate": "2026-12-20T12:08:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8014295ea5f0af54",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "aljazeera.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-20T11:34:16Z",
+      "lastSeen": "2026-12-20T13:05:44Z",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0RGZFhxTWhEM0k4SVpYREdiLU1Xb1VEZTZvVnJDNEVFV0hES0N2U2otVEt0M0lYRUVFMDlRb09VUlI4aFpjM09HcjBKVGFvaFFNZ24welhZZE93YWRXYlQ3Y1NJNzdrRlJ6LTVjRHMwbTlPM1FMQ0stbkNwdFFQYmFCZC1STDI4U1B0ZGVjZ3FQUHZQZmp3TkJySTFRQUVtZVA4Uzc0dEFWa1FIbnRESERMX1lCejVUY3JSOXlNUGpsLXhpdjB1TTliZk90cVAwdENUbEdLejdJRGJH?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "42911cac4fd0",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+          "summary_snippet": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "time": "2026-12-20T13:05:44Z",
+          "published_date": "2026-12-20T13:05:44Z",
+          "publishedDate": "2026-12-20T13:05:44Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "c80d49de10d5",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Russian attacks kill seven, injure 88 across Ukraine as Zaporizhzhia bears brunt of assault - Business Upturn",
+          "summary": "Russian attacks kill seven, injure 88 across Ukraine as Zaporizhzhia bears brunt of assault Business Upturn",
+          "summary_snippet": "Russian attacks kill seven, injure 88 across Ukraine as Zaporizhzhia bears brunt of assault Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0RGZFhxTWhEM0k4SVpYREdiLU1Xb1VEZTZvVnJDNEVFV0hES0N2U2otVEt0M0lYRUVFMDlRb09VUlI4aFpjM09HcjBKVGFvaFFNZ24welhZZE93YWRXYlQ3Y1NJNzdrRlJ6LTVjRHMwbTlPM1FMQ0stbkNwdFFQYmFCZC1STDI4U1B0ZGVjZ3FQUHZQZmp3TkJySTFRQUVtZVA4Uzc0dEFWa1FIbnRESERMX1lCejVUY3JSOXlNUGpsLXhpdjB1TTliZk90cVAwdENUbEdLejdJRGJH?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0RGZFhxTWhEM0k4SVpYREdiLU1Xb1VEZTZvVnJDNEVFV0hES0N2U2otVEt0M0lYRUVFMDlRb09VUlI4aFpjM09HcjBKVGFvaFFNZ24welhZZE93YWRXYlQ3Y1NJNzdrRlJ6LTVjRHMwbTlPM1FMQ0stbkNwdFFQYmFCZC1STDI4U1B0ZGVjZ3FQUHZQZmp3TkJySTFRQUVtZVA4Uzc0dEFWa1FIbnRESERMX1lCejVUY3JSOXlNUGpsLXhpdjB1TTliZk90cVAwdENUbEdLejdJRGJH?oc=5",
+          "time": "2026-12-20T11:34:16Z",
+          "published_date": "2026-12-20T11:34:16Z",
+          "publishedDate": "2026-12-20T11:34:16Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8173d7698b5069fd",
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats - Al Jazeera",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [
+        "gaza"
+      ],
+      "firstSeen": "2026-12-20T12:46:41Z",
+      "lastSeen": "2026-12-20T12:52:34Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+        "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "45ea6b4c06cc",
+          "sourceLabel": "Google News — World Politics",
+          "sourceName": "Google News — World Politics",
+          "sourceType": "world-politics",
+          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats - Al Jazeera",
+          "summary": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats Al Jazeera",
+          "summary_snippet": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+          "time": "2026-12-20T12:52:34Z",
+          "published_date": "2026-12-20T12:52:34Z",
+          "publishedDate": "2026-12-20T12:52:34Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_world_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=election+parliament+diplomacy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "176334225e81",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+          "summary": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
+          "summary_snippet": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+          "time": "2026-12-20T12:46:41Z",
+          "published_date": "2026-12-20T12:46:41Z",
+          "publishedDate": "2026-12-20T12:46:41Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "255b42eb8db5b1a3",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says - Al Jazeera",
       "category": "conflict",
       "confidence": "moderate",
       "reportCount": 2,
@@ -78,50 +289,52 @@
         "news.google.com",
         "aljazeera.com"
       ],
-      "anchors": [],
-      "firstSeen": "2026-12-19T21:10:29Z",
-      "lastSeen": "2026-12-19T21:33:45Z",
+      "anchors": [
+        "sudan"
+      ],
+      "firstSeen": "2026-12-20T12:33:11Z",
+      "lastSeen": "2026-12-20T12:41:44Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
-        "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+        "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
       ],
       "reports": [
         {
-          "id": "d103b25e57ba",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
-          "sourceType": "counter-cartel",
-          "title": "Three survivors rescued after US boat strike in Pacific - Al Jazeera",
-          "summary": "Three survivors rescued after US boat strike in Pacific Al Jazeera",
-          "summary_snippet": "Three survivors rescued after US boat strike in Pacific Al Jazeera",
-          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
-          "time": "2026-12-19T21:33:45Z",
-          "published_date": "2026-12-19T21:33:45Z",
-          "publishedDate": "2026-12-19T21:33:45Z",
+          "id": "720883f35594",
+          "sourceLabel": "Google News — Sudan Conflict",
+          "sourceName": "Google News — Sudan Conflict",
+          "sourceType": "africa-conflict",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says - Al Jazeera",
+          "summary": "Drone attack in Sudan kills 13 civilians, rights group says Al Jazeera",
+          "summary_snippet": "Drone attack in Sudan kills 13 civilians, rights group says Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+          "time": "2026-12-20T12:41:44Z",
+          "published_date": "2026-12-20T12:41:44Z",
+          "publishedDate": "2026-12-20T12:41:44Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_joint_task_force_western_hemisphere",
-            "sourceUrl": "https://news.google.com/rss/search?q=%22Joint+Task+Force+Western+Hemisphere%22+cartel+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_sudan_conflict",
+            "sourceUrl": "https://news.google.com/rss/search?q=Sudan+SAF+RSF+Darfur+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "b5963100d97b",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "id": "656ded0cc474",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
           "sourceType": "international",
-          "title": "Three survivors rescued after US boat strike in Pacific",
-          "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-          "summary_snippet": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-          "source": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "time": "2026-12-19T21:10:29Z",
-          "published_date": "2026-12-19T21:10:29Z",
-          "publishedDate": "2026-12-19T21:10:29Z",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+          "summary_snippet": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+          "time": "2026-12-20T12:33:11Z",
+          "published_date": "2026-12-20T12:33:11Z",
+          "publishedDate": "2026-12-20T12:33:11Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
@@ -129,6 +342,414 @@
           "credit": {
             "sourceId": "al_jazeera",
             "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5387e1ac14ef4b59",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "category": "political",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "npr.org",
+        "news.google.com"
+      ],
+      "anchors": [
+        "america"
+      ],
+      "firstSeen": "2026-12-20T10:00:00Z",
+      "lastSeen": "2026-12-20T10:00:00Z",
+      "urls": [
+        "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "caced050b46e",
+          "sourceLabel": "NPR News",
+          "sourceName": "NPR News",
+          "sourceType": "us-politics",
+          "title": "4 million Americans have no vote in Congress. Who represents them?",
+          "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+          "summary_snippet": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+          "source": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "time": "2026-12-20T10:00:00Z",
+          "published_date": "2026-12-20T10:00:00Z",
+          "publishedDate": "2026-12-20T10:00:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "npr_news",
+            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "e5a16b70c6a7",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "4 million Americans have no vote in Congress. Who represents them? - NPR",
+          "summary": "4 million Americans have no vote in Congress. Who represents them? NPR",
+          "summary_snippet": "4 million Americans have no vote in Congress. Who represents them? NPR",
+          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
+          "time": "2026-12-20T10:00:00Z",
+          "published_date": "2026-12-20T10:00:00Z",
+          "publishedDate": "2026-12-20T10:00:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "871d67f973858c7b",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-20T09:24:33Z",
+      "lastSeen": "2026-12-20T09:44:18Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+        "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "1dbe5fd98b13",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
+          "summary": "Saudi-led coalition says Houthi drone hits Jeddah gas facility Al Jazeera",
+          "summary_snippet": "Saudi-led coalition says Houthi drone hits Jeddah gas facility Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+          "time": "2026-12-20T09:44:18Z",
+          "published_date": "2026-12-20T09:44:18Z",
+          "publishedDate": "2026-12-20T09:44:18Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "b6ac62046952",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+          "summary_snippet": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "time": "2026-12-20T09:24:33Z",
+          "published_date": "2026-12-20T09:24:33Z",
+          "publishedDate": "2026-12-20T09:24:33Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1863edc5cd44bbfb",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "bbc.co.uk",
+        "channelnewsasia.com"
+      ],
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "2026-12-20T06:25:56Z",
+      "lastSeen": "2026-12-20T09:37:08Z",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771"
+      ],
+      "reports": [
+        {
+          "id": "4c839b131579",
+          "sourceLabel": "BBC World",
+          "sourceName": "BBC World",
+          "sourceType": "international",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "summary_snippet": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "source": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-20T09:37:08Z",
+          "published_date": "2026-12-20T09:37:08Z",
+          "publishedDate": "2026-12-20T09:37:08Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "3fbfbc888e17",
+          "sourceLabel": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+          "sourceName": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+          "sourceType": "news",
+          "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+          "summary": "Iranian websites and retailers are prohibited from releasing or publishing the game, following similar restrictions on previous franchise instalments.",
+          "summary_snippet": "Iranian websites and retailers are prohibited from releasing or publishing the game, following similar restrictions on previous franchise instalments.",
+          "source": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+          "url": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+          "time": "2026-12-20T06:25:56Z",
+          "published_date": "2026-12-20T06:25:56Z",
+          "publishedDate": "2026-12-20T06:25:56Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3534bcda315a2973",
+      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+      "category": "political",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "channelnewsasia.com",
+        "rfi.fr"
+      ],
+      "anchors": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-20T08:37:55Z",
+      "lastSeen": "2026-12-20T09:13:00Z",
+      "urls": [
+        "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+        "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests"
+      ],
+      "reports": [
+        {
+          "id": "c1ad0a92aa0f",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "summary": "Authorities detained 45 people, while police said 43 officers were injured.",
+          "summary_snippet": "Authorities detained 45 people, while police said 43 officers were injured.",
+          "source": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+          "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+          "time": "2026-12-20T09:13:00Z",
+          "published_date": "2026-12-20T09:13:00Z",
+          "publishedDate": "2026-12-20T09:13:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "7e9a46bf1b19",
+          "sourceLabel": "RFI World",
+          "sourceName": "RFI World",
+          "sourceType": "international",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+          "summary_snippet": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+          "source": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "url": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "time": "2026-12-20T08:37:55Z",
+          "published_date": "2026-12-20T08:37:55Z",
+          "publishedDate": "2026-12-20T08:37:55Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "rfi_world",
+            "sourceUrl": "https://www.rfi.fr/en/general/rss",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f7d4c7f2ed5df776",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "category": "political",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "npr.org",
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-20T08:27:10Z",
+      "lastSeen": "2026-12-20T08:27:10Z",
+      "urls": [
+        "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "6832942e3b76",
+          "sourceLabel": "NPR News",
+          "sourceName": "NPR News",
+          "sourceType": "us-politics",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+          "summary_snippet": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+          "source": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "time": "2026-12-20T08:27:10Z",
+          "published_date": "2026-12-20T08:27:10Z",
+          "publishedDate": "2026-12-20T08:27:10Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "npr_news",
+            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "a54764ced418",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump - NPR",
+          "summary": "Congress approves sweeping overhaul of college sports, sending it to Trump NPR",
+          "summary_snippet": "Congress approves sweeping overhaul of college sports, sending it to Trump NPR",
+          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
+          "time": "2026-12-20T08:27:10Z",
+          "published_date": "2026-12-20T08:27:10Z",
+          "publishedDate": "2026-12-20T08:27:10Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "388cad96b3c364f4",
+      "title": "US Senate sends landmark college sports overhaul to Trump’s desk - The Guardian",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "theguardian.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-20T07:08:51Z",
+      "lastSeen": "2026-12-20T07:12:00Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbERuOUVoTHBXZE5ldWd2VGMtYVJMSklHWm1DZ0VvaFE5SEJWMXJKS1RZWmptdEh2Rm9xNXpqNlZxSlNKenEteGJROG15VzhkRDI4X2lzcEY3djJGVnN6a0lRSWxxS0dvXzZVQW52aXJPc1pwcjVUQUlWLTcyOG9kbWZVTnFmNmtJckJTQzlXMkNRc2dwTWd6SUhTLVM2T1BPQjNQZnhTR2RLY2tHLU9n?oc=5",
+        "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa"
+      ],
+      "reports": [
+        {
+          "id": "9e856df2e3e5",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "US Senate sends landmark college sports overhaul to Trump’s desk - The Guardian",
+          "summary": "US Senate sends landmark college sports overhaul to Trump’s desk The Guardian",
+          "summary_snippet": "US Senate sends landmark college sports overhaul to Trump’s desk The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbERuOUVoTHBXZE5ldWd2VGMtYVJMSklHWm1DZ0VvaFE5SEJWMXJKS1RZWmptdEh2Rm9xNXpqNlZxSlNKenEteGJROG15VzhkRDI4X2lzcEY3djJGVnN6a0lRSWxxS0dvXzZVQW52aXJPc1pwcjVUQUlWLTcyOG9kbWZVTnFmNmtJckJTQzlXMkNRc2dwTWd6SUhTLVM2T1BPQjNQZnhTR2RLY2tHLU9n?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbERuOUVoTHBXZE5ldWd2VGMtYVJMSklHWm1DZ0VvaFE5SEJWMXJKS1RZWmptdEh2Rm9xNXpqNlZxSlNKenEteGJROG15VzhkRDI4X2lzcEY3djJGVnN6a0lRSWxxS0dvXzZVQW52aXJPc1pwcjVUQUlWLTcyOG9kbWZVTnFmNmtJckJTQzlXMkNRc2dwTWd6SUhTLVM2T1BPQjNQZnhTR2RLY2tHLU9n?oc=5",
+          "time": "2026-12-20T07:12:00Z",
+          "published_date": "2026-12-20T07:12:00Z",
+          "publishedDate": "2026-12-20T07:12:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "0a8c441bcebd",
+          "sourceLabel": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+          "sourceName": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+          "sourceType": "regional",
+          "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
+          "summary": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71",
+          "summary_snippet": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71",
+          "source": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+          "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+          "time": "2026-12-20T07:08:51Z",
+          "published_date": "2026-12-20T07:08:51Z",
+          "publishedDate": "2026-12-20T07:08:51Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_us",
+            "sourceUrl": "https://www.theguardian.com/us-news/rss",
             "feedFormat": "rss"
           }
         }
@@ -280,6 +901,55 @@
       ]
     },
     {
+      "id": "3a2aee6891de1a87",
+      "title": "Remarks at a UN Security Council Briefing on Venezuela - United States Mission to the United Nations (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "united states",
+        "venezuela"
+      ],
+      "firstSeen": "Fri, 24 Oct 2025 07:00:00 GMT",
+      "lastSeen": "Mon, 05 Jan 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Remarks at a UN Security Council Briefing on Venezuela - United States Mission to the United Nations (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5",
+          "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "time": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
+          "source": "United States Mission to the United Nations (.gov)",
+          "sourceLabel": "United States Mission to the United Nations (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        },
+        {
+          "title": "Remarks at a UN Security Council Briefing on the United Nations Organization - United States Mission to the United Nations (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5",
+          "published_date": "Fri, 24 Oct 2025 07:00:00 GMT",
+          "time": "Fri, 24 Oct 2025 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
+          "source": "United States Mission to the United Nations (.gov)",
+          "sourceLabel": "United States Mission to the United Nations (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "7b6902e657dd2984",
       "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
       "category": "diplomatic",
@@ -350,8 +1020,8 @@
       "reports": [
         {
           "id": "9fffed76b506",
-          "sourceLabel": "USGS M4.5+ Earthquakes — Past Day",
-          "sourceName": "USGS M4.5+ Earthquakes — Past Day",
+          "sourceLabel": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+          "sourceName": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
           "sourceType": "climate-hazard",
           "title": "M 4.7 - Southwest Indian Ridge",
           "summary": "Time 2026-12-20 04:03:16 UTC 2026-12-20 04:03:16 UTC at epicenter Location 31.170°S 58.518°E Depth 10.00 km (6.21 mi)",
@@ -373,8 +1043,8 @@
         },
         {
           "id": "5c2f638d0c69",
-          "sourceLabel": "USGS M4.5+ Earthquakes — Past Day",
-          "sourceName": "USGS M4.5+ Earthquakes — Past Day",
+          "sourceLabel": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+          "sourceName": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
           "sourceType": "climate-hazard",
           "title": "M 4.9 - Southwest Indian Ridge",
           "summary": "Time 2026-12-20 04:01:03 UTC 2026-12-20 04:01:03 UTC at epicenter Location 31.247°S 58.495°E Depth 10.00 km (6.21 mi)",
@@ -392,476 +1062,6 @@
             "sourceId": "usgs_m4_5_earthquakes_past_day",
             "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom",
             "feedFormat": "atom"
-          }
-        }
-      ]
-    },
-    {
-      "id": "14c4f715a8ccb84a",
-      "title": "CNN.com - Transcripts - CNN",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-19T18:47:06Z",
-      "lastSeen": "2026-12-19T22:03:17Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRWlGaGFjLXJXWnFrcGt0STBKb05aV3pVRjVWN2JZVUJoNE1YQzNpbUFwaUlTS1JpNnczRXVPZ1pDUmlrSWJkQVNEamtwMjhJdENwT0l4SEtiQWlJdVZ4c0lQMF9EMjNpaDNhSmZIX0s?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "420ee969aaa0",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRWlGaGFjLXJXWnFrcGt0STBKb05aV3pVRjVWN2JZVUJoNE1YQzNpbUFwaUlTS1JpNnczRXVPZ1pDUmlrSWJkQVNEamtwMjhJdENwT0l4SEtiQWlJdVZ4c0lQMF9EMjNpaDNhSmZIX0s?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRWlGaGFjLXJXWnFrcGt0STBKb05aV3pVRjVWN2JZVUJoNE1YQzNpbUFwaUlTS1JpNnczRXVPZ1pDUmlrSWJkQVNEamtwMjhJdENwT0l4SEtiQWlJdVZ4c0lQMF9EMjNpaDNhSmZIX0s?oc=5",
-          "sourceType": "us-politics",
-          "title": "CNN.com - Transcripts - CNN",
-          "summary": "CNN.com - Transcripts CNN",
-          "summary_snippet": "CNN.com - Transcripts CNN",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRWlGaGFjLXJXWnFrcGt0STBKb05aV3pVRjVWN2JZVUJoNE1YQzNpbUFwaUlTS1JpNnczRXVPZ1pDUmlrSWJkQVNEamtwMjhJdENwT0l4SEtiQWlJdVZ4c0lQMF9EMjNpaDNhSmZIX0s?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRWlGaGFjLXJXWnFrcGt0STBKb05aV3pVRjVWN2JZVUJoNE1YQzNpbUFwaUlTS1JpNnczRXVPZ1pDUmlrSWJkQVNEamtwMjhJdENwT0l4SEtiQWlJdVZ4c0lQMF9EMjNpaDNhSmZIX0s?oc=5",
-          "time": "2026-12-19T22:03:17Z",
-          "published_date": "2026-12-19T22:03:17Z",
-          "publishedDate": "2026-12-19T22:03:17Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "0c62c06930da",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5",
-          "sourceType": "us-politics",
-          "title": "CNN.com - Transcripts - CNN",
-          "summary": "CNN.com - Transcripts CNN",
-          "summary_snippet": "CNN.com - Transcripts CNN",
-          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5",
-          "time": "2026-12-19T18:47:06Z",
-          "published_date": "2026-12-19T18:47:06Z",
-          "publishedDate": "2026-12-19T18:47:06Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "688bafc336858fb3",
-      "title": "How do young conservatives feel about Vance for president? - CNN",
-      "category": "political",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-19T20:39:00Z",
-      "lastSeen": "2026-12-19T20:41:24Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTVCbzU2SzdRTmI1NVNDXzlldTNzaDA0TWpUQlBJeFkwM0VXRjM1anpLYjFsTWttNFFPRnQ1cEJROW50WmdHakYwczJfSk9wUURVa291dmN4QlR1ZFQ1dTNqWE1SMmxFREx2cENlS2xDUTR0RmhDY1l3TmxjSS1YMi1jc1U3MTNpdHQya0NzQ1kxZ3dWWXd5eEotLTlBZ3NudUdlbUJQMG5oNEFVYVRpbVdEWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "e29f7cb3571c",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "How do young conservatives feel about Vance for president? - CNN",
-          "summary": "How do young conservatives feel about Vance for president? CNN",
-          "summary_snippet": "How do young conservatives feel about Vance for president? CNN",
-          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTVCbzU2SzdRTmI1NVNDXzlldTNzaDA0TWpUQlBJeFkwM0VXRjM1anpLYjFsTWttNFFPRnQ1cEJROW50WmdHakYwczJfSk9wUURVa291dmN4QlR1ZFQ1dTNqWE1SMmxFREx2cENlS2xDUTR0RmhDY1l3TmxjSS1YMi1jc1U3MTNpdHQya0NzQ1kxZ3dWWXd5eEotLTlBZ3NudUdlbUJQMG5oNEFVYVRpbVdEWQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTVCbzU2SzdRTmI1NVNDXzlldTNzaDA0TWpUQlBJeFkwM0VXRjM1anpLYjFsTWttNFFPRnQ1cEJROW50WmdHakYwczJfSk9wUURVa291dmN4QlR1ZFQ1dTNqWE1SMmxFREx2cENlS2xDUTR0RmhDY1l3TmxjSS1YMi1jc1U3MTNpdHQya0NzQ1kxZ3dWWXd5eEotLTlBZ3NudUdlbUJQMG5oNEFVYVRpbVdEWQ?oc=5",
-          "time": "2026-12-19T20:41:24Z",
-          "published_date": "2026-12-19T20:41:24Z",
-          "publishedDate": "2026-12-19T20:41:24Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "d3b1780145aa",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
-          "sourceType": "us-politics",
-          "title": "How do young conservatives feel about Vance for president? - CNN",
-          "summary": "How do young conservatives feel about Vance for president? CNN",
-          "summary_snippet": "How do young conservatives feel about Vance for president? CNN",
-          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
-          "time": "2026-12-19T20:39:00Z",
-          "published_date": "2026-12-19T20:39:00Z",
-          "publishedDate": "2026-12-19T20:39:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b38bc6ca12e1372a",
-      "title": "Green forest fire notification in Central African Republic, Sudan",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "gdacs.org"
-      ],
-      "anchors": [
-        "sudan"
-      ],
-      "firstSeen": "2026-12-19T16:39:39Z",
-      "lastSeen": "2026-12-19T20:39:39Z",
-      "urls": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034654"
-      ],
-      "reports": [
-        {
-          "id": "70aa05688c5d",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Central African Republic, Sudan",
-          "summary": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 19/12/2026.",
-          "summary_snippet": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 19/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-          "time": "2026-12-19T20:39:39Z",
-          "published_date": "2026-12-19T20:39:39Z",
-          "publishedDate": "2026-12-19T20:39:39Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "64a1e8839354",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034654",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034654",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in South Sudan",
-          "summary": "On 12/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-          "summary_snippet": "On 12/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034654",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034654",
-          "time": "2026-12-19T16:39:39Z",
-          "published_date": "2026-12-19T16:39:39Z",
-          "publishedDate": "2026-12-19T16:39:39Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "65d9b6fe5acd7523",
-      "title": "Green forest fire notification in Nigeria",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "gdacs.org"
-      ],
-      "anchors": [
-        "niger",
-        "nigeria"
-      ],
-      "firstSeen": "2026-12-19T20:26:23Z",
-      "lastSeen": "2026-12-19T20:34:11Z",
-      "urls": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034657",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034656"
-      ],
-      "reports": [
-        {
-          "id": "0fb7955ac6cb",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034657",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034657",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Nigeria",
-          "summary": "On 13/12/2026, a forest fire started in Nigeria, until 19/12/2026.",
-          "summary_snippet": "On 13/12/2026, a forest fire started in Nigeria, until 19/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034657",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034657",
-          "time": "2026-12-19T20:34:11Z",
-          "published_date": "2026-12-19T20:34:11Z",
-          "publishedDate": "2026-12-19T20:34:11Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "48d6fa9c0907",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034656",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034656",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Nigeria",
-          "summary": "On 14/12/2026, a forest fire started in Nigeria, until 19/12/2026.",
-          "summary_snippet": "On 14/12/2026, a forest fire started in Nigeria, until 19/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034656",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034656",
-          "time": "2026-12-19T20:26:23Z",
-          "published_date": "2026-12-19T20:26:23Z",
-          "publishedDate": "2026-12-19T20:26:23Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c34544128e1efb4d",
-      "title": "Sudan tops crisis watch list for fourth year as 34 million projected to need aid by 2027 - www.dukagjini.com",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "sudan",
-        "uk"
-      ],
-      "firstSeen": "2026-12-19T17:03:08Z",
-      "lastSeen": "2026-12-19T18:20:27Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "12bd1fe6f96f",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-          "sourceType": "humanitarian",
-          "title": "Sudan tops crisis watch list for fourth year as 34 million projected to need aid by 2027 - www.dukagjini.com",
-          "summary": "Sudan tops crisis watch list for fourth year as 34 million projected to need aid by 2027 www.dukagjini.com",
-          "summary_snippet": "Sudan tops crisis watch list for fourth year as 34 million projected to need aid by 2027 www.dukagjini.com",
-          "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-          "time": "2026-12-19T18:20:27Z",
-          "published_date": "2026-12-19T18:20:27Z",
-          "publishedDate": "2026-12-19T18:20:27Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_humanitarian",
-            "sourceUrl": "https://news.google.com/rss/search?q=humanitarian+crisis+disaster+displacement+food+insecurity+emergency+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "55898cbeeee8",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
-          "sourceType": "africa",
-          "title": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help - DW.com",
-          "summary": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help DW.com",
-          "summary_snippet": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help DW.com",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
-          "time": "2026-12-19T17:03:08Z",
-          "published_date": "2026-12-19T17:03:08Z",
-          "publishedDate": "2026-12-19T17:03:08Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_africa_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Africa+conflict+Sudan+Sahel+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f82f14e5019312d3",
-      "title": "A Giant Forest beneath the Ocean - www.daily-sun.com",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-19T18:00:00Z",
-      "lastSeen": "2026-12-19T18:00:00Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1hxZnlMNTY5a0xHRzZuUU5qRlFjT1ZzeWZ6WlFqYVZnRHNYR1ZFV2ZXd1ExeWpwOFNZUzdvamNPZW9wMEVmclFObTZHWTRkREJYb3JEMA?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTU9lcmlQWUptY0J2dER5aEpURU1TZWlhV3h1cFZ2cUktNWJ2TjhpYTBXVF9WdUtSRnZaTHpwRTZFYWtuOVBQMGtSYVpVOHMtUWVzYjV3QVptVjh0SnhsODQtemo?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "a3b7eef9c5ba",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1hxZnlMNTY5a0xHRzZuUU5qRlFjT1ZzeWZ6WlFqYVZnRHNYR1ZFV2ZXd1ExeWpwOFNZUzdvamNPZW9wMEVmclFObTZHWTRkREJYb3JEMA?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1hxZnlMNTY5a0xHRzZuUU5qRlFjT1ZzeWZ6WlFqYVZnRHNYR1ZFV2ZXd1ExeWpwOFNZUzdvamNPZW9wMEVmclFObTZHWTRkREJYb3JEMA?oc=5",
-          "sourceType": "climate-hazard",
-          "title": "A Giant Forest beneath the Ocean - www.daily-sun.com",
-          "summary": "A Giant Forest beneath the Ocean www.daily-sun.com",
-          "summary_snippet": "A Giant Forest beneath the Ocean www.daily-sun.com",
-          "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1hxZnlMNTY5a0xHRzZuUU5qRlFjT1ZzeWZ6WlFqYVZnRHNYR1ZFV2ZXd1ExeWpwOFNZUzdvamNPZW9wMEVmclFObTZHWTRkREJYb3JEMA?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1hxZnlMNTY5a0xHRzZuUU5qRlFjT1ZzeWZ6WlFqYVZnRHNYR1ZFV2ZXd1ExeWpwOFNZUzdvamNPZW9wMEVmclFObTZHWTRkREJYb3JEMA?oc=5",
-          "time": "2026-12-19T18:00:00Z",
-          "published_date": "2026-12-19T18:00:00Z",
-          "publishedDate": "2026-12-19T18:00:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "51e707ae0af1",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTU9lcmlQWUptY0J2dER5aEpURU1TZWlhV3h1cFZ2cUktNWJ2TjhpYTBXVF9WdUtSRnZaTHpwRTZFYWtuOVBQMGtSYVpVOHMtUWVzYjV3QVptVjh0SnhsODQtemo?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTU9lcmlQWUptY0J2dER5aEpURU1TZWlhV3h1cFZ2cUktNWJ2TjhpYTBXVF9WdUtSRnZaTHpwRTZFYWtuOVBQMGtSYVpVOHMtUWVzYjV3QVptVjh0SnhsODQtemo?oc=5",
-          "sourceType": "climate-hazard",
-          "title": "A Giant Forest beneath the Ocean - www.daily-sun.com",
-          "summary": "A Giant Forest beneath the Ocean www.daily-sun.com",
-          "summary_snippet": "A Giant Forest beneath the Ocean www.daily-sun.com",
-          "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTU9lcmlQWUptY0J2dER5aEpURU1TZWlhV3h1cFZ2cUktNWJ2TjhpYTBXVF9WdUtSRnZaTHpwRTZFYWtuOVBQMGtSYVpVOHMtUWVzYjV3QVptVjh0SnhsODQtemo?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTU9lcmlQWUptY0J2dER5aEpURU1TZWlhV3h1cFZ2cUktNWJ2TjhpYTBXVF9WdUtSRnZaTHpwRTZFYWtuOVBQMGtSYVpVOHMtUWVzYjV3QVptVjh0SnhsODQtemo?oc=5",
-          "time": "2026-12-19T18:00:00Z",
-          "published_date": "2026-12-19T18:00:00Z",
-          "publishedDate": "2026-12-19T18:00:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_climate_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=climate+crisis+food+water+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a6a4511f7ffb772a",
-      "title": "Sources: Taliban and Pakistani Forces Clash in Khost Province - 8AM Media",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-19T17:56:35Z",
-      "lastSeen": "2026-12-19T17:56:35Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhDLUkyNnB0bFlKa3M2bWswN25WZ3dnZ3dBUW4wU1NEZUxMU0JkcE91eFBzSGp1SUpuRTVveWszczRBU0xtZUg1MXFDUHRyaFZYUV8tNzJKbFFZU0FWYl96OFYyMDJ5STBJLVpOcC1kSnZWdDV4VWsxZU84WXN2bzNwTV9WX2pfUDFj?oc=5",
-        "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IaHBhT01qeHFxZ3JGOWxZLVFMSER4VVFkM3JENzRrN1VLX1BXQURfOVltVW9paGd0dmJpZWZRZVRBZGVv?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "8c487493cf9f",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhDLUkyNnB0bFlKa3M2bWswN25WZ3dnZ3dBUW4wU1NEZUxMU0JkcE91eFBzSGp1SUpuRTVveWszczRBU0xtZUg1MXFDUHRyaFZYUV8tNzJKbFFZU0FWYl96OFYyMDJ5STBJLVpOcC1kSnZWdDV4VWsxZU84WXN2bzNwTV9WX2pfUDFj?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhDLUkyNnB0bFlKa3M2bWswN25WZ3dnZ3dBUW4wU1NEZUxMU0JkcE91eFBzSGp1SUpuRTVveWszczRBU0xtZUg1MXFDUHRyaFZYUV8tNzJKbFFZU0FWYl96OFYyMDJ5STBJLVpOcC1kSnZWdDV4VWsxZU84WXN2bzNwTV9WX2pfUDFj?oc=5",
-          "sourceType": "south-asia-conflict",
-          "title": "Sources: Taliban and Pakistani Forces Clash in Khost Province - 8AM Media",
-          "summary": "Sources: Taliban and Pakistani Forces Clash in Khost Province 8AM Media",
-          "summary_snippet": "Sources: Taliban and Pakistani Forces Clash in Khost Province 8AM Media",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhDLUkyNnB0bFlKa3M2bWswN25WZ3dnZ3dBUW4wU1NEZUxMU0JkcE91eFBzSGp1SUpuRTVveWszczRBU0xtZUg1MXFDUHRyaFZYUV8tNzJKbFFZU0FWYl96OFYyMDJ5STBJLVpOcC1kSnZWdDV4VWsxZU84WXN2bzNwTV9WX2pfUDFj?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhDLUkyNnB0bFlKa3M2bWswN25WZ3dnZ3dBUW4wU1NEZUxMU0JkcE91eFBzSGp1SUpuRTVveWszczRBU0xtZUg1MXFDUHRyaFZYUV8tNzJKbFFZU0FWYl96OFYyMDJ5STBJLVpOcC1kSnZWdDV4VWsxZU84WXN2bzNwTV9WX2pfUDFj?oc=5",
-          "time": "2026-12-19T17:56:35Z",
-          "published_date": "2026-12-19T17:56:35Z",
-          "publishedDate": "2026-12-19T17:56:35Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "b7bef01dcbe7",
-          "sourceLabel": "Google News — Afghanistan Security",
-          "sourceName": "Google News — Afghanistan Security",
-          "sourceType": "south-asia-conflict",
-          "title": "Sources: Taliban and Pakistani Forces Clash in Khost Province - 8AM Media",
-          "summary": "Sources: Taliban and Pakistani Forces Clash in Khost Province 8AM Media",
-          "summary_snippet": "Sources: Taliban and Pakistani Forces Clash in Khost Province 8AM Media",
-          "source": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IaHBhT01qeHFxZ3JGOWxZLVFMSER4VVFkM3JENzRrN1VLX1BXQURfOVltVW9paGd0dmJpZWZRZVRBZGVv?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IaHBhT01qeHFxZ3JGOWxZLVFMSER4VVFkM3JENzRrN1VLX1BXQURfOVltVW9paGd0dmJpZWZRZVRBZGVv?oc=5",
-          "time": "2026-12-19T17:56:35Z",
-          "published_date": "2026-12-19T17:56:35Z",
-          "publishedDate": "2026-12-19T17:56:35Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
           }
         }
       ]
@@ -894,41 +1094,6 @@
           "sourceLabel": "UN News",
           "sourceType": "fallback-news",
           "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "f2d46be62b2557e2",
-      "title": "Update: Heavy winds and rain hit the Philippines as typhoon Doksuri moves towards China, Taiwan - Kuehne+Nagel",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "china",
-        "taiwan"
-      ],
-      "firstSeen": "Wed, 26 Jul 2023 07:00:00 GMT",
-      "lastSeen": "Wed, 26 Jul 2023 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTFEcFNJREpDeU5RVWlXYjZWeW4wdklaSHF3cUhIZ0NCb2ZCRkhXQnNyYVYxTll4TVQxUC1KOHEzQndwckJidmNuMkM3Q3BpLXpRZ2dxakZuUWp0X0FUSnpvZ3praDgwTjFKNEZ6QWxjaE1LUVlEVzdSRlJBNmVNTXJ1Q3Q1dGRDWTdQZDhIaUpyMXZveFBZM3RYV0d2aFp4YkE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Update: Heavy winds and rain hit the Philippines as typhoon Doksuri moves towards China, Taiwan - Kuehne+Nagel",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTFEcFNJREpDeU5RVWlXYjZWeW4wdklaSHF3cUhIZ0NCb2ZCRkhXQnNyYVYxTll4TVQxUC1KOHEzQndwckJidmNuMkM3Q3BpLXpRZ2dxakZuUWp0X0FUSnpvZ3praDgwTjFKNEZ6QWxjaE1LUVlEVzdSRlJBNmVNTXJ1Q3Q1dGRDWTdQZDhIaUpyMXZveFBZM3RYV0d2aFp4YkE?oc=5",
-          "published_date": "Wed, 26 Jul 2023 07:00:00 GMT",
-          "time": "Wed, 26 Jul 2023 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Kuehne+Nagel",
-          "summary": "Fallback discovery via Google News RSS; publisher: Kuehne+Nagel",
-          "source": "Kuehne+Nagel",
-          "sourceLabel": "Kuehne+Nagel",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDACS Global Disaster Alerts",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1202,35 +1367,33 @@
       ]
     },
     {
-      "id": "8ca143d849444ac1",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan - UN News",
-      "category": "conflict",
+      "id": "8d4834ecc80b81df",
+      "title": "U.S. strikes another alleged drug boat in Eastern Pacific, killing 4, Pentagon says - CBS News",
+      "category": "general",
       "confidence": "low",
       "reportCount": 1,
       "sourceCount": 1,
       "sources": [
         "news.google.com"
       ],
-      "anchors": [
-        "israel"
-      ],
-      "firstSeen": "Wed, 16 Dec 2026 20:00:20 GMT",
-      "lastSeen": "Wed, 16 Dec 2026 20:00:20 GMT",
+      "anchors": [],
+      "firstSeen": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "lastSeen": "Wed, 17 Dec 2025 08:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxSHQ0SWxkaGp5djI3d3VxYmxOTGNIT3R6ZDd5Y25mU183WXJmTHV3NEFtREROcUxaYklTQzVzUE9mRFBVUEtmaUg0VjV6NzZ2WGpIUXV2WQ?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUxiR0JyUWVDaENWVE1ES3pjMEFTSmN5RDFYdFBVVGpqRzRKNFprY1loVnpYb3lscng5RkI3cGdManU2SW5VT3AyMUgyd05XRjMwb3J3dlZDS2wtMS0xVDBCb3RuazNpZDZFM1lNeDBwRWtVRjlzV3NqUHUyN0V2dEQtQVJQanRSMkM5NmVKUWN3QkFONEpFdg?oc=5"
       ],
       "reports": [
         {
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxSHQ0SWxkaGp5djI3d3VxYmxOTGNIT3R6ZDd5Y25mU183WXJmTHV3NEFtREROcUxaYklTQzVzUE9mRFBVUEtmaUg0VjV6NzZ2WGpIUXV2WQ?oc=5",
-          "published_date": "Wed, 16 Dec 2026 20:00:20 GMT",
-          "time": "Wed, 16 Dec 2026 20:00:20 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UN News",
-          "summary": "Fallback discovery via Google News RSS; publisher: UN News",
-          "source": "UN News",
-          "sourceLabel": "UN News",
+          "title": "U.S. strikes another alleged drug boat in Eastern Pacific, killing 4, Pentagon says - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUxiR0JyUWVDaENWVE1ES3pjMEFTSmN5RDFYdFBVVGpqRzRKNFprY1loVnpYb3lscng5RkI3cGdManU2SW5VT3AyMUgyd05XRjMwb3J3dlZDS2wtMS0xVDBCb3RuazNpZDZFM1lNeDBwRWtVRjlzV3NqUHUyN0V2dEQtQVJQanRSMkM5NmVKUWN3QkFONEpFdg?oc=5",
+          "published_date": "Wed, 17 Dec 2025 08:00:00 GMT",
+          "time": "Wed, 17 Dec 2025 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "summary": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "source": "CBS News",
+          "sourceLabel": "CBS News",
           "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1393,6 +1556,38 @@
           "sourceLabel": "NASA Science (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "d58f58c18cf02652",
+      "title": "Katie Zacharia's debut shows the pitfalls and possibilities of White House press secretary's role - PBS",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNoNzdCZnRsZUhEb0hyOTlWSnVMckNIVkpZdTdRZTJZVGVHT1BON0ZOSGJkcFRON0Z3WUtZbHRXSk1rLWNja0RsT2J6eG9CS2hrS3NBZ0dETHBUZkhMYXN6NHVrQ19CalhnYlFZX0NjTlhmM0dkdVl1S0RNdHlCS0JZaVpoS3BRSnhjWVlTazdZLXNUemZmLTJKeHpXQmJ3dFo4RGlFLWVVMnYyVFlqbHcwZ2YzUU9NTE5tZGhQN2cwWEJlSjNUd3VHYVdOQQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Katie Zacharia's debut shows the pitfalls and possibilities of White House press secretary's role - PBS",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNoNzdCZnRsZUhEb0hyOTlWSnVMckNIVkpZdTdRZTJZVGVHT1BON0ZOSGJkcFRON0Z3WUtZbHRXSk1rLWNja0RsT2J6eG9CS2hrS3NBZ0dETHBUZkhMYXN6NHVrQ19CalhnYlFZX0NjTlhmM0dkdVl1S0RNdHlCS0JZaVpoS3BRSnhjWVlTazdZLXNUemZmLTJKeHpXQmJ3dFo4RGlFLWVVMnYyVFlqbHcwZ2YzUU9NTE5tZGhQN2cwWEJlSjNUd3VHYVdOQQ?oc=5",
+          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
+          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
+          "source": "PBS",
+          "sourceLabel": "PBS",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1729,38 +1924,6 @@
       ]
     },
     {
-      "id": "e1d9906a2d50025f",
-      "title": "White House panel delays hearing on Fed's Lisa Cook to Dec. 14 - CNBC",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2ppN1JvQmVtMlVjaFBCUWlmWnQ4NUNfOTdUTDgySWppZHQwamRoamU4NGtQc21JczdpeFVLUU9QcFhIdVoyYXdqUGN6R0ZQbVczVVZVN2JlWFJaYVFKR1FHRjJZY3JoWllnWDUzUXBRRDNFem9RR2RyYUQ4TmJUUkdR0gGHAUFVX3lxTE00UjVIUndLZUhjN2VfU3BwTDZiNGU0TnBJOVhiQjFpVXpQUHRydUlZOVdXcTI0R01PcnJ5RmhYRDBUdWRCVFlyQ2JDMlRCdWxpcEF1SHd6YXdWaEVSNDhFX0JGUDFYZzZPWWNaaTI0R0poNkRBRzU4Y3BVVXl2TzJPeEdFeElROA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House panel delays hearing on Fed's Lisa Cook to Dec. 14 - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2ppN1JvQmVtMlVjaFBCUWlmWnQ4NUNfOTdUTDgySWppZHQwamRoamU4NGtQc21JczdpeFVLUU9QcFhIdVoyYXdqUGN6R0ZQbVczVVZVN2JlWFJaYVFKR1FHRjJZY3JoWllnWDUzUXBRRDNFem9RR2RyYUQ4TmJUUkdR0gGHAUFVX3lxTE00UjVIUndLZUhjN2VfU3BwTDZiNGU0TnBJOVhiQjFpVXpQUHRydUlZOVdXcTI0R01PcnJ5RmhYRDBUdWRCVFlyQ2JDMlRCdWxpcEF1SHd6YXdWaEVSNDhFX0JGUDFYZzZPWWNaaTI0R0poNkRBRzU4Y3BVVXl2TzJPeEdFeElROA?oc=5",
-          "published_date": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "time": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CNBC",
-          "summary": "Fallback discovery via Google News RSS; publisher: CNBC",
-          "source": "CNBC",
-          "sourceLabel": "CNBC",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "feec1aa7dd872661",
       "title": "How Vance’s midterms aftermath post came together - Politico",
       "category": "general",
@@ -1859,6 +2022,38 @@
       ]
     },
     {
+      "id": "8cefa4bd864e9969",
+      "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5",
+          "published_date": "Wed, 02 Sep 2026 07:00:00 GMT",
+          "time": "Wed, 02 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
+          "summary": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
+          "source": "US Southern Command (SOUTHCOM) (.mil)",
+          "sourceLabel": "US Southern Command (SOUTHCOM) (.mil)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "841ba2387b5c662e",
       "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - U.S. Department of War (.gov)",
       "category": "general",
@@ -1886,6 +2081,38 @@
           "sourceLabel": "U.S. Department of War (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "b0a25ba1b3fcdec4",
+      "title": "U.S. Caribbean Strike Kills Six on Suspected Drug Boat Without Proof, SOUTHCOM Says - The SOFX Report",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 02 Dec 2026 04:09:44 GMT",
+      "lastSeen": "Wed, 02 Dec 2026 04:09:44 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1Q5UW5VX1UwWUtWQi1lNzdWNUs4NVhrampXMnNQMWNpTGtyNEdZZHdkQ2hZSkpIQlAxYk15RnBfMkNCTFRQZ2RoclZrbzRkM3Y3Qm55UFVvU1A3OVdleXEzeG1VdEVqaXJYWGE5RXlUNXc1amJiMi1hVmwzb3AwSl9MaEUyblJvODFDWW45SjRNaUlPUUtPZHVsdXdaT3llN1VQLTdB?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "U.S. Caribbean Strike Kills Six on Suspected Drug Boat Without Proof, SOUTHCOM Says - The SOFX Report",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1Q5UW5VX1UwWUtWQi1lNzdWNUs4NVhrampXMnNQMWNpTGtyNEdZZHdkQ2hZSkpIQlAxYk15RnBfMkNCTFRQZ2RoclZrbzRkM3Y3Qm55UFVvU1A3OVdleXEzeG1VdEVqaXJYWGE5RXlUNXc1amJiMi1hVmwzb3AwSl9MaEUyblJvODFDWW45SjRNaUlPUUtPZHVsdXdaT3llN1VQLTdB?oc=5",
+          "published_date": "Wed, 02 Dec 2026 04:09:44 GMT",
+          "time": "Wed, 02 Dec 2026 04:09:44 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The SOFX Report",
+          "summary": "Fallback discovery via Google News RSS; publisher: The SOFX Report",
+          "source": "The SOFX Report",
+          "sourceLabel": "The SOFX Report",
+          "sourceType": "fallback-news",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2023,6 +2250,38 @@
       ]
     },
     {
+      "id": "aa5439f021888a75",
+      "title": "PGA Remarks at the UNRWA Pledging Conference - UNRWA",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZldGVGk1V2hXSUdZVE1ZMXIyM0VMUW9mTnJnd210WWdjTkJZVnFTOWZIOEI4eVlDT05CTDNXWDluM2NQb0pGQ3A4bHpGYXVocjVaQTBmTG5jQlRSLTE1OWJadElybnN6Z0R1SGE3SG9heWZKbnM3T3lGelJEUjlETkE5VjY0WkVac2RycFRwZmxyZlhZdXVv?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "PGA Remarks at the UNRWA Pledging Conference - UNRWA",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZldGVGk1V2hXSUdZVE1ZMXIyM0VMUW9mTnJnd210WWdjTkJZVnFTOWZIOEI4eVlDT05CTDNXWDluM2NQb0pGQ3A4bHpGYXVocjVaQTBmTG5jQlRSLTE1OWJadElybnN6Z0R1SGE3SG9heWZKbnM3T3lGelJEUjlETkE5VjY0WkVac2RycFRwZmxyZlhZdXVv?oc=5",
+          "published_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "time": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UNRWA",
+          "summary": "Fallback discovery via Google News RSS; publisher: UNRWA",
+          "source": "UNRWA",
+          "sourceLabel": "UNRWA",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "6192019fdc648643",
       "title": "TV Networks Resume White House Pool Coverage—With a Caveat - Time Magazine",
       "category": "general",
@@ -2116,6 +2375,38 @@
           "sourceLabel": "North Atlantic Treaty Organization | NATO",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "2c5622dcdad0d184",
+      "title": "Dominican Republic hosts hemispheric forum on operations to counter cartels, narco-terrorists - US Southern Command (SOUTHCOM) (.mil)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 27 Oct 2026 15:54:57 GMT",
+      "lastSeen": "Tue, 27 Oct 2026 15:54:57 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTRsVHFaZXdZY2FYVHJwX1NFS2VXaTJDUjljOVBmRFIteVJaQkFOYVFBbWpRVl9xQkNZNHVCX0l2SzVPaUxwSy1uWHc5OGdDUEZieTRZclF1UVhaMkRPZWswT2piREtpN1JCellFQXdGSWJPcTRsbFRIeWVyOFRiam1jN3hsOUlsY2Rob3YzODVfZ2ROR1plVnRkblhhX0NVeUpfTmVsendHWHBRSlJnbFVEV204QjVnUVgzZjh5RFZqM1Bxa1NQN1JhOW10bG00NXMxMXZYRQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Dominican Republic hosts hemispheric forum on operations to counter cartels, narco-terrorists - US Southern Command (SOUTHCOM) (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTRsVHFaZXdZY2FYVHJwX1NFS2VXaTJDUjljOVBmRFIteVJaQkFOYVFBbWpRVl9xQkNZNHVCX0l2SzVPaUxwSy1uWHc5OGdDUEZieTRZclF1UVhaMkRPZWswT2piREtpN1JCellFQXdGSWJPcTRsbFRIeWVyOFRiam1jN3hsOUlsY2Rob3YzODVfZ2ROR1plVnRkblhhX0NVeUpfTmVsendHWHBRSlJnbFVEV204QjVnUVgzZjh5RFZqM1Bxa1NQN1JhOW10bG00NXMxMXZYRQ?oc=5",
+          "published_date": "Tue, 27 Oct 2026 15:54:57 GMT",
+          "time": "Tue, 27 Oct 2026 15:54:57 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
+          "summary": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
+          "source": "US Southern Command (SOUTHCOM) (.mil)",
+          "sourceLabel": "US Southern Command (SOUTHCOM) (.mil)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2443,40 +2734,6 @@
       ]
     },
     {
-      "id": "a97c43ae6eb12a0c",
-      "title": "Hurricane Erick in Mexico causes blocked roads, power outages - Kuehne+Nagel",
-      "category": "disaster",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "mexico"
-      ],
-      "firstSeen": "Tue, 17 Jun 2025 07:00:00 GMT",
-      "lastSeen": "Tue, 17 Jun 2025 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnhVZGJ5NzRfRTFlaW5KQnpaVmRYZ2drWVlNdUt5Wk5UbTdNY3NRekk0NlBNbkVNdHhzdkRYU2JoYmNQN2NZLS1iSXZNcGRJcGlZUXFIYWNvRmNRTThwUXlwYmFzOUhjdlNjbDh2bE40TmFJbmNycHFnVGwzUTZ0aFNtVElFZWF0TTNUd1hPRXY4Y2dZcnRiWVowTXBQbXRxQXc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Hurricane Erick in Mexico causes blocked roads, power outages - Kuehne+Nagel",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnhVZGJ5NzRfRTFlaW5KQnpaVmRYZ2drWVlNdUt5Wk5UbTdNY3NRekk0NlBNbkVNdHhzdkRYU2JoYmNQN2NZLS1iSXZNcGRJcGlZUXFIYWNvRmNRTThwUXlwYmFzOUhjdlNjbDh2bE40TmFJbmNycHFnVGwzUTZ0aFNtVElFZWF0TTNUd1hPRXY4Y2dZcnRiWVowTXBQbXRxQXc?oc=5",
-          "published_date": "Tue, 17 Jun 2025 07:00:00 GMT",
-          "time": "Tue, 17 Jun 2025 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Kuehne+Nagel",
-          "summary": "Fallback discovery via Google News RSS; publisher: Kuehne+Nagel",
-          "source": "Kuehne+Nagel",
-          "sourceLabel": "Kuehne+Nagel",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDACS Global Disaster Alerts",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "834a0d4ee2794270",
       "title": "Eleven killed in multiple strikes on alleged drug boats, US military says - BBC",
       "category": "conflict",
@@ -2536,40 +2793,6 @@
           "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "58ab903096bc2e7e",
-      "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly - GOV.UK",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "uk"
-      ],
-      "firstSeen": "Tue, 15 Dec 2026 17:09:31 GMT",
-      "lastSeen": "Tue, 15 Dec 2026 17:09:31 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWFVuWm5wOXNxR0tKV1pGUnIycm1wMkhVQTlBUUplMTZKU3RqbDdQaE82YUh5Wk5hWkw3NnJ1d1ozRExMM2lEOHlTaHhSUTNtUHJyRVVzWXJ3bHZzOFlHWmtTSFhiYlF2cnBReDBUUkhRQUR5Q0VUUUpCODBZN3BQcmZHZlFrZEZoNFlYcGY0SWhFZko3cU51eXVOb3o3bkVKU1VpQjlYbkJqd0NPTXQ2QnphVkpYRzhkSjJnZTVta2tkck9oelBOQzJSNWtxZUVVM2dFaEZnbm5nYUp1WUpoSUFiWkptYXE5UlF0RFFtWlNLV3BibnZhNEF0dUpTUGFpN1lOcXhTUmFjX0REa0docGpRVXdWOTNM?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly - GOV.UK",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWFVuWm5wOXNxR0tKV1pGUnIycm1wMkhVQTlBUUplMTZKU3RqbDdQaE82YUh5Wk5hWkw3NnJ1d1ozRExMM2lEOHlTaHhSUTNtUHJyRVVzWXJ3bHZzOFlHWmtTSFhiYlF2cnBReDBUUkhRQUR5Q0VUUUpCODBZN3BQcmZHZlFrZEZoNFlYcGY0SWhFZko3cU51eXVOb3o3bkVKU1VpQjlYbkJqd0NPTXQ2QnphVkpYRzhkSjJnZTVta2tkck9oelBOQzJSNWtxZUVVM2dFaEZnbm5nYUp1WUpoSUFiWkptYXE5UlF0RFFtWlNLV3BibnZhNEF0dUpTUGFpN1lOcXhTUmFjX0REa0docGpRVXdWOTNM?oc=5",
-          "published_date": "Tue, 15 Dec 2026 17:09:31 GMT",
-          "time": "Tue, 15 Dec 2026 17:09:31 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: GOV.UK",
-          "summary": "Fallback discovery via Google News RSS; publisher: GOV.UK",
-          "source": "GOV.UK",
-          "sourceLabel": "GOV.UK",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2799,6 +3022,38 @@
       ]
     },
     {
+      "id": "5a3e75f517a4099c",
+      "title": "Southcom Says Caribbean Strike on Suspected Drug Boat Killed 2 as Death Toll From Campaign Keeps Climbing - Military.com",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "lastSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjU0eHd0RC1QZjA2T0xqWC1RSHRtcWpMbzVsUEFGLTRLUzIxcHZOZEd2N05RU1YtRFI2VEVyZHVnSlFyeTB3RTFHWHFBWlNycVNnQlVSamxnV0p0RmpUN2k4a0VNX3ZrYzRxb1laX3NWOXYyaDBnQ1NYZlhsVXRDNVVIRFBvcXBJN0wxbV9HTlBnalZCencwQmltd3dXd0c4d1p3?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Southcom Says Caribbean Strike on Suspected Drug Boat Killed 2 as Death Toll From Campaign Keeps Climbing - Military.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjU0eHd0RC1QZjA2T0xqWC1RSHRtcWpMbzVsUEFGLTRLUzIxcHZOZEd2N05RU1YtRFI2VEVyZHVnSlFyeTB3RTFHWHFBWlNycVNnQlVSamxnV0p0RmpUN2k4a0VNX3ZrYzRxb1laX3NWOXYyaDBnQ1NYZlhsVXRDNVVIRFBvcXBJN0wxbV9HTlBnalZCencwQmltd3dXd0c4d1p3?oc=5",
+          "published_date": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "time": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Military.com",
+          "summary": "Fallback discovery via Google News RSS; publisher: Military.com",
+          "source": "Military.com",
+          "sourceLabel": "Military.com",
+          "sourceType": "fallback-news",
+          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "a56498afb4b1aa69",
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat - NASA (.gov)",
       "category": "general",
@@ -2858,171 +3113,6 @@
           "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "0a3b8c01af92d629",
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge - NASA Science (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEhfckVTaDBZRzBvTkg2Wjk1MUJFWGNKQ0F0ZEdXcHlENmJ0aGFfa1VuNzlHYURyWlloWnEybTVBLW5HbzloRzZEZEc1aHFOLU9JR1g3WE5sc1dWdkJJZGVKSEVJWVNRSVpDZkw2R1V4XzAxTlNKNlhDU3hlYVQwSzQ0UExJZEdHZi1EcW9XZklmZTNnUkZyM25SNDJPQkJpQ1RQV1BKSXJ1SXljRmxheQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEhfckVTaDBZRzBvTkg2Wjk1MUJFWGNKQ0F0ZEdXcHlENmJ0aGFfa1VuNzlHYURyWlloWnEybTVBLW5HbzloRzZEZEc1aHFOLU9JR1g3WE5sc1dWdkJJZGVKSEVJWVNRSVpDZkw2R1V4XzAxTlNKNlhDU3hlYVQwSzQ0UExJZEdHZi1EcW9XZklmZTNnUkZyM25SNDJPQkJpQ1RQV1BKSXJ1SXljRmxheQ?oc=5",
-          "published_date": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "time": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "bd7d27b8ebfb779a",
-      "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato",
-        "russia"
-      ],
-      "firstSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
-      "lastSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5",
-          "published_date": "Tue, 07 Nov 2023 08:00:00 GMT",
-          "time": "Tue, 07 Nov 2023 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "90c2e7589701f036",
-      "title": "White House defends Trump comment to let Iran 'take out' LA and San Diego - BBC",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "iran"
-      ],
-      "firstSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93cEtTcmRaQm04RTdROTUtUm80V214eGRjaDlLcGh5d0NLcG9Ud1VnM1Vhc1hpTzV5VDI1ZjQ4ZHZqLVZReGFHX2xFOXVEeTVJWThpVm1HNWRQdkU?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House defends Trump comment to let Iran 'take out' LA and San Diego - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93cEtTcmRaQm04RTdROTUtUm80V214eGRjaDlLcGh5d0NLcG9Ud1VnM1Vhc1hpTzV5VDI1ZjQ4ZHZqLVZReGFHX2xFOXVEeTVJWThpVm1HNWRQdkU?oc=5",
-          "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: BBC",
-          "summary": "Fallback discovery via Google News RSS; publisher: BBC",
-          "source": "BBC",
-          "sourceLabel": "BBC",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "088eb82dc58f9a39",
-      "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 06 Jan 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 06 Jan 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "January 6: A Date Which Will Live in Infamy - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UWHVjRk9VY21yLTN2R1NDRDNZQWFjRTJTMGtnX1Q5aVZ5TS1SbWRpTF9WaEVJYkNQaXVycDlBUk1PM3Rr?oc=5",
-          "published_date": "Tue, 06 Jan 2026 08:00:00 GMT",
-          "time": "Tue, 06 Jan 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "b3092cf675974c1e",
-      "title": "What to know about U.S. military strikes on alleged drug boats - NPR",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 02 Jun 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 02 Jun 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX05WeVdzSXJSeWZvcW96NFB3QzVJR3ZPbkZnT0NCUkplRG5LeWFUNzJtZGZSVmtQRVlzZlM3YlY2eVNVTkxHMm02SklZYmhRWnlrNzJXejBxQWJ4Nk16MzZJbVFvY2JmMXRmTHpYN3JMOGxKUjFxS1YxcjFLQldwdUtkMUp1WjJfTWVfOQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "What to know about U.S. military strikes on alleged drug boats - NPR",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX05WeVdzSXJSeWZvcW96NFB3QzVJR3ZPbkZnT0NCUkplRG5LeWFUNzJtZGZSVmtQRVlzZlM3YlY2eVNVTkxHMm02SklZYmhRWnlrNzJXejBxQWJ4Nk16MzZJbVFvY2JmMXRmTHpYN3JMOGxKUjFxS1YxcjFLQldwdUtkMUp1WjJfTWVfOQ?oc=5",
-          "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
-          "time": "Tue, 02 Jun 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NPR",
-          "summary": "Fallback discovery via Google News RSS; publisher: NPR",
-          "source": "NPR",
-          "sourceLabel": "NPR",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
