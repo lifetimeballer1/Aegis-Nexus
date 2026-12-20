@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:57:06.341968Z",
+  "updatedAt": "2026-12-20T20:55:59.146560Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
@@ -8,7 +8,7 @@
       "title": "Green forest fire notification in South Sudan",
       "category": "general",
       "confidence": "low",
-      "reportCount": 5,
+      "reportCount": 6,
       "sourceCount": 1,
       "sources": [
         "gdacs.org"
@@ -17,8 +17,9 @@
         "sudan"
       ],
       "firstSeen": "2026-12-20T16:00:32Z",
-      "lastSeen": "2026-12-20T16:22:10Z",
+      "lastSeen": "2026-12-20T20:01:25Z",
       "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034671",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034670",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
@@ -27,9 +28,32 @@
       ],
       "reports": [
         {
-          "id": "5ef64dedc095",
+          "id": "7dd8e4b9f260",
           "sourceLabel": "GDACS Global Disaster Alerts",
           "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+          "summary_snippet": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
+          "time": "2026-12-20T20:01:25Z",
+          "published_date": "2026-12-20T20:01:25Z",
+          "publishedDate": "2026-12-20T20:01:25Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "5ef64dedc095",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034671",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034671",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 14/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -51,8 +75,8 @@
         },
         {
           "id": "c374930382ea",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034670",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034670",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 16/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -74,8 +98,8 @@
         },
         {
           "id": "342a7898c6f0",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -97,8 +121,8 @@
         },
         {
           "id": "829755b4d419",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -120,8 +144,8 @@
         },
         {
           "id": "ace36534006d",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -138,6 +162,242 @@
           "credit": {
             "sourceId": "gdacs_global_disaster_alerts",
             "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "45c4a04db137b56f",
+      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
+      "category": "political",
+      "confidence": "moderate",
+      "reportCount": 4,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "channelnewsasia.com"
+      ],
+      "anchors": [
+        "hezbollah"
+      ],
+      "firstSeen": "2026-12-20T16:24:00Z",
+      "lastSeen": "2026-12-20T17:25:06Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+        "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+        "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131"
+      ],
+      "reports": [
+        {
+          "id": "6844b06b223d",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+          "sourceType": "us-politics",
+          "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
+          "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "summary_snippet": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+          "time": "2026-12-20T17:25:06Z",
+          "published_date": "2026-12-20T17:25:06Z",
+          "publishedDate": "2026-12-20T17:25:06Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "0ba95ce1f2db",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
+          "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "summary_snippet": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+          "time": "2026-12-20T17:25:06Z",
+          "published_date": "2026-12-20T17:25:06Z",
+          "publishedDate": "2026-12-20T17:25:06Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "9872a46a9c21",
+          "sourceLabel": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+          "sourceName": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+          "sourceType": "news",
+          "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "summary": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
+          "summary_snippet": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
+          "source": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+          "url": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+          "time": "2026-12-20T16:24:40Z",
+          "published_date": "2026-12-20T16:24:40Z",
+          "publishedDate": "2026-12-20T16:24:40Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "5a94b87459d5",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "summary": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
+          "summary_snippet": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
+          "source": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
+          "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
+          "time": "2026-12-20T16:24:00Z",
+          "published_date": "2026-12-20T16:24:00Z",
+          "publishedDate": "2026-12-20T16:24:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8014295ea5f0af54",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 4,
+      "sourceCount": 2,
+      "sources": [
+        "aljazeera.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-20T11:05:40Z",
+      "lastSeen": "2026-12-20T13:05:44Z",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "42911cac4fd0",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "sourceType": "international",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+          "summary_snippet": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "time": "2026-12-20T13:05:44Z",
+          "published_date": "2026-12-20T13:05:44Z",
+          "publishedDate": "2026-12-20T13:05:44Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "fa7f720c6b00",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AsiaOne.com",
+          "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AsiaOne.com",
+          "summary_snippet": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AsiaOne.com",
+          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
+          "time": "2026-12-20T12:07:30Z",
+          "published_date": "2026-12-20T12:07:30Z",
+          "publishedDate": "2026-12-20T12:07:30Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "f45cf06c6859",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Russia kills four as Ukraine attacks Crimean bridge - Inner East Review",
+          "summary": "Russia kills four as Ukraine attacks Crimean bridge Inner East Review",
+          "summary_snippet": "Russia kills four as Ukraine attacks Crimean bridge Inner East Review",
+          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
+          "time": "2026-12-20T11:39:15Z",
+          "published_date": "2026-12-20T11:39:15Z",
+          "publishedDate": "2026-12-20T11:39:15Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "22c1f6c691b6",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles - ASHARQ AL-AWSAT English",
+          "summary": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles ASHARQ AL-AWSAT English",
+          "summary_snippet": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles ASHARQ AL-AWSAT English",
+          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
+          "time": "2026-12-20T11:05:40Z",
+          "published_date": "2026-12-20T11:05:40Z",
+          "publishedDate": "2026-12-20T11:05:40Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -208,61 +468,234 @@
       ]
     },
     {
-      "id": "abd923f47c50ef54",
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "id": "0d6e02a92592bc61",
+      "title": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack - Newsweek",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 3,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "france",
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-20T10:45:35Z",
+      "lastSeen": "2026-12-20T11:44:00Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "19234d3316b3",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack - Newsweek",
+          "summary": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack Newsweek",
+          "summary_snippet": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack Newsweek",
+          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+          "time": "2026-12-20T11:44:00Z",
+          "published_date": "2026-12-20T11:44:00Z",
+          "publishedDate": "2026-12-20T11:44:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "8e7d05c4d88e",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine stages new attack on Crimea bridge: Russia - Times of Malta",
+          "summary": "Ukraine stages new attack on Crimea bridge: Russia Times of Malta",
+          "summary_snippet": "Ukraine stages new attack on Crimea bridge: Russia Times of Malta",
+          "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
+          "time": "2026-12-20T11:00:00Z",
+          "published_date": "2026-12-20T11:00:00Z",
+          "publishedDate": "2026-12-20T11:00:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "0c7a037a9198",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires - France 24",
+          "summary": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires France 24",
+          "summary_snippet": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires France 24",
+          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5",
+          "time": "2026-12-20T10:45:35Z",
+          "published_date": "2026-12-20T10:45:35Z",
+          "publishedDate": "2026-12-20T10:45:35Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9e475947487ba205",
+      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
-        "aljazeera.com",
+        "theguardian.com",
         "news.google.com"
       ],
-      "anchors": [
-        "mali"
-      ],
-      "firstSeen": "2026-12-20T13:13:48Z",
-      "lastSeen": "Sun, 20 Dec 2026 13:18:49 GMT",
+      "anchors": [],
+      "firstSeen": "2026-12-20T19:52:00Z",
+      "lastSeen": "2026-12-20T19:52:11Z",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5"
+        "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5"
       ],
       "reports": [
         {
-          "id": "0badc23fce4b",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "id": "2b6f94d278f2",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
           "sourceType": "international",
-          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-          "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-          "summary_snippet": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-          "source": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-          "time": "2026-12-20T13:13:48Z",
-          "published_date": "2026-12-20T13:13:48Z",
-          "publishedDate": "2026-12-20T13:13:48Z",
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+          "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought th",
+          "summary_snippet": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought th",
+          "source": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+          "time": "2026-12-20T19:52:11Z",
+          "published_date": "2026-12-20T19:52:11Z",
+          "publishedDate": "2026-12-20T19:52:11Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
             "feedFormat": "rss"
           }
         },
         {
-          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm? - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
-          "published_date": "Sun, 20 Dec 2026 13:18:49 GMT",
-          "time": "Sun, 20 Dec 2026 13:18:49 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "source": "Al Jazeera",
-          "sourceLabel": "Al Jazeera",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
+          "id": "5f3a37a754ab",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill - The Guardian",
+          "summary": "Mike Johnson defends decision to override Trump veto of Epstein files bill The Guardian",
+          "summary_snippet": "Mike Johnson defends decision to override Trump veto of Epstein files bill The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5",
+          "time": "2026-12-20T19:52:00Z",
+          "published_date": "2026-12-20T19:52:00Z",
+          "publishedDate": "2026-12-20T19:52:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aadf0024a2197298",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "dw.com",
+        "bbc.co.uk"
+      ],
+      "anchors": [
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-20T15:50:30Z",
+      "lastSeen": "2026-12-20T19:04:00Z",
+      "urls": [
+        "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+        "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "reports": [
+        {
+          "id": "7b240cb6d544",
+          "sourceLabel": "DW World",
+          "sourceName": "DW World",
+          "sourceType": "international",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+          "summary_snippet": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+          "source": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+          "time": "2026-12-20T19:04:00Z",
+          "published_date": "2026-12-20T19:04:00Z",
+          "publishedDate": "2026-12-20T19:04:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "dw_world",
+            "sourceUrl": "https://rss.dw.com/xml/rss-en-world",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "daffa6237b6b",
+          "sourceLabel": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "sourceType": "international",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "summary_snippet": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "source": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-20T15:50:30Z",
+          "published_date": "2026-12-20T15:50:30Z",
+          "publishedDate": "2026-12-20T15:50:30Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "feedFormat": "rss"
+          }
         }
       ]
     },
@@ -290,8 +723,8 @@
       "reports": [
         {
           "id": "014ce50ec30b",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
+          "sourceLabel": "https://www.channelnewsasia.com/world/israel-drone-strike-kill-three-gaza-6728231",
+          "sourceName": "https://www.channelnewsasia.com/world/israel-drone-strike-kill-three-gaza-6728231",
           "sourceType": "news",
           "title": "Israeli drone strikes kill three in Gaza: civil defence, hospital",
           "summary": "Israel has continued strikes despite a US-brokered October 2025 ceasefire, with at least 1,766 Palestinians killed since then.",
@@ -313,8 +746,8 @@
         },
         {
           "id": "35e154b11af9",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
           "sourceType": "international",
           "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
           "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
@@ -331,75 +764,6 @@
           "credit": {
             "sourceId": "al_jazeera",
             "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "45c4a04db137b56f",
-      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
-      "category": "political",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "channelnewsasia.com"
-      ],
-      "anchors": [
-        "hezbollah"
-      ],
-      "firstSeen": "2026-12-20T16:24:40Z",
-      "lastSeen": "2026-12-20T17:25:06Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-        "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131"
-      ],
-      "reports": [
-        {
-          "id": "6844b06b223d",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
-          "sourceType": "us-politics",
-          "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
-          "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
-          "summary_snippet": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
-          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-          "time": "2026-12-20T17:25:06Z",
-          "published_date": "2026-12-20T17:25:06Z",
-          "publishedDate": "2026-12-20T17:25:06Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_cnn_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "9872a46a9c21",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
-          "sourceType": "news",
-          "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
-          "summary": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
-          "summary_snippet": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
-          "source": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
-          "url": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
-          "time": "2026-12-20T16:24:40Z",
-          "published_date": "2026-12-20T16:24:40Z",
-          "publishedDate": "2026-12-20T16:24:40Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
             "feedFormat": "rss"
           }
         }
@@ -428,8 +792,8 @@
       "reports": [
         {
           "id": "04c3d567025f",
-          "sourceLabel": "BBC World",
-          "sourceName": "BBC World",
+          "sourceLabel": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
           "sourceType": "international",
           "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
           "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
@@ -451,8 +815,8 @@
         },
         {
           "id": "0831dc0313aa",
-          "sourceLabel": "NPR News",
-          "sourceName": "NPR News",
+          "sourceLabel": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "sourceName": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
           "sourceType": "us-politics",
           "title": "Hezbollah supporters stream into Beirut for anti-government protest",
           "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
@@ -495,8 +859,8 @@
       "reports": [
         {
           "id": "6567bf8c3c42",
-          "sourceLabel": "Fox News Politics",
-          "sourceName": "Fox News Politics",
+          "sourceLabel": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+          "sourceName": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
           "sourceType": "us-politics",
           "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
           "summary": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
@@ -518,8 +882,8 @@
         },
         {
           "id": "117342562393",
-          "sourceLabel": "Google News — U.S. Politics",
-          "sourceName": "Google News — U.S. Politics",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczNDeldwUy05SUtybjNUWmpFdTBCbmNldEYxd3A1YWtCSHlNY0pXdjdfeFlnU3BiNnNIT3NzNDBwY3doZmx2eTNldnBJZDFQaXlCWFA5UW42bmc0c0NOWlZ5OHdTUFlITkd3N0xOLXNSREJ1Mml1cjJEa2RDR3VhWVRSZzliTzRzUTBnLVdPTXNuTGh6aW9UYmpEa3pPMG5yU1g3cnJ5Qnk0Z9IBrwFBVV95cUxPLU9ueTNLZ2hzck9IU3UwNmdCQjFwY3lGZ2VsbGRLdG5xVnlKTFFDdm5SVHJGbnF3Y1F2RHhGZWM0cHJWU1A3M01LWlNhNG9nQ1V0VTNRd1NqQ09yeVc5R0JYQXd2aXBaaldFaFQ4bm1LVGxGV3dBSElrbm9YNGFCY0VKZTc1ZFB6eHRvQktnRG5FckZsNmxPamszX1duVzFUbmlNVWdod0ppRHBfd0Zv?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczNDeldwUy05SUtybjNUWmpFdTBCbmNldEYxd3A1YWtCSHlNY0pXdjdfeFlnU3BiNnNIT3NzNDBwY3doZmx2eTNldnBJZDFQaXlCWFA5UW42bmc0c0NOWlZ5OHdTUFlITkd3N0xOLXNSREJ1Mml1cjJEa2RDR3VhWVRSZzliTzRzUTBnLVdPTXNuTGh6aW9UYmpEa3pPMG5yU1g3cnJ5Qnk0Z9IBrwFBVV95cUxPLU9ueTNLZ2hzck9IU3UwNmdCQjFwY3lGZ2VsbGRLdG5xVnlKTFFDdm5SVHJGbnF3Y1F2RHhGZWM0cHJWU1A3M01LWlNhNG9nQ1V0VTNRd1NqQ09yeVc5R0JYQXd2aXBaaldFaFQ4bm1LVGxGV3dBSElrbm9YNGFCY0VKZTc1ZFB6eHRvQktnRG5FckZsNmxPamszX1duVzFUbmlNVWdod0ppRHBfd0Zv?oc=5",
           "sourceType": "us-politics",
           "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress - Fox News",
           "summary": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress Fox News",
@@ -536,6 +900,73 @@
           "credit": {
             "sourceId": "google_news_u_s_politics",
             "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5894879ee83f58df",
+      "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "theguardian.com",
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-20T14:00:00Z",
+      "lastSeen": "2026-12-20T14:00:09Z",
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "cf570a4a0792",
+          "sourceLabel": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+          "sourceName": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+          "sourceType": "regional",
+          "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+          "summary": "Eric Balliet on his 25 years as a top federal agent – and his epiphany that the drug war was never meant to be won, merely managed It should have been the pinnacle of his 25-year career in law enforcement, the moment when justice was delivered before a watching world. But when Eric Balliet watched Joaquín “El Chapo” Guzmán , a Mexican drug lord dubbed the most notorious criminal of modern times, stand trial in a cour",
+          "summary_snippet": "Eric Balliet on his 25 years as a top federal agent – and his epiphany that the drug war was never meant to be won, merely managed It should have been the pinnacle of his 25-year career in law enforcement, the moment when justice was delivered before a watching world. But when Eric Balliet watched Joaquín “El Chapo” Guzmán , a Mexican drug lord dubbed the most notorious criminal of modern times, stand trial in a cour",
+          "source": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+          "time": "2026-12-20T14:00:09Z",
+          "published_date": "2026-12-20T14:00:09Z",
+          "publishedDate": "2026-12-20T14:00:09Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_us",
+            "sourceUrl": "https://www.theguardian.com/us-news/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "ab8e25066156",
+          "sourceLabel": "Google News — Mexico Cartel Conflict",
+          "sourceName": "Google News — Mexico Cartel Conflict",
+          "sourceType": "americas-conflict",
+          "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’ - The Guardian",
+          "summary": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’ The Guardian",
+          "summary_snippet": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’ The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
+          "time": "2026-12-20T14:00:00Z",
+          "published_date": "2026-12-20T14:00:00Z",
+          "publishedDate": "2026-12-20T14:00:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_mexico_cartel_conflict",
+            "sourceUrl": "https://news.google.com/rss/search?q=Mexico+cartel+Sinaloa+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -613,71 +1044,67 @@
       ]
     },
     {
-      "id": "8014295ea5f0af54",
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "id": "eaf2522445a19611",
+      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm? - Al Jazeera",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
-        "aljazeera.com",
-        "news.google.com"
+        "news.google.com",
+        "aljazeera.com"
       ],
       "anchors": [
-        "russia",
-        "uk",
-        "ukraine"
+        "mali"
       ],
-      "firstSeen": "2026-12-20T11:39:15Z",
-      "lastSeen": "2026-12-20T13:05:44Z",
+      "firstSeen": "2026-12-20T13:13:48Z",
+      "lastSeen": "2026-12-20T13:18:49Z",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
+        "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss"
       ],
       "reports": [
         {
-          "id": "42911cac4fd0",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "sourceType": "international",
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-          "summary_snippet": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-          "source": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "time": "2026-12-20T13:05:44Z",
-          "published_date": "2026-12-20T13:05:44Z",
-          "publishedDate": "2026-12-20T13:05:44Z",
-          "tag": "Breaking",
+          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm? - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
+          "published_date": "2026-12-20T13:18:49Z",
+          "time": "2026-12-20T13:18:49Z",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
+          "sourceLabel": "Al Jazeera",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback",
+          "id": "4f228f21ec47",
+          "sourceName": "Al Jazeera",
+          "publishedDate": "2026-12-20T13:18:49Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": "Google News RSS fallback"
+        },
+        {
+          "id": "0badc23fce4b",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "sourceType": "international",
+          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+          "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+          "summary_snippet": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+          "source": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "time": "2026-12-20T13:13:48Z",
+          "published_date": "2026-12-20T13:13:48Z",
+          "publishedDate": "2026-12-20T13:13:48Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
             "sourceId": "al_jazeera",
             "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f45cf06c6859",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Russia kills four as Ukraine attacks Crimean bridge - Inner East Review",
-          "summary": "Russia kills four as Ukraine attacks Crimean bridge Inner East Review",
-          "summary_snippet": "Russia kills four as Ukraine attacks Crimean bridge Inner East Review",
-          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
-          "time": "2026-12-20T11:39:15Z",
-          "published_date": "2026-12-20T11:39:15Z",
-          "publishedDate": "2026-12-20T11:39:15Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -816,278 +1243,6 @@
           "credit": {
             "sourceId": "al_jazeera",
             "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5387e1ac14ef4b59",
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "category": "political",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "npr.org",
-        "news.google.com"
-      ],
-      "anchors": [
-        "america"
-      ],
-      "firstSeen": "2026-12-20T10:00:00Z",
-      "lastSeen": "2026-12-20T10:00:00Z",
-      "urls": [
-        "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "caced050b46e",
-          "sourceLabel": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-          "sourceName": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-          "sourceType": "us-politics",
-          "title": "4 million Americans have no vote in Congress. Who represents them?",
-          "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-          "summary_snippet": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-          "source": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-          "time": "2026-12-20T10:00:00Z",
-          "published_date": "2026-12-20T10:00:00Z",
-          "publishedDate": "2026-12-20T10:00:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "npr_news",
-            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "e5a16b70c6a7",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
-          "sourceType": "us-politics",
-          "title": "4 million Americans have no vote in Congress. Who represents them? - NPR",
-          "summary": "4 million Americans have no vote in Congress. Who represents them? NPR",
-          "summary_snippet": "4 million Americans have no vote in Congress. Who represents them? NPR",
-          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
-          "time": "2026-12-20T10:00:00Z",
-          "published_date": "2026-12-20T10:00:00Z",
-          "publishedDate": "2026-12-20T10:00:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_u_s_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "871d67f973858c7b",
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "aljazeera.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-20T09:24:33Z",
-      "lastSeen": "2026-12-20T09:44:18Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-        "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
-      ],
-      "reports": [
-        {
-          "id": "1dbe5fd98b13",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-          "sourceType": "middle-east-conflict",
-          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
-          "summary": "Saudi-led coalition says Houthi drone hits Jeddah gas facility Al Jazeera",
-          "summary_snippet": "Saudi-led coalition says Houthi drone hits Jeddah gas facility Al Jazeera",
-          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-          "time": "2026-12-20T09:44:18Z",
-          "published_date": "2026-12-20T09:44:18Z",
-          "publishedDate": "2026-12-20T09:44:18Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "b6ac62046952",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "sourceType": "international",
-          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-          "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-          "summary_snippet": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-          "source": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "time": "2026-12-20T09:24:33Z",
-          "published_date": "2026-12-20T09:24:33Z",
-          "publishedDate": "2026-12-20T09:24:33Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3534bcda315a2973",
-      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-      "category": "political",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "channelnewsasia.com",
-        "rfi.fr"
-      ],
-      "anchors": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-20T08:37:55Z",
-      "lastSeen": "2026-12-20T09:13:00Z",
-      "urls": [
-        "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-        "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests"
-      ],
-      "reports": [
-        {
-          "id": "c1ad0a92aa0f",
-          "sourceLabel": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-          "sourceName": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-          "sourceType": "news",
-          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-          "summary": "Authorities detained 45 people, while police said 43 officers were injured.",
-          "summary_snippet": "Authorities detained 45 people, while police said 43 officers were injured.",
-          "source": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-          "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-          "time": "2026-12-20T09:13:00Z",
-          "published_date": "2026-12-20T09:13:00Z",
-          "publishedDate": "2026-12-20T09:13:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "cna_world",
-            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "7e9a46bf1b19",
-          "sourceLabel": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "sourceName": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "sourceType": "international",
-          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-          "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
-          "summary_snippet": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
-          "source": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "url": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "time": "2026-12-20T08:37:55Z",
-          "published_date": "2026-12-20T08:37:55Z",
-          "publishedDate": "2026-12-20T08:37:55Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "rfi_world",
-            "sourceUrl": "https://www.rfi.fr/en/general/rss",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f7d4c7f2ed5df776",
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "category": "political",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "npr.org",
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-20T08:27:10Z",
-      "lastSeen": "2026-12-20T08:27:10Z",
-      "urls": [
-        "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "6832942e3b76",
-          "sourceLabel": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-          "sourceName": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-          "sourceType": "us-politics",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
-          "summary_snippet": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
-          "source": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-          "time": "2026-12-20T08:27:10Z",
-          "published_date": "2026-12-20T08:27:10Z",
-          "publishedDate": "2026-12-20T08:27:10Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "npr_news",
-            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "a54764ced418",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
-          "sourceType": "us-politics",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump - NPR",
-          "summary": "Congress approves sweeping overhaul of college sports, sending it to Trump NPR",
-          "summary_snippet": "Congress approves sweeping overhaul of college sports, sending it to Trump NPR",
-          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
-          "time": "2026-12-20T08:27:10Z",
-          "published_date": "2026-12-20T08:27:10Z",
-          "publishedDate": "2026-12-20T08:27:10Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_u_s_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1310,8 +1465,8 @@
       "reports": [
         {
           "id": "deeb40069ee2",
-          "sourceLabel": "Google News — Mexico Cartel Conflict",
-          "sourceName": "Google News — Mexico Cartel Conflict",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDRUWXZBZmdpVUNJM2JDdGl0eGoyRGdYd3JyTmlUd3VXMUxVdDJtUVJyS1dxbUVNQmU3UHNZbjBWU29NOEhtV2laYXRsUDQ5TVJ2bkNMUGRhZEVoOEUtRXYwY3g1UDZXUVFqNXRyMmRQUWFlWUpINktaVWRkYXBNV3BpNGJ1TjQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDRUWXZBZmdpVUNJM2JDdGl0eGoyRGdYd3JyTmlUd3VXMUxVdDJtUVJyS1dxbUVNQmU3UHNZbjBWU29NOEhtV2laYXRsUDQ5TVJ2bkNMUGRhZEVoOEUtRXYwY3g1UDZXUVFqNXRyMmRQUWFlWUpINktaVWRkYXBNV3BpNGJ1TjQ?oc=5",
           "sourceType": "americas-conflict",
           "title": "EXCLUSIVE: Fugitive Cartel Boss Chapo Isidro Captured in Joint Raid - AOL.com",
           "summary": "EXCLUSIVE: Fugitive Cartel Boss Chapo Isidro Captured in Joint Raid AOL.com",
@@ -1399,8 +1554,8 @@
         },
         {
           "id": "4eef4fef11eb",
-          "sourceLabel": "Google News — Joint Task Force Western Hemisphere",
-          "sourceName": "Google News — Joint Task Force Western Hemisphere",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTEdEOUozZ05ObzdVc29zdlVVelRPNlNIZHRDdTV1cXBhNjR3OWxxYTJMQXN4YmJmcWRnQV90cW1ZWXVYRVB6dWZzbUFrVkdqbVMwRWxTaHo4MzBDdVVaa2VjYzN5dkN0U1d0ZjNn?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTEdEOUozZ05ObzdVc29zdlVVelRPNlNIZHRDdTV1cXBhNjR3OWxxYTJMQXN4YmJmcWRnQV90cW1ZWXVYRVB6dWZzbUFrVkdqbVMwRWxTaHo4MzBDdVVaa2VjYzN5dkN0U1d0ZjNn?oc=5",
           "sourceType": "counter-cartel",
           "title": "🎥3 survive US military strike on another drug-smuggling vessel - JC Post",
           "summary": "🎥3 survive US military strike on another drug-smuggling vessel JC Post",
@@ -1465,8 +1620,8 @@
         },
         {
           "id": "f27272434905",
-          "sourceLabel": "Google News — Yemen / Red Sea",
-          "sourceName": "Google News — Yemen / Red Sea",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
           "sourceType": "middle-east-conflict",
           "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - ANI News",
           "summary": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions ANI News",
@@ -1483,72 +1638,6 @@
           "credit": {
             "sourceId": "google_news_yemen_red_sea",
             "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1fa8444699dcd386",
-      "title": "Senate sinks $1.15 trillion defense bill - The Hill",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-20T08:38:00Z",
-      "lastSeen": "2026-12-20T08:38:00Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "cfb45306f2bd",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
-          "sourceType": "us-politics",
-          "title": "Senate sinks $1.15 trillion defense bill - The Hill",
-          "summary": "Senate sinks $1.15 trillion defense bill The Hill",
-          "summary_snippet": "Senate sinks $1.15 trillion defense bill The Hill",
-          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
-          "time": "2026-12-20T08:38:00Z",
-          "published_date": "2026-12-20T08:38:00Z",
-          "publishedDate": "2026-12-20T08:38:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_u_s_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "b3ff7f409455",
-          "sourceLabel": "Google News — U.S. Politics",
-          "sourceName": "Google News — U.S. Politics",
-          "sourceType": "us-politics",
-          "title": "Senate sinks $1.15 trillion defense bill - The Hill",
-          "summary": "Senate sinks $1.15 trillion defense bill The Hill",
-          "summary_snippet": "Senate sinks $1.15 trillion defense bill The Hill",
-          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczQ?oc=5",
-          "time": "2026-12-20T08:38:00Z",
-          "published_date": "2026-12-20T08:38:00Z",
-          "publishedDate": "2026-12-20T08:38:00Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_u_s_politics",
-            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -2473,6 +2562,40 @@
           "sourceLabel": "U.S. Department of War (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "638d8cee17fa8289",
+      "title": "Minister of Foreign Affairs George Gerapetritis’ statement upon arrival at the Meeting of NATO Ministers of Foreign Affairs (Brussels, 02.12.2026) - Hellenic Republic - Ministry of Foreign Affairs - Hellenic Republic - Ministry of Foreign Affairs",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "lastSeen": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcHdIMjJfTTdtVUM2M09fbEk3QVJ2azhwWXB4UGZMSzlsY1RnemlKLWNLTUdmNlk5MWYwU2hxWjhaekFYeW95Y0lueGlkR1FadXBIYkhRbng1NFllQ1NReGZIc193V0EwRVkyTmk1UEp4OVpOdWZxMFd3N2txNW8zRERBR1NjN3BqenZ4UjE3M2s2eWpVa2U5NWJwMkxPb0ltR2VDSnYtT29hbjlNSjgxaS1kLUVMaF92S2FlZVBLMkpiV3hTdmZtQ1l3bkt3NmNaQlBNWngxVERZNDNhbXZlOEVSaUpnbEdBaDBtMzI0eTZwaGtXWEcwcg?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Minister of Foreign Affairs George Gerapetritis’ statement upon arrival at the Meeting of NATO Ministers of Foreign Affairs (Brussels, 02.12.2026) - Hellenic Republic - Ministry of Foreign Affairs - Hellenic Republic - Ministry of Foreign Affairs",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcHdIMjJfTTdtVUM2M09fbEk3QVJ2azhwWXB4UGZMSzlsY1RnemlKLWNLTUdmNlk5MWYwU2hxWjhaekFYeW95Y0lueGlkR1FadXBIYkhRbng1NFllQ1NReGZIc193V0EwRVkyTmk1UEp4OVpOdWZxMFd3N2txNW8zRERBR1NjN3BqenZ4UjE3M2s2eWpVa2U5NWJwMkxPb0ltR2VDSnYtT29hbjlNSjgxaS1kLUVMaF92S2FlZVBLMkpiV3hTdmZtQ1l3bkt3NmNaQlBNWngxVERZNDNhbXZlOEVSaUpnbEdBaDBtMzI0eTZwaGtXWEcwcg?oc=5",
+          "published_date": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "time": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Hellenic Republic - Ministry of Foreign Affairs",
+          "summary": "Fallback discovery via Google News RSS; publisher: Hellenic Republic - Ministry of Foreign Affairs",
+          "source": "Hellenic Republic - Ministry of Foreign Affairs",
+          "sourceLabel": "Hellenic Republic - Ministry of Foreign Affairs",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
