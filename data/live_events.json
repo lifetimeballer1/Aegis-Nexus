@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:55:59.146560Z",
+  "updatedAt": "2026-12-21T00:03:33.102462Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
@@ -8,7 +8,7 @@
       "title": "Green forest fire notification in South Sudan",
       "category": "general",
       "confidence": "low",
-      "reportCount": 6,
+      "reportCount": 7,
       "sourceCount": 1,
       "sources": [
         "gdacs.org"
@@ -20,6 +20,7 @@
       "lastSeen": "2026-12-20T20:01:25Z",
       "urls": [
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034672",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034671",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034670",
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
@@ -29,8 +30,8 @@
       "reports": [
         {
           "id": "7dd8e4b9f260",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -40,6 +41,29 @@
           "time": "2026-12-20T20:01:25Z",
           "published_date": "2026-12-20T20:01:25Z",
           "publishedDate": "2026-12-20T20:01:25Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "874bf43d416d",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in South Sudan",
+          "summary": "On 12/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+          "summary_snippet": "On 12/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034672",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034672",
+          "time": "2026-12-20T16:36:57Z",
+          "published_date": "2026-12-20T16:36:57Z",
+          "publishedDate": "2026-12-20T16:36:57Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -172,7 +196,7 @@
       "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
       "category": "political",
       "confidence": "moderate",
-      "reportCount": 4,
+      "reportCount": 5,
       "sourceCount": 2,
       "sources": [
         "news.google.com",
@@ -186,6 +210,7 @@
       "urls": [
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
         "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5",
         "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
         "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131"
       ],
@@ -215,14 +240,37 @@
         },
         {
           "id": "0ba95ce1f2db",
-          "sourceLabel": "Google News — CNN Politics",
-          "sourceName": "Google News — CNN Politics",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
           "sourceType": "us-politics",
           "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
           "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
           "summary_snippet": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
           "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JnTFJ1akd4aWM2dkZ6OEFPdWVPc1VsaDdMX3RPb21fbEY2QnFyeEdLTng0TnZQVmhiS1Z6cmNrZ1o1dG1aUmpfYzZpMC1DcGZzT2Z6LUJhMFlRcGZ4SWZzamJrY0t4Z09ZZThMbnZCWThfMnJneThJeWphRzc1MEdXOA?oc=5",
+          "time": "2026-12-20T17:25:06Z",
+          "published_date": "2026-12-20T17:25:06Z",
+          "publishedDate": "2026-12-20T17:25:06Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_cnn_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=site%3Acnn.com+politics+Trump+Congress+Senate+White+House+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "a077637516fb",
+          "sourceLabel": "Google News — CNN Politics",
+          "sourceName": "Google News — CNN Politics",
+          "sourceType": "us-politics",
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
+          "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "summary_snippet": "One killed after Hezbollah stages largest anti-government rally yet in Beirut CNN",
+          "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5",
           "time": "2026-12-20T17:25:06Z",
           "published_date": "2026-12-20T17:25:06Z",
           "publishedDate": "2026-12-20T17:25:06Z",
@@ -261,8 +309,8 @@
         },
         {
           "id": "5a94b87459d5",
-          "sourceLabel": "CNA World",
-          "sourceName": "CNA World",
+          "sourceLabel": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
+          "sourceName": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
           "sourceType": "news",
           "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
           "summary": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
@@ -289,7 +337,7 @@
       "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
       "category": "general",
       "confidence": "moderate",
-      "reportCount": 4,
+      "reportCount": 3,
       "sourceCount": 2,
       "sources": [
         "aljazeera.com",
@@ -300,13 +348,12 @@
         "uk",
         "ukraine"
       ],
-      "firstSeen": "2026-12-20T11:05:40Z",
+      "firstSeen": "2026-12-20T11:39:15Z",
       "lastSeen": "2026-12-20T13:05:44Z",
       "urls": [
         "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanlfYVp3UEFiZWZsRlB6Qi1ZY3ZmNTV2aWxlNW5qVFhRd1NIaHlLUEZweEl4cXJvMV85TlNETFhJRHA1a3FfYV8xZVRoV3hfT1pMbzhINEkyc3NHTll0SGotMHZRdHpCeEZiXy0tbVN3QzQ1MWR6OHFCajZfZVlrZjVTaWd5eGpsX3BtdWk0QWREbXJOTk1nZUNyZ2NvMUZFZnRz?oc=5"
       ],
       "reports": [
         {
@@ -334,8 +381,8 @@
         },
         {
           "id": "fa7f720c6b00",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUJFRFA2c3JkV3VzVHI1QUt1UmVqX0RvaXFNOG5MeWpZWm5wWmpfdTJzZjNjcWNJMWJiN3l1UlV0eGM5Z2xFNnRhY1k1cHRhMHRwRHUzMnVSOWlQOHA4ejR3THNTOFRzZ1M5Tm1NSTNpaHpnQl9MN2d6dWlvcE5od2R3QU1uVEE0OFFOTlhVVnQ0RHExT1pQcWZGU3Y5ZlcyN2JFVjhuczAyN3V2dXdN?oc=5",
           "sourceType": "europe-conflict",
           "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AsiaOne.com",
           "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AsiaOne.com",
@@ -368,29 +415,6 @@
           "time": "2026-12-20T11:39:15Z",
           "published_date": "2026-12-20T11:39:15Z",
           "publishedDate": "2026-12-20T11:39:15Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "22c1f6c691b6",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
-          "sourceType": "europe-conflict",
-          "title": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles - ASHARQ AL-AWSAT English",
-          "summary": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles ASHARQ AL-AWSAT English",
-          "summary_snippet": "Russia Kills 4 in Ukraine as Kyiv Attacks Crimea’s Kerch Bridge with 200 Drones and Missiles ASHARQ AL-AWSAT English",
-          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXQ5QXBNeDhlYUp0NW02UkJENFRhV1hWU0lxY3dpem5OcHZwOUdFaFNWNS1GcXpyZm85MmcydGU4dTNFZXdjN1lBTG52NXk0cDNWb3ZVYkdfU01sTzE2MXRWUml3OFdlZkhXM1NHZ0xKR3dBNGp1VmtHUmtla2hIMk4waklQX2ZTSWVwbGl4ZFhhTnVDbGQtMnUyNkpJdlFsaFFzQkwxTHFuaUFBVkF3cEMtWE1pTzRrQ0QxdkxlclJLWDRIM180TURB?oc=5",
-          "time": "2026-12-20T11:05:40Z",
-          "published_date": "2026-12-20T11:05:40Z",
-          "publishedDate": "2026-12-20T11:05:40Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
@@ -468,95 +492,67 @@
       ]
     },
     {
-      "id": "0d6e02a92592bc61",
-      "title": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack - Newsweek",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 3,
-      "sourceCount": 1,
+      "id": "c739ce05bcd5bd10",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets - The Guardian",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
       "sources": [
-        "news.google.com"
+        "news.google.com",
+        "theguardian.com"
       ],
-      "anchors": [
-        "france",
-        "russia",
-        "uk",
-        "ukraine"
-      ],
-      "firstSeen": "2026-12-20T10:45:35Z",
-      "lastSeen": "2026-12-20T11:44:00Z",
+      "anchors": [],
+      "firstSeen": "2026-12-20T20:29:16Z",
+      "lastSeen": "2026-12-20T20:40:00Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk4zZU9IVjV1ZXJkaE5VS1lqRXVKS09fa0plRTA5OHNDV3hKU1FrcERhSktoRDN4YlVZOTItTWsyWHV0SVF0dWJZMnZ2V28wTW1KMDZERkRDX2FVUncyRndPSDRaMjZkVGRWN29WMmNZa0NvMjg4WFJuUk90M2VwOW5qVW5IaHU3QUhaQlJsOHNqZ0NN?oc=5",
+        "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets"
       ],
       "reports": [
         {
-          "id": "19234d3316b3",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
-          "sourceType": "europe-conflict",
-          "title": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack - Newsweek",
-          "summary": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack Newsweek",
-          "summary_snippet": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack Newsweek",
-          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
-          "time": "2026-12-20T11:44:00Z",
-          "published_date": "2026-12-20T11:44:00Z",
-          "publishedDate": "2026-12-20T11:44:00Z",
-          "tag": "Breaking",
+          "id": "70f4ebda2c38",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets - The Guardian",
+          "summary": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets The Guardian",
+          "summary_snippet": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk4zZU9IVjV1ZXJkaE5VS1lqRXVKS09fa0plRTA5OHNDV3hKU1FrcERhSktoRDN4YlVZOTItTWsyWHV0SVF0dWJZMnZ2V28wTW1KMDZERkRDX2FVUncyRndPSDRaMjZkVGRWN29WMmNZa0NvMjg4WFJuUk90M2VwOW5qVW5IaHU3QUhaQlJsOHNqZ0NN?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk4zZU9IVjV1ZXJkaE5VS1lqRXVKS09fa0plRTA5OHNDV3hKU1FrcERhSktoRDN4YlVZOTItTWsyWHV0SVF0dWJZMnZ2V28wTW1KMDZERkRDX2FVUncyRndPSDRaMjZkVGRWN29WMmNZa0NvMjg4WFJuUk90M2VwOW5qVW5IaHU3QUhaQlJsOHNqZ0NN?oc=5",
+          "time": "2026-12-20T20:40:00Z",
+          "published_date": "2026-12-20T20:40:00Z",
+          "publishedDate": "2026-12-20T20:40:00Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "8e7d05c4d88e",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Ukraine stages new attack on Crimea bridge: Russia - Times of Malta",
-          "summary": "Ukraine stages new attack on Crimea bridge: Russia Times of Malta",
-          "summary_snippet": "Ukraine stages new attack on Crimea bridge: Russia Times of Malta",
-          "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzZtcHVMVnJaZEJQU1pfOXdBVy03dVdnSllUbkFPV2tNUDJBcHBzV3NnS3l3NkxfVjhMaDd0YTJUb1RfTDVHVUttSUd0dW04YUxLTmV2TE8tUVpsY2lYWGZjX3I5akZ4Skx1bENiUmJRX3JZbXBlelJXVnRhR09tOURWdFhyeE81Wk5EN0F0RGQ?oc=5",
-          "time": "2026-12-20T11:00:00Z",
-          "published_date": "2026-12-20T11:00:00Z",
-          "publishedDate": "2026-12-20T11:00:00Z",
-          "tag": "Breaking",
+          "id": "cd2e3d6ff8db",
+          "sourceLabel": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "sourceName": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "sourceType": "international",
+          "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+          "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicl",
+          "summary_snippet": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicl",
+          "source": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "time": "2026-12-20T20:29:16Z",
+          "published_date": "2026-12-20T20:29:16Z",
+          "publishedDate": "2026-12-20T20:29:16Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "0c7a037a9198",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires - France 24",
-          "summary": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires France 24",
-          "summary_snippet": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires France 24",
-          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk9FRmp4OEF2NXluSGdOdmJqcTh1NHNVYTdicml0T3FOczEtU1VQMVNHc3RhelhwaFRfWHVjRFU2eUQ1YUtHaWpRaW5rTS1jLTNTck5nRTBuQ0tIMUVRLW5BRTYzZ242R2RVX0VyNmdJOGlZeEpFVThaLS1ycGxmazJOaGdrbEJsWXhROWZzTQ?oc=5",
-          "time": "2026-12-20T10:45:35Z",
-          "published_date": "2026-12-20T10:45:35Z",
-          "publishedDate": "2026-12-20T10:45:35Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
             "feedFormat": "rss"
           }
         }
@@ -583,8 +579,8 @@
       "reports": [
         {
           "id": "2b6f94d278f2",
-          "sourceLabel": "Guardian World",
-          "sourceName": "Guardian World",
+          "sourceLabel": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+          "sourceName": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
           "sourceType": "international",
           "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
           "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought th",
@@ -606,8 +602,8 @@
         },
         {
           "id": "5f3a37a754ab",
-          "sourceLabel": "Google News — U.S. Politics",
-          "sourceName": "Google News — U.S. Politics",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5",
           "sourceType": "us-politics",
           "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill - The Guardian",
           "summary": "Mike Johnson defends decision to override Trump veto of Epstein files bill The Guardian",
@@ -653,8 +649,8 @@
       "reports": [
         {
           "id": "7b240cb6d544",
-          "sourceLabel": "DW World",
-          "sourceName": "DW World",
+          "sourceLabel": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+          "sourceName": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
           "sourceType": "international",
           "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
           "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
@@ -839,6 +835,73 @@
       ]
     },
     {
+      "id": "ba09c433ba64afb1",
+      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat - The Guardian",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "theguardian.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-20T15:33:41Z",
+      "lastSeen": "2026-12-20T15:35:00Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hzSVZDcTh6M0ZDZjhYWWo0eE5jVGNLOXgyRnZSRDY1QWJhQXlKSlY3SEMtbklQTEZsWFRfZzc0bGE4eE9iQ1hFaTdKckFqbmJzNkQ0cl9yVVFVSFlYLWpMNGxHQUtlOFVtdlRSZkJCNXV1TXhoV21oRk1JekZfbnZTVGI5OG9ldGRMM1hGNlVlZ2JhMnNlVDYxSUU?oc=5",
+        "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role"
+      ],
+      "reports": [
+        {
+          "id": "80b93d3a1c98",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "Haley Stevens says she would consider working for Trump despite being a Democrat - The Guardian",
+          "summary": "Haley Stevens says she would consider working for Trump despite being a Democrat The Guardian",
+          "summary_snippet": "Haley Stevens says she would consider working for Trump despite being a Democrat The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hzSVZDcTh6M0ZDZjhYWWo0eE5jVGNLOXgyRnZSRDY1QWJhQXlKSlY3SEMtbklQTEZsWFRfZzc0bGE4eE9iQ1hFaTdKckFqbmJzNkQ0cl9yVVFVSFlYLWpMNGxHQUtlOFVtdlRSZkJCNXV1TXhoV21oRk1JekZfbnZTVGI5OG9ldGRMM1hGNlVlZ2JhMnNlVDYxSUU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hzSVZDcTh6M0ZDZjhYWWo0eE5jVGNLOXgyRnZSRDY1QWJhQXlKSlY3SEMtbklQTEZsWFRfZzc0bGE4eE9iQ1hFaTdKckFqbmJzNkQ0cl9yVVFVSFlYLWpMNGxHQUtlOFVtdlRSZkJCNXV1TXhoV21oRk1JekZfbnZTVGI5OG9ldGRMM1hGNlVlZ2JhMnNlVDYxSUU?oc=5",
+          "time": "2026-12-20T15:35:00Z",
+          "published_date": "2026-12-20T15:35:00Z",
+          "publishedDate": "2026-12-20T15:35:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "e5b1ccedca7d",
+          "sourceLabel": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+          "sourceName": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+          "sourceType": "international",
+          "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+          "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new interview. “If I can make a difference, if I’m called and asked – I’m going to weigh it out,” Stevens told the cab",
+          "summary_snippet": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new interview. “If I can make a difference, if I’m called and asked – I’m going to weigh it out,” Stevens told the cab",
+          "source": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+          "time": "2026-12-20T15:33:41Z",
+          "published_date": "2026-12-20T15:33:41Z",
+          "publishedDate": "2026-12-20T15:33:41Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
       "id": "b440067c23246cf9",
       "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
       "category": "political",
@@ -949,8 +1012,8 @@
         },
         {
           "id": "ab8e25066156",
-          "sourceLabel": "Google News — Mexico Cartel Conflict",
-          "sourceName": "Google News — Mexico Cartel Conflict",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
           "sourceType": "americas-conflict",
           "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’ - The Guardian",
           "summary": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’ The Guardian",
@@ -1072,12 +1135,12 @@
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
           "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
           "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
-          "sourceLabel": "Al Jazeera",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback",
           "id": "4f228f21ec47",
-          "sourceName": "Al Jazeera",
+          "sourceName": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZWbkxlS0xsVmtwTGY2WkpnQUdhUUxaUWpQcW82aWFiNkNIWTVXX29sSlhYZmRFY1FGOVFhZ1VzMHdMV3VKVDdsNTFjRjVGRGhlMGo1OG1DRy1jZ2lBMjVicnROejZFZzFDLUlaX2ZRZ0dQVTVQUE8tY0VwWWFNWkNJa1ZTWmdDTkM4TGVraEFLSlhBY1gwY0RvcHpEWTlDdk9VVGd4RXNoRmJnWHfSAbMBQVVfeXFMTUdaSFhyYnRKMEVfNVdnSF9MeEduWjh6VlFMbkxaQ0l2UVk3RnRSRGVyenRYNzg3SnVpYXNSLUNXOW1LbkFSXzZwdFhjS1lnMENtd2pRMzRNZ3B0TEpDZ0hRLTZVbUVDNmFqZENvUlpQa1ZsRWpIeTlsRUs0R3lSNk1XYUloa1ZsNlRHTkpJc2pFeFh4TDVFUmcxeEszc3VRdWNyQTZnY0ltS0xCRnhUMERwV1U?oc=5",
           "publishedDate": "2026-12-20T13:18:49Z",
           "tag": "World",
           "confidence": "DEVELOPING",
@@ -1346,55 +1409,6 @@
       ]
     },
     {
-      "id": "3a2aee6891de1a87",
-      "title": "Remarks at a UN Security Council Briefing on Venezuela - United States Mission to the United Nations (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "united states",
-        "venezuela"
-      ],
-      "firstSeen": "Fri, 24 Oct 2025 07:00:00 GMT",
-      "lastSeen": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Remarks at a UN Security Council Briefing on Venezuela - United States Mission to the United Nations (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFJaUjMzOUJVR1Jlc05SWmgwODFtbjFpZ2FYSVIyNVMzNXRBOHlwWTZ3ZDNYekRyQW5wbmJjTS1pcVhWUmItYlhsS0hpRjdvRDJwN3VMTVRwVmRtaDJ2Mm00RjZCTUZUbDhMWjhpWHVDTGs1QnZHX01nMHlzYThoVmNtdGpBdURiMDBGLQ?oc=5",
-          "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "time": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "source": "United States Mission to the United Nations (.gov)",
-          "sourceLabel": "United States Mission to the United Nations (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "Remarks at a UN Security Council Briefing on the United Nations Organization - United States Mission to the United Nations (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0c2ME4zT1prZjNHU3YwOEh0S3pId25hakM5cWU4QS1PcnFJS2NKR3ZGTmZkSmtPd1ItZ0hMN3RvcXluU3BWRUtMVE9KZEp3TkRSM1pON2pvOGxlTWtORy1mTlFUb2RUMkUyMEJjNEhDRzJkdXR0UG5LQ1RpY1JpNVBEbjJQMjdXLTkybWQ4RWdNUmNveHcwWFBncjVvX3Z6MTZaZzVZcw?oc=5",
-          "published_date": "Fri, 24 Oct 2025 07:00:00 GMT",
-          "time": "Fri, 24 Oct 2025 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: United States Mission to the United Nations (.gov)",
-          "source": "United States Mission to the United Nations (.gov)",
-          "sourceLabel": "United States Mission to the United Nations (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "7b6902e657dd2984",
       "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
       "category": "diplomatic",
@@ -1442,6 +1456,75 @@
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "b1510cf06c67b67a",
+      "title": "Mogadishu Warns of Foreign Plots to Divide National Army, Accuses Rivals of Aiding Al-Shabaab - FTL Somalia",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "mali",
+        "somalia"
+      ],
+      "firstSeen": "2026-12-20T21:27:16Z",
+      "lastSeen": "2026-12-20T22:30:18Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVI4dDR4X3p5aWdyZ0ZjaTVpei1pakYzR3V1ZUJaa0VfQU9hbnpqcTM4TVBGTFo1anBmMnNQRjNaX1BlMkVraDRLb2dHMF9fSlRCU3liNHRiVk05dF9WQWNtejIzeEhyNF9wWU1MYlZmUkJ6SEhoVXl0R1UtVURRSkgxVU9XNm83WDFBWkFpWGpnU3RVcFFUazJKcTJWcy1VX0tZcHNQb1l6S1N3Y0tzOUs3WjZDSzQ?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE43WU80SHR1U2xTUHdpNmg0Z0ViYWtLOExDUHd5c05zRTU3aFR4b0tVLTNBV29Gbmxmb3JiaGV5VkJpRTVULVZQNUpESXIwZm1TSVRLenljZXFkOGpBeHhDX3Z3ejQyOUNiMWpVXzlpR2tHN19mZFlOUQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "aa950d585056",
+          "sourceLabel": "Google News — Somalia Security",
+          "sourceName": "Google News — Somalia Security",
+          "sourceType": "africa-conflict",
+          "title": "Mogadishu Warns of Foreign Plots to Divide National Army, Accuses Rivals of Aiding Al-Shabaab - FTL Somalia",
+          "summary": "Mogadishu Warns of Foreign Plots to Divide National Army, Accuses Rivals of Aiding Al-Shabaab FTL Somalia",
+          "summary_snippet": "Mogadishu Warns of Foreign Plots to Divide National Army, Accuses Rivals of Aiding Al-Shabaab FTL Somalia",
+          "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVI4dDR4X3p5aWdyZ0ZjaTVpei1pakYzR3V1ZUJaa0VfQU9hbnpqcTM4TVBGTFo1anBmMnNQRjNaX1BlMkVraDRLb2dHMF9fSlRCU3liNHRiVk05dF9WQWNtejIzeEhyNF9wWU1MYlZmUkJ6SEhoVXl0R1UtVURRSkgxVU9XNm83WDFBWkFpWGpnU3RVcFFUazJKcTJWcy1VX0tZcHNQb1l6S1N3Y0tzOUs3WjZDSzQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVI4dDR4X3p5aWdyZ0ZjaTVpei1pakYzR3V1ZUJaa0VfQU9hbnpqcTM4TVBGTFo1anBmMnNQRjNaX1BlMkVraDRLb2dHMF9fSlRCU3liNHRiVk05dF9WQWNtejIzeEhyNF9wWU1MYlZmUkJ6SEhoVXl0R1UtVURRSkgxVU9XNm83WDFBWkFpWGpnU3RVcFFUazJKcTJWcy1VX0tZcHNQb1l6S1N3Y0tzOUs3WjZDSzQ?oc=5",
+          "time": "2026-12-20T22:30:18Z",
+          "published_date": "2026-12-20T22:30:18Z",
+          "publishedDate": "2026-12-20T22:30:18Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_somalia_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "8f2cec25618c",
+          "sourceLabel": "Google News — Somalia Security",
+          "sourceName": "Google News — Somalia Security",
+          "sourceType": "africa-conflict",
+          "title": "Somalia warns of outside plans to weaken Somali National Army - DNE Africa",
+          "summary": "Somalia warns of outside plans to weaken Somali National Army DNE Africa",
+          "summary_snippet": "Somalia warns of outside plans to weaken Somali National Army DNE Africa",
+          "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43WU80SHR1U2xTUHdpNmg0Z0ViYWtLOExDUHd5c05zRTU3aFR4b0tVLTNBV29Gbmxmb3JiaGV5VkJpRTVULVZQNUpESXIwZm1TSVRLenljZXFkOGpBeHhDX3Z3ejQyOUNiMWpVXzlpR2tHN19mZFlOUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43WU80SHR1U2xTUHdpNmg0Z0ViYWtLOExDUHd5c05zRTU3aFR4b0tVLTNBV29Gbmxmb3JiaGV5VkJpRTVULVZQNUpESXIwZm1TSVRLenljZXFkOGpBeHhDX3Z3ejQyOUNiMWpVXzlpR2tHN19mZFlOUQ?oc=5",
+          "time": "2026-12-20T21:27:16Z",
+          "published_date": "2026-12-20T21:27:16Z",
+          "publishedDate": "2026-12-20T21:27:16Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_somalia_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
         }
       ]
     },
@@ -1572,72 +1655,6 @@
           "credit": {
             "sourceId": "google_news_joint_task_force_western_hemisphere",
             "sourceUrl": "https://news.google.com/rss/search?q=%22Joint+Task+Force+Western+Hemisphere%22+cartel+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e57f7ff6d4afa0ef",
-      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - ANI News",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-20T10:18:00Z",
-      "lastSeen": "2026-12-20T10:18:00Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "b05c8adccbd2",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
-          "sourceType": "middle-east-conflict",
-          "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - ANI News",
-          "summary": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions ANI News",
-          "summary_snippet": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions ANI News",
-          "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
-          "time": "2026-12-20T10:18:00Z",
-          "published_date": "2026-12-20T10:18:00Z",
-          "publishedDate": "2026-12-20T10:18:00Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_yemen_red_sea",
-            "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f27272434905",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
-          "sourceType": "middle-east-conflict",
-          "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - ANI News",
-          "summary": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions ANI News",
-          "summary_snippet": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions ANI News",
-          "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVmRlamEwRzJVSnpSeEZhWFlXc0xDRm1waFNxeVBMbDZMcl82ODU5WS12aFdrdlVDTloxamx5VC01U21kLThxQmFaQkVQelBiU2xza1pPTm5MUm1ObnRVZ3BZNEQxUjU1QkpWMnF3eGNxc0FFQmhEbTN5Wk9aNFJYdlFHdDhzT0JjQW16d3dxWWo5ZFZQR1dOX0pzT1VMemtTOVJTTjlQLV81SWRRU201VUo3XzRXTnUyX3hab2tkWFFmSVF3ajJ2T19LZVlSb2xWanU4eUVWWjB1V0dhNlZKUG1GcGNFV0xYQTgyWVRn?oc=5",
-          "time": "2026-12-20T10:18:00Z",
-          "published_date": "2026-12-20T10:18:00Z",
-          "publishedDate": "2026-12-20T10:18:00Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_yemen_red_sea",
-            "sourceUrl": "https://news.google.com/rss/search?q=Yemen+Houthis+Red+Sea+shipping+missile+drone+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1912,33 +1929,35 @@
       ]
     },
     {
-      "id": "ddc0b2071b562d74",
-      "title": "NASA Data Clinches First-of-Its-Kind Stellar Merger - NASA Science (.gov)",
-      "category": "general",
+      "id": "17e4945003d7d5d2",
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan - UN Peacekeeping",
+      "category": "conflict",
       "confidence": "low",
       "reportCount": 1,
       "sourceCount": 1,
       "sources": [
         "news.google.com"
       ],
-      "anchors": [],
-      "firstSeen": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "anchors": [
+        "israel"
+      ],
+      "firstSeen": "Wed, 16 Dec 2026 22:21:11 GMT",
+      "lastSeen": "Wed, 16 Dec 2026 22:21:11 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2laNmRKR1dXdHZRcHFqSXB3R1h6X1A4alFnOVVqMDNCZE1VZV91NTFuTUlMcEI5UUNleG9BZUw4eDVucHFLblN2TkRiVk13THNabjdNT2txY1FYekp5cHNMSnotc2o5Mk1iRzFndXZjazVVMzZ4Y1hHZTFrOWQ2VVdoRFZLT3ByRXh1alZZNDNGSDIyTEE?oc=5"
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjF2M2xQdUVQMmtxSVUyR2VyNURPUWx0anhjdjd0YkxSdTJqdjlKMmZWSUduYzg0bTZ4Y1FTb09KRW9qdl9Ka19odFB6dW9sSUdON0xaNjZNMXB0d3JZbF9hRUVqWnVUeXphWUl4SEx0MW5zTllqQnZ6YV9rdmh4clhxWkYwY254YWRCVGdIQkhuTzF6NXRIVUdWOTJtUWUzMHVDUTI2TVRFSDhrTjNISnlHdkJfLTA3VEhzc2YxMkt3UU0?oc=5"
       ],
       "reports": [
         {
-          "title": "NASA Data Clinches First-of-Its-Kind Stellar Merger - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2laNmRKR1dXdHZRcHFqSXB3R1h6X1A4alFnOVVqMDNCZE1VZV91NTFuTUlMcEI5UUNleG9BZUw4eDVucHFLblN2TkRiVk13THNabjdNT2txY1FYekp5cHNMSnotc2o5Mk1iRzFndXZjazVVMzZ4Y1hHZTFrOWQ2VVdoRFZLT3ByRXh1alZZNDNGSDIyTEE?oc=5",
-          "published_date": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "time": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
+          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan - UN Peacekeeping",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjF2M2xQdUVQMmtxSVUyR2VyNURPUWx0anhjdjd0YkxSdTJqdjlKMmZWSUduYzg0bTZ4Y1FTb09KRW9qdl9Ka19odFB6dW9sSUdON0xaNjZNMXB0d3JZbF9hRUVqWnVUeXphWUl4SEx0MW5zTllqQnZ6YV9rdmh4clhxWkYwY254YWRCVGdIQkhuTzF6NXRIVUdWOTJtUWUzMHVDUTI2TVRFSDhrTjNISnlHdkJfLTA3VEhzc2YxMkt3UU0?oc=5",
+          "published_date": "Wed, 16 Dec 2026 22:21:11 GMT",
+          "time": "Wed, 16 Dec 2026 22:21:11 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UN Peacekeeping",
+          "summary": "Fallback discovery via Google News RSS; publisher: UN Peacekeeping",
+          "source": "UN Peacekeeping",
+          "sourceLabel": "UN Peacekeeping",
           "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
+          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
