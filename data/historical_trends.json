@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:54:47.233926Z",
+  "updatedAt": "2026-12-22T09:42:49.179974Z",
   "availableSamples": 288,
-  "availableHours": 2101.2,
+  "availableHours": 2103.6,
   "series": [
-    {
-      "updatedAt": "2026-10-09T01:25:47.126974Z",
-      "tension": 38,
-      "delta": 1.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-10-09T07:36:17.028549Z",
       "tension": 39,
@@ -1443,47 +1437,47 @@
       "tension": 38,
       "delta": 1.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-22T09:42:49.179974Z",
+      "tension": 37,
+      "delta": -1.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": true,
-      "samples": 2,
-      "start": "2026-12-21T21:43:13.443410Z",
-      "end": "2026-12-22T02:54:47.233926Z",
-      "startTension": 37,
-      "endTension": 38,
-      "delta": 1.0,
-      "trend": "STABLE"
+      "available": false,
+      "reason": "Only 1 samples in requested window"
     },
     "24h": {
       "available": true,
       "samples": 4,
-      "start": "2026-12-21T05:21:09.773162Z",
-      "end": "2026-12-22T02:54:47.233926Z",
-      "startTension": 38,
-      "endTension": 38,
+      "start": "2026-12-21T13:13:47.619305Z",
+      "end": "2026-12-22T09:42:49.179974Z",
+      "startTension": 37,
+      "endTension": 37,
       "delta": 0.0,
       "trend": "STABLE"
     },
     "7d": {
       "available": true,
-      "samples": 29,
+      "samples": 30,
       "start": "2026-12-15T22:16:36.519020Z",
-      "end": "2026-12-22T02:54:47.233926Z",
+      "end": "2026-12-22T09:42:49.179974Z",
       "startTension": 39,
-      "endTension": 38,
-      "delta": -1.0,
-      "trend": "STABLE"
+      "endTension": 37,
+      "delta": -2.0,
+      "trend": "DOWN"
     },
     "30d": {
       "available": true,
       "samples": 77,
-      "start": "2026-11-22T07:39:39.388940Z",
-      "end": "2026-12-22T02:54:47.233926Z",
+      "start": "2026-11-22T15:40:49.736419Z",
+      "end": "2026-12-22T09:42:49.179974Z",
       "startTension": 38,
-      "endTension": 38,
-      "delta": 0.0,
+      "endTension": 37,
+      "delta": -1.0,
       "trend": "STABLE"
     }
   }
