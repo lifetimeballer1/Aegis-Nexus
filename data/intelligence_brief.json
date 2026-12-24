@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T22:57:12.535535Z",
+  "updatedAt": "2026-12-24T03:15:58.768473Z",
   "method": "Deterministic prioritization of existing public Global Pulse artifacts; not a forecast or causal model.",
   "freshness": {
-    "snapshotUpdatedAt": "2026-12-23T21:10:16.963350+00:00",
-    "eventsUpdatedAt": "2026-12-23T21:10:19.620121Z",
+    "snapshotUpdatedAt": "2026-12-24T01:25:29.641770+00:00",
+    "eventsUpdatedAt": "2026-12-24T01:25:33.640722Z",
     "assessmentsUpdatedAt": "2026-09-10T03:03:12.655499Z"
   },
   "headline": {
@@ -12,6 +12,52 @@
     "description": "Highest-priority developments and attention indicators from the latest generated intelligence artifacts."
   },
   "topDevelopments": [
+    {
+      "id": "145df7e82ffbd8f6",
+      "title": "US-China trade truce extended by six months",
+      "category": "economic",
+      "confidence": "high",
+      "reportCount": 3,
+      "independentSourceCount": 3,
+      "sources": [
+        "bbc_world",
+        "al_jazeera",
+        "china_economy"
+      ],
+      "breaking": false,
+      "firstSeen": "2026-12-24T00:12:00Z",
+      "lastSeen": "2026-12-24T00:39:29Z"
+    },
+    {
+      "id": "933f6beaac23584b",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "independentSourceCount": 2,
+      "sources": [
+        "bbc_world",
+        "google_news_cnn_politics"
+      ],
+      "breaking": true,
+      "firstSeen": "2026-12-23T19:58:00Z",
+      "lastSeen": "2026-12-23T23:54:02Z"
+    },
+    {
+      "id": "d53755128ad0ab6a",
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue - Al Jazeera",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "independentSourceCount": 2,
+      "sources": [
+        "google_news_myanmar_civil_war",
+        "al_jazeera"
+      ],
+      "breaking": true,
+      "firstSeen": "2026-12-23T23:37:15Z",
+      "lastSeen": "2026-12-23T23:37:30Z"
+    },
     {
       "id": "ab61f23a31543f82",
       "title": "US contractor missing since 2022 is dead according to DNA provided by Taliban - The Guardian",
@@ -28,19 +74,35 @@
       "lastSeen": "2026-12-23T18:19:00Z"
     },
     {
-      "id": "d8afe8004ae0850c",
-      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-      "category": "conflict",
+      "id": "9e53ecf91db22f35",
+      "title": "US and China agree to extend trade truce for another six months",
+      "category": "economic",
       "confidence": "moderate",
-      "reportCount": 2,
+      "reportCount": 3,
+      "independentSourceCount": 3,
+      "sources": [
+        "guardian_world",
+        "google_news_cnn_politics",
+        "china_economy"
+      ],
+      "breaking": false,
+      "firstSeen": "2026-12-23T21:39:19Z",
+      "lastSeen": "2026-12-23T22:48:12Z"
+    },
+    {
+      "id": "a3729cf784c63b7f",
+      "title": "France advances 2027 presidential election by a week",
+      "category": "political",
+      "confidence": "moderate",
+      "reportCount": 3,
       "independentSourceCount": 2,
       "sources": [
-        "stars_stripes",
-        "guardian_world"
+        "cna_world",
+        "rfi_world"
       ],
-      "breaking": true,
-      "firstSeen": "2026-12-23T13:35:13Z",
-      "lastSeen": "2026-12-23T14:58:18Z"
+      "breaking": false,
+      "firstSeen": "2026-12-23T16:52:16Z",
+      "lastSeen": "2026-12-23T17:22:46Z"
     },
     {
       "id": "c1baba19e9d5dd23",
@@ -73,34 +135,18 @@
       "lastSeen": "2026-12-23T19:04:36Z"
     },
     {
-      "id": "a3729cf784c63b7f",
-      "title": "France advances 2027 presidential election by a week",
-      "category": "political",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "independentSourceCount": 2,
-      "sources": [
-        "cna_world",
-        "rfi_world"
-      ],
-      "breaking": false,
-      "firstSeen": "2026-12-23T16:52:16Z",
-      "lastSeen": "2026-12-23T17:22:46Z"
-    },
-    {
-      "id": "211a8e295b22dc80",
-      "title": "US forces strike alleged drug boat in Caribbean, killing 2 - AOL.com",
-      "category": "conflict",
+      "id": "b0e45d1034f0aafb",
+      "title": "Brazil police raid network suspected of planning violent attacks during Lula's inauguration",
+      "category": "general",
       "confidence": "low",
-      "reportCount": 3,
-      "independentSourceCount": 2,
+      "reportCount": 2,
+      "independentSourceCount": 1,
       "sources": [
-        "google_news_u_s_counter_cartel_operations",
-        "google_news_southcom"
+        "cna_world"
       ],
       "breaking": true,
-      "firstSeen": "2026-12-23T15:06:00Z",
-      "lastSeen": "2026-12-23T15:25:31Z"
+      "firstSeen": "2026-12-23T20:33:00Z",
+      "lastSeen": "2026-12-23T20:33:05Z"
     },
     {
       "id": "9dbe1492b2c609c1",
@@ -115,48 +161,6 @@
       "breaking": false,
       "firstSeen": "Fri, 18 Jul 2025 07:00:00 GMT",
       "lastSeen": "Tue, 23 Sep 2025 07:00:00 GMT"
-    },
-    {
-      "id": "40ac390b427c73c8",
-      "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples - Hartford Courant",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 4,
-      "independentSourceCount": 1,
-      "sources": [
-        "google_news_afghanistan_security"
-      ],
-      "breaking": false,
-      "firstSeen": "2026-12-23T15:17:48Z",
-      "lastSeen": "2026-12-23T16:08:43Z"
-    },
-    {
-      "id": "d9a6d4b9c16dd97e",
-      "title": "American detained in Afghanistan declared dead, US government says - WDAM-TV",
-      "category": "political",
-      "confidence": "low",
-      "reportCount": 3,
-      "independentSourceCount": 1,
-      "sources": [
-        "google_news_afghanistan_security"
-      ],
-      "breaking": false,
-      "firstSeen": "2026-12-23T16:33:23Z",
-      "lastSeen": "2026-12-23T19:26:00Z"
-    },
-    {
-      "id": "865c393d10369bdd",
-      "title": "Trump Warns Chip Export Bill Could Trigger China Trade War - Demokratis.co.id",
-      "category": "economic",
-      "confidence": "low",
-      "reportCount": 3,
-      "independentSourceCount": 1,
-      "sources": [
-        "china_economy"
-      ],
-      "breaking": false,
-      "firstSeen": "2026-12-23T15:47:03Z",
-      "lastSeen": "2026-12-23T19:25:00Z"
     }
   ],
   "watchlist": [
