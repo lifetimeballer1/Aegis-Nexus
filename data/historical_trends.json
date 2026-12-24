@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:06:06.998499Z",
+  "updatedAt": "2026-12-24T20:37:01.776324Z",
   "availableSamples": 288,
-  "availableHours": 2115.7,
+  "availableHours": 2116.9,
   "series": [
-    {
-      "updatedAt": "2026-10-12T23:48:38.256962Z",
-      "tension": 38,
-      "delta": -1.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-10-13T03:56:45.419170Z",
       "tension": 38,
@@ -1443,28 +1437,40 @@
       "tension": 39,
       "delta": 0.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2026-12-24T20:37:01.776324Z",
+      "tension": 39,
+      "delta": 0.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": false,
-      "reason": "Only 1 samples in requested window"
+      "available": true,
+      "samples": 2,
+      "start": "2026-12-24T15:06:06.998499Z",
+      "end": "2026-12-24T20:37:01.776324Z",
+      "startTension": 39,
+      "endTension": 39,
+      "delta": 0.0,
+      "trend": "STABLE"
     },
     "24h": {
       "available": true,
       "samples": 5,
-      "start": "2026-12-23T16:02:19.712036Z",
-      "end": "2026-12-24T15:06:06.998499Z",
-      "startTension": 37,
+      "start": "2026-12-23T21:10:19.800137Z",
+      "end": "2026-12-24T20:37:01.776324Z",
+      "startTension": 38,
       "endTension": 39,
-      "delta": 2.0,
-      "trend": "UP"
+      "delta": 1.0,
+      "trend": "STABLE"
     },
     "7d": {
       "available": true,
       "samples": 33,
-      "start": "2026-12-17T19:04:32.112198Z",
-      "end": "2026-12-24T15:06:06.998499Z",
+      "start": "2026-12-17T22:46:30.673303Z",
+      "end": "2026-12-24T20:37:01.776324Z",
       "startTension": 37,
       "endTension": 39,
       "delta": 2.0,
@@ -1473,8 +1479,8 @@
     "30d": {
       "available": true,
       "samples": 80,
-      "start": "2026-11-24T16:20:25.124169Z",
-      "end": "2026-12-24T15:06:06.998499Z",
+      "start": "2026-11-25T00:52:57.488447Z",
+      "end": "2026-12-24T20:37:01.776324Z",
       "startTension": 39,
       "endTension": 39,
       "delta": 0.0,
