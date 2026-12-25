@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:00:35.044112Z",
+  "updatedAt": "2026-12-25T23:43:25.865701Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
     {
-      "id": "dd5772a855aee96f",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "id": "e5b8761d1671565a",
+      "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
       "category": "general",
       "confidence": "high",
-      "reportCount": 4,
-      "sourceCount": 4,
+      "reportCount": 5,
+      "sourceCount": 5,
       "sources": [
+        "channelnewsasia.com",
         "bbc.co.uk",
         "aljazeera.com",
         "rfi.fr",
@@ -23,8 +24,9 @@
         "ukraine"
       ],
       "firstSeen": "2026-12-25T12:21:37Z",
-      "lastSeen": "2026-12-25T16:09:00Z",
+      "lastSeen": "2026-12-25T20:06:00Z",
       "urls": [
+        "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
         "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
         "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
         "https://www.rfi.fr/en/international/20261225-pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
@@ -32,9 +34,32 @@
       ],
       "reports": [
         {
+          "id": "f6f4e21ef107",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+          "summary": "Civilian suffering in Gaza, Sudan and Ukraine takes centre stage as Pope Leo XIV uses his Christmas blessing to urge an end to global conflict.",
+          "summary_snippet": "Civilian suffering in Gaza, Sudan and Ukraine takes centre stage as Pope Leo XIV uses his Christmas blessing to urge an end to global conflict.",
+          "source": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+          "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+          "time": "2026-12-25T20:06:00Z",
+          "published_date": "2026-12-25T20:06:00Z",
+          "publishedDate": "2026-12-25T20:06:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        },
+        {
           "id": "cb09c09c5035",
-          "sourceLabel": "BBC World",
-          "sourceName": "BBC World",
+          "sourceLabel": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
           "sourceType": "international",
           "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
           "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
@@ -56,8 +81,8 @@
         },
         {
           "id": "6ef23ac791b3",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
           "sourceType": "international",
           "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
           "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
@@ -204,6 +229,195 @@
       ]
     },
     {
+      "id": "d063c9d144599ef5",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 3,
+      "sourceCount": 2,
+      "sources": [
+        "theguardian.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato",
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-25T18:14:38Z",
+      "lastSeen": "2026-12-25T22:54:57Z",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEYzM01GT0ZBSFpQZUhRdGN4STFjcklVMEI2MDFHMTdKUFlKYVFDNDgxMkQyWmN0S1YwdFA4MWhKcEdKcUV1Wjd5dnZGa2lxNU9pNTZBeDFvZlZlN1V6c2FuRWY1Qmp2Zmx6SUd6UWR5d0tEMVRudERfQ29rRGxSRVdLVF9Gem10aS1RQjhYbS1QVzNzQy1YN2xaeXpiYnI4TVBXV093bHdBUnY1b2U0QkxLSXNUN00?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "f345eca18a9a",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
+          "sourceType": "international",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resultin",
+          "summary_snippet": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resultin",
+          "source": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "time": "2026-12-25T22:54:57Z",
+          "published_date": "2026-12-25T22:54:57Z",
+          "publishedDate": "2026-12-25T22:54:57Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "guardian_world",
+            "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "4809c12c6824",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland - The Independent",
+          "summary": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland The Independent",
+          "summary_snippet": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland The Independent",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
+          "time": "2026-12-25T21:06:00Z",
+          "published_date": "2026-12-25T21:06:00Z",
+          "publishedDate": "2026-12-25T21:06:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "fb0f2c48444e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEYzM01GT0ZBSFpQZUhRdGN4STFjcklVMEI2MDFHMTdKUFlKYVFDNDgxMkQyWmN0S1YwdFA4MWhKcEdKcUV1Wjd5dnZGa2lxNU9pNTZBeDFvZlZlN1V6c2FuRWY1Qmp2Zmx6SUd6UWR5d0tEMVRudERfQ29rRGxSRVdLVF9Gem10aS1RQjhYbS1QVzNzQy1YN2xaeXpiYnI4TVBXV093bHdBUnY1b2U0QkxLSXNUN00?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEYzM01GT0ZBSFpQZUhRdGN4STFjcklVMEI2MDFHMTdKUFlKYVFDNDgxMkQyWmN0S1YwdFA4MWhKcEdKcUV1Wjd5dnZGa2lxNU9pNTZBeDFvZlZlN1V6c2FuRWY1Qmp2Zmx6SUd6UWR5d0tEMVRudERfQ29rRGxSRVdLVF9Gem10aS1RQjhYbS1QVzNzQy1YN2xaeXpiYnI4TVBXV093bHdBUnY1b2U0QkxLSXNUN00?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine-Russia war latest: NATO to bolster eastern defences after ‘Russian missile’ shot down over Finland - Newswav",
+          "summary": "Ukraine-Russia war latest: NATO to bolster eastern defences after ‘Russian missile’ shot down over Finland Newswav",
+          "summary_snippet": "Ukraine-Russia war latest: NATO to bolster eastern defences after ‘Russian missile’ shot down over Finland Newswav",
+          "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEYzM01GT0ZBSFpQZUhRdGN4STFjcklVMEI2MDFHMTdKUFlKYVFDNDgxMkQyWmN0S1YwdFA4MWhKcEdKcUV1Wjd5dnZGa2lxNU9pNTZBeDFvZlZlN1V6c2FuRWY1Qmp2Zmx6SUd6UWR5d0tEMVRudERfQ29rRGxSRVdLVF9Gem10aS1RQjhYbS1QVzNzQy1YN2xaeXpiYnI4TVBXV093bHdBUnY1b2U0QkxLSXNUN00?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEYzM01GT0ZBSFpQZUhRdGN4STFjcklVMEI2MDFHMTdKUFlKYVFDNDgxMkQyWmN0S1YwdFA4MWhKcEdKcUV1Wjd5dnZGa2lxNU9pNTZBeDFvZlZlN1V6c2FuRWY1Qmp2Zmx6SUd6UWR5d0tEMVRudERfQ29rRGxSRVdLVF9Gem10aS1RQjhYbS1QVzNzQy1YN2xaeXpiYnI4TVBXV093bHdBUnY1b2U0QkxLSXNUN00?oc=5",
+          "time": "2026-12-25T18:14:38Z",
+          "published_date": "2026-12-25T18:14:38Z",
+          "publishedDate": "2026-12-25T18:14:38Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb074b77306e3aa1",
+      "title": "China warns of global economic chaos over US chip law - Tribune Online",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 3,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "bbc.co.uk"
+      ],
+      "anchors": [
+        "china"
+      ],
+      "firstSeen": "2026-12-25T14:01:20Z",
+      "lastSeen": "2026-12-25T17:48:40Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAY8BQVVfeXFMUEVFRWNJUlh0OHM1VEgtT0F0UmkwTjhXQS1YQUlqU3kxemU3NXlhWm1EMTBKZFhZSTVLQ3ZkTG1fWHZPQ0RCeU9BMVBMS3JCU1BBU2lkb1VIMGtfUWVmbTRfNFI2VnBFbWJrZ3pjc1lmWEpkdlBNelk1N2s2TElyTzhyZi16LU9IRUxVb0V5b2M?oc=5",
+        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      ],
+      "reports": [
+        {
+          "id": "8b9dc826ea2e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
+          "sourceType": "china-economics",
+          "title": "China warns of global economic chaos over US chip law - Tribune Online",
+          "summary": "China warns of global economic chaos over US chip law Tribune Online",
+          "summary_snippet": "China warns of global economic chaos over US chip law Tribune Online",
+          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
+          "time": "2026-12-25T17:48:40Z",
+          "published_date": "2026-12-25T17:48:40Z",
+          "publishedDate": "2026-12-25T17:48:40Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "d0865b1dda8a",
+          "sourceLabel": "Google News — China Economy / Trade",
+          "sourceName": "Google News — China Economy / Trade",
+          "sourceType": "china-economics",
+          "title": "China warns of global economic chaos over US chip law - Tribune Online",
+          "summary": "China warns of global economic chaos over US chip law Tribune Online",
+          "summary_snippet": "China warns of global economic chaos over US chip law Tribune Online",
+          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAY8BQVVfeXFMUEVFRWNJUlh0OHM1VEgtT0F0UmkwTjhXQS1YQUlqU3kxemU3NXlhWm1EMTBKZFhZSTVLQ3ZkTG1fWHZPQ0RCeU9BMVBMS3JCU1BBU2lkb1VIMGtfUWVmbTRfNFI2VnBFbWJrZ3pjc1lmWEpkdlBNelk1N2s2TElyTzhyZi16LU9IRUxVb0V5b2M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAY8BQVVfeXFMUEVFRWNJUlh0OHM1VEgtT0F0UmkwTjhXQS1YQUlqU3kxemU3NXlhWm1EMTBKZFhZSTVLQ3ZkTG1fWHZPQ0RCeU9BMVBMS3JCU1BBU2lkb1VIMGtfUWVmbTRfNFI2VnBFbWJrZ3pjc1lmWEpkdlBNelk1N2s2TElyTzhyZi16LU9IRUxVb0V5b2M?oc=5",
+          "time": "2026-12-25T17:48:40Z",
+          "published_date": "2026-12-25T17:48:40Z",
+          "publishedDate": "2026-12-25T17:48:40Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "90aff02431b9",
+          "sourceLabel": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "sourceType": "international",
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "summary_snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "source": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-25T14:01:20Z",
+          "published_date": "2026-12-25T14:01:20Z",
+          "publishedDate": "2026-12-25T14:01:20Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
       "id": "e03e980586934c70",
       "title": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil - Middle East Eye",
       "category": "general",
@@ -251,8 +465,8 @@
         },
         {
           "id": "4531c6184006",
-          "sourceLabel": "Google News — Iran Israel",
-          "sourceName": "Google News — Iran Israel",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGJyUG9jTm0wOVF3OW9mbmtXTjRmWnJ0SURRVnBDNEk4OFdnQnlHanVYZUlTSS1lYlVKVFQ2N1JKeDhoMWRkNzNpbEstNzdsaUhtRWRxVUVNcjFnUGhqVHBEQl9qR2x0ZHBmazI0RHE4OGtWSGRjekVFejM0Qy1jWVVtbjE3RGk0ZEFzZ0lONVhfT3o3WWFhbjFqS19wSTFjeUhtVzNrd9IBrAFBVV95cUxQbmMyVHo3WWdob25FdnFSeEtuZHN4TkduYXQweTFsLTZjUUxJSFlqalpvUlk5RTBqd0tJU2NBQk9TOWFtNGpMLWwtT2hCclFsTG5VT3hiOGRNYkFHNXowTExtbnhaeVdrMks2ekl5M3VKN1FZV0w4c3pIMzg3cU1IeGc2eTVPU3Q5Y0VYUU90NkhoejRlSy1CMHhjZTNQV0dDcFZOdFNRUDRQd0NS?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGJyUG9jTm0wOVF3OW9mbmtXTjRmWnJ0SURRVnBDNEk4OFdnQnlHanVYZUlTSS1lYlVKVFQ2N1JKeDhoMWRkNzNpbEstNzdsaUhtRWRxVUVNcjFnUGhqVHBEQl9qR2x0ZHBmazI0RHE4OGtWSGRjekVFejM0Qy1jWVVtbjE3RGk0ZEFzZ0lONVhfT3o3WWFhbjFqS19wSTFjeUhtVzNrd9IBrAFBVV95cUxQbmMyVHo3WWdob25FdnFSeEtuZHN4TkduYXQweTFsLTZjUUxJSFlqalpvUlk5RTBqd0tJU2NBQk9TOWFtNGpMLWwtT2hCclFsTG5VT3hiOGRNYkFHNXowTExtbnhaeVdrMks2ekl5M3VKN1FZV0w4c3pIMzg3cU1IeGc2eTVPU3Q5Y0VYUU90NkhoejRlSy1CMHhjZTNQV0dDcFZOdFNRUDRQd0NS?oc=5",
           "sourceType": "middle-east-conflict",
           "title": "Sudan accuses RSF of launching attacks from Ethiopia - Al Jazeera",
           "summary": "Sudan accuses RSF of launching attacks from Ethiopia Al Jazeera",
@@ -292,6 +506,101 @@
           "credit": {
             "sourceId": "al_jazeera",
             "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "04aff8fd360cde31",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 3,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "rfi.fr"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-25T11:43:30Z",
+      "lastSeen": "2026-12-25T13:03:48Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+        "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce"
+      ],
+      "reports": [
+        {
+          "id": "3d37b7900305",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC",
+          "summary": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC",
+          "summary_snippet": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+          "time": "2026-12-25T13:03:48Z",
+          "published_date": "2026-12-25T13:03:48Z",
+          "publishedDate": "2026-12-25T13:03:48Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "c7579482454e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes - The Eastern Herald",
+          "summary": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes The Eastern Herald",
+          "summary_snippet": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes The Eastern Herald",
+          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+          "time": "2026-12-25T12:26:20Z",
+          "published_date": "2026-12-25T12:26:20Z",
+          "publishedDate": "2026-12-25T12:26:20Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "4269d7f18c43",
+          "sourceLabel": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+          "sourceName": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+          "sourceType": "international",
+          "title": "Ukraine and Russia accuse each other of violating Christmas truce",
+          "summary": "A 48-hour Christmas truce between Ukraine and Russia was marred by mutual accusations of violations ahead of its expiry on Friday night.",
+          "summary_snippet": "A 48-hour Christmas truce between Ukraine and Russia was marred by mutual accusations of violations ahead of its expiry on Friday night.",
+          "source": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+          "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+          "time": "2026-12-25T11:43:30Z",
+          "published_date": "2026-12-25T11:43:30Z",
+          "publishedDate": "2026-12-25T11:43:30Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "rfi_world",
+            "sourceUrl": "https://www.rfi.fr/en/general/rss",
             "feedFormat": "rss"
           }
         }
@@ -343,8 +652,8 @@
         },
         {
           "id": "6c04c7c9f7f4",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWZ5V3Zqclp2NExPZGpnUldvOWlnTXAzelBIMGNsWmZXTDNhWFY2RVlGOVVMdEJPdkhkVGpSSWJPRnV0VXpYeEZ5aXlrZ3YwZ0doaHh6bkxQOEdjX2tMTG93clNOZ1ctem9lYnlPSlJXSHF0d213YzBEdnMyeXVQWndzXzY2Q2czNWtkb3lscEJxSlI1NjdlZmR2VE1oT3RjdkNYbzlHRjlZWW9HZmY5cGJvR2ZBVV9yRnUtVllBYXI0QkVJazkzSzUyQlY1Qkw2cDRzd2RwdFUzczRGTTRpWlNidFlMQdIB5gFBVV95cUxObWZ5V3Zqclp2NExPZGpnUldvOWlnTXAzelBIMGNsWmZXTDNhWFY2RVlGOVVMdEJPdkhkVGpSSWJPRnV0VXpYeEZ5aXlrZ3YwZ0doaHh6bkxQOEdjX2tMTG93clNOZ1ctem9lYnlPSlJXSHF0d213YzBEdnMyeXVQWndzXzY2Q2czNWtkb3lscEJxSlI1NjdlZmR2VE1oT3RjdkNYbzlHRjlZWW9HZmY5cGJvR2ZBVV9yRnUtVllBYXI0QkVJazkzSzUyQlY1Qkw2cDRzd2RwdFUzczRGTTRpWlNidFlMQQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWZ5V3Zqclp2NExPZGpnUldvOWlnTXAzelBIMGNsWmZXTDNhWFY2RVlGOVVMdEJPdkhkVGpSSWJPRnV0VXpYeEZ5aXlrZ3YwZ0doaHh6bkxQOEdjX2tMTG93clNOZ1ctem9lYnlPSlJXSHF0d213YzBEdnMyeXVQWndzXzY2Q2czNWtkb3lscEJxSlI1NjdlZmR2VE1oT3RjdkNYbzlHRjlZWW9HZmY5cGJvR2ZBVV9yRnUtVllBYXI0QkVJazkzSzUyQlY1Qkw2cDRzd2RwdFUzczRGTTRpWlNidFlMQdIB5gFBVV95cUxObWZ5V3Zqclp2NExPZGpnUldvOWlnTXAzelBIMGNsWmZXTDNhWFY2RVlGOVVMdEJPdkhkVGpSSWJPRnV0VXpYeEZ5aXlrZ3YwZ0doaHh6bkxQOEdjX2tMTG93clNOZ1ctem9lYnlPSlJXSHF0d213YzBEdnMyeXVQWndzXzY2Q2czNWtkb3lscEJxSlI1NjdlZmR2VE1oT3RjdkNYbzlHRjlZWW9HZmY5cGJvR2ZBVV9yRnUtVllBYXI0QkVJazkzSzUyQlY1Qkw2cDRzd2RwdFUzczRGTTRpWlNidFlMQQ?oc=5",
           "sourceType": "china-economics",
           "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures - ET Enterprise AI",
           "summary": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures ET Enterprise AI",
@@ -390,6 +699,144 @@
       ]
     },
     {
+      "id": "a1fbe3d0ce927475",
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "channelnewsasia.com",
+        "stripes.com"
+      ],
+      "anchors": [
+        "russia"
+      ],
+      "firstSeen": "2026-12-25T20:44:11Z",
+      "lastSeen": "2026-12-25T21:36:00Z",
+      "urls": [
+        "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+        "https://www.stripes.com/theaters/europe/2026-12-25/finland-downs-russian-missile-23861462.html"
+      ],
+      "reports": [
+        {
+          "id": "43aebe31bfab",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "summary": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian cruise missile.",
+          "summary_snippet": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian cruise missile.",
+          "source": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "time": "2026-12-25T21:36:00Z",
+          "published_date": "2026-12-25T21:36:00Z",
+          "publishedDate": "2026-12-25T21:36:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "9d4388ec2c4b",
+          "sourceLabel": "Stars and Stripes",
+          "sourceName": "Stars and Stripes",
+          "sourceType": "news",
+          "title": "Finland says missile it shot down was likely Russian",
+          "summary": "Helsinki has, at this stage, “no reason to believe this was an act deliberately directed against Finland,” President Alexander Stubb said.",
+          "summary_snippet": "Helsinki has, at this stage, “no reason to believe this was an act deliberately directed against Finland,” President Alexander Stubb said.",
+          "source": "https://www.stripes.com/theaters/europe/2026-12-25/finland-downs-russian-missile-23861462.html",
+          "url": "https://www.stripes.com/theaters/europe/2026-12-25/finland-downs-russian-missile-23861462.html",
+          "time": "2026-12-25T20:44:11Z",
+          "published_date": "2026-12-25T20:44:11Z",
+          "publishedDate": "2026-12-25T20:44:11Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "stars_stripes",
+            "sourceUrl": "https://subscribe.stripes.com/rss/top-news.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "17ea5398a372746b",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027? - Al Jazeera",
+      "category": "general",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "2026-12-25T20:12:52Z",
+      "lastSeen": "2026-12-25T20:26:05Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+        "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "7fc5f122c234",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027? - Al Jazeera",
+          "summary": "As Trump again threatens Iran, what are the war’s prospects in 2027? Al Jazeera",
+          "summary_snippet": "As Trump again threatens Iran, what are the war’s prospects in 2027? Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+          "time": "2026-12-25T20:26:05Z",
+          "published_date": "2026-12-25T20:26:05Z",
+          "publishedDate": "2026-12-25T20:26:05Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "f24a7744e4a7",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
+          "sourceType": "international",
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+          "summary_snippet": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+          "source": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+          "time": "2026-12-25T20:12:52Z",
+          "published_date": "2026-12-25T20:12:52Z",
+          "publishedDate": "2026-12-25T20:12:52Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
       "id": "83db135b3a57c9da",
       "title": "Air attack kills two at Yemen fuel port - Al Jazeera",
       "category": "conflict",
@@ -412,8 +859,8 @@
       "reports": [
         {
           "id": "2948a9be5cd9",
-          "sourceLabel": "Google News — Yemen / Red Sea",
-          "sourceName": "Google News — Yemen / Red Sea",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5",
           "sourceType": "middle-east-conflict",
           "title": "Air attack kills two at Yemen fuel port - Al Jazeera",
           "summary": "Air attack kills two at Yemen fuel port Al Jazeera",
@@ -435,8 +882,8 @@
         },
         {
           "id": "9b23b41a22f0",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
           "sourceType": "international",
           "title": "Air attack kills two at Yemen fuel port",
           "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
@@ -459,39 +906,39 @@
       ]
     },
     {
-      "id": "bb074b77306e3aa1",
-      "title": "China warns of global economic chaos over US chip law - Tribune Online",
+      "id": "4fc29a8662e59e9a",
+      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - The Globe and Mail",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
         "news.google.com",
-        "bbc.co.uk"
+        "npr.org"
       ],
       "anchors": [
         "china"
       ],
-      "firstSeen": "2026-12-25T14:01:20Z",
-      "lastSeen": "2026-12-25T17:48:40Z",
+      "firstSeen": "2026-12-25T10:56:42Z",
+      "lastSeen": "2026-12-25T16:11:35Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
-        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2o0aHE1c1huZ1RmSW1JaDdkNHhnR0w5cmZtR0U5UlY5d0lfeDR4dWxFSVdNZzlaNlQ3LVRSZjZDUm9qYVY2MjF0eHpmcjEySVJWREw2RTV5THVQMEM5a1JNQWdqZHV3d3h1UnExVldELU01cXhQeWwtX0ctTGhfeEdDZ1VQYi10bGpwZV9jNTdLSmY0dlp0bzYzb1FVemEyeTUzejdxZUVNQWNjRU1VU1lUQ0J4OW5GcW8tVmpWUC1EQkE2S1JDQzFlNjZGRmcwNmlnaFRlZnZSY3FSblprSUpVNVVKUlBxR0lQN3VqU2MzWU13cW5yeWpvVTEzajA?oc=5",
+        "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
       ],
       "reports": [
         {
-          "id": "8b9dc826ea2e",
+          "id": "4ed72e1dea87",
           "sourceLabel": "Google News — China Economy / Trade",
           "sourceName": "Google News — China Economy / Trade",
           "sourceType": "china-economics",
-          "title": "China warns of global economic chaos over US chip law - Tribune Online",
-          "summary": "China warns of global economic chaos over US chip law Tribune Online",
-          "summary_snippet": "China warns of global economic chaos over US chip law Tribune Online",
-          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlZSRkxCUlZIelpEWXZWajZfbFQ0Q2o1WmxsS2x4Qm1lekpyZzJTYU43V3Z6SWdwdDF5UkpvNFh3ZHBCczRycVJGaE5mVHYzT0x5RHdyNGJpS0RsOXpFWS1JN0xScWhuYkY1dnc3NDI4VEdCYjYzUUlWWEpMbHNvcDlrRGxOUmdLTEHSAd4CQVVfeXFMTy15T2NyVGo0SmUwLTB6V2h0dHpLRXVnOUxZZnl4NzVvaUhUMmlpUlNVT3BFZF9KcDZFdEtzNFdBWk1Od2RuOWhoRGNCMWhzMElZT0dLMnUxU1JjY3VtMV9VSlhEcTM4SkktWHYwcUV2RnNLMXhOb1FKZkxuWklRY0N2UEotUHoxSWptS3poVS1wb01Ma1R4dGFjNmZBd21GaHVYN3MzaDVoaFo2bGtyVFQ5OE1aNVMtQUprZ1FYYjU5U0VfNGtpeVAyODgtNi1BdVNvNENnX29qMmdiVGhTSVdLakNjeXNCcmVrSjZmLUNEaFFsSTIwdkdFYXkyTmozcm5tNjNwQjlOMWNsbkt1cF9tVjB0ZEk0ZmE0TUNzVTNic2pZS3dYMkdVNTFfRjNlRC1kRjFLcldLNl81UFFPSGQzS2JWclE2TTBSWDNjWXhMdVlETDhJZTdDc1gzOGc?oc=5",
-          "time": "2026-12-25T17:48:40Z",
-          "published_date": "2026-12-25T17:48:40Z",
-          "publishedDate": "2026-12-25T17:48:40Z",
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - The Globe and Mail",
+          "summary": "Trump says he will sign a bill curbing China's access to advanced US computing chips The Globe and Mail",
+          "summary_snippet": "Trump says he will sign a bill curbing China's access to advanced US computing chips The Globe and Mail",
+          "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2o0aHE1c1huZ1RmSW1JaDdkNHhnR0w5cmZtR0U5UlY5d0lfeDR4dWxFSVdNZzlaNlQ3LVRSZjZDUm9qYVY2MjF0eHpmcjEySVJWREw2RTV5THVQMEM5a1JNQWdqZHV3d3h1UnExVldELU01cXhQeWwtX0ctTGhfeEdDZ1VQYi10bGpwZV9jNTdLSmY0dlp0bzYzb1FVemEyeTUzejdxZUVNQWNjRU1VU1lUQ0J4OW5GcW8tVmpWUC1EQkE2S1JDQzFlNjZGRmcwNmlnaFRlZnZSY3FSblprSUpVNVVKUlBxR0lQN3VqU2MzWU13cW5yeWpvVTEzajA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2o0aHE1c1huZ1RmSW1JaDdkNHhnR0w5cmZtR0U5UlY5d0lfeDR4dWxFSVdNZzlaNlQ3LVRSZjZDUm9qYVY2MjF0eHpmcjEySVJWREw2RTV5THVQMEM5a1JNQWdqZHV3d3h1UnExVldELU01cXhQeWwtX0ctTGhfeEdDZ1VQYi10bGpwZV9jNTdLSmY0dlp0bzYzb1FVemEyeTUzejdxZUVNQWNjRU1VU1lUQ0J4OW5GcW8tVmpWUC1EQkE2S1JDQzFlNjZGRmcwNmlnaFRlZnZSY3FSblprSUpVNVVKUlBxR0lQN3VqU2MzWU13cW5yeWpvVTEzajA?oc=5",
+          "time": "2026-12-25T16:11:35Z",
+          "published_date": "2026-12-25T16:11:35Z",
+          "publishedDate": "2026-12-25T16:11:35Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
@@ -503,25 +950,25 @@
           }
         },
         {
-          "id": "90aff02431b9",
-          "sourceLabel": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "sourceName": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "sourceType": "international",
-          "title": "China warns of global economic chaos over US chip law",
-          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "summary_snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "source": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-25T14:01:20Z",
-          "published_date": "2026-12-25T14:01:20Z",
-          "publishedDate": "2026-12-25T14:01:20Z",
+          "id": "550945b02c33",
+          "sourceLabel": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "sourceName": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "sourceType": "us-politics",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "summary_snippet": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "source": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "time": "2026-12-25T10:56:42Z",
+          "published_date": "2026-12-25T10:56:42Z",
+          "publishedDate": "2026-12-25T10:56:42Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "sourceId": "npr_news",
+            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
             "feedFormat": "rss"
           }
         }
@@ -598,28 +1045,51 @@
       ]
     },
     {
-      "id": "6d1fcdc559f38f3e",
-      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "id": "6acdfd4e716a84a3",
+      "title": "Russian drone hits Ukraine homes during US-brokered Christmas truce - NewsBreak: Local News & Alerts",
       "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
-        "theguardian.com",
-        "rfi.fr"
+        "news.google.com",
+        "theguardian.com"
       ],
       "anchors": [
         "russia",
         "uk",
         "ukraine"
       ],
-      "firstSeen": "2026-12-25T11:43:30Z",
-      "lastSeen": "2026-12-25T11:58:39Z",
+      "firstSeen": "2026-12-25T11:58:39Z",
+      "lastSeen": "2026-12-25T13:25:21Z",
       "urls": [
-        "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-        "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3h4NzhYSDFYaTg4M3ZFMjhYSjd4bDVqcFhLX1pPaW8zT0ViRERRa0RmZ0JaTE9jQ21HNTJNTkU2UW5pMzNLM1RXU0JiMGpsRDFVb21RRnRZdjBkRVZyR2hZejBVSDdKTUZOUi1JZHJIamdSZmRRWkJ0QlAtQWNaRHZzX19WOGVncEU3MUtBR1I3LVllc201Y2lwOGhxQjE4d2tYdkhSVGZwMFdoUnpZVlJMaUlzbVV2ZTFIT2p4MEQ2S2pINGU0NA?oc=5",
+        "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
       ],
       "reports": [
+        {
+          "id": "4cfc633875fd",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Russian drone hits Ukraine homes during US-brokered Christmas truce - NewsBreak: Local News & Alerts",
+          "summary": "Russian drone hits Ukraine homes during US-brokered Christmas truce NewsBreak: Local News & Alerts",
+          "summary_snippet": "Russian drone hits Ukraine homes during US-brokered Christmas truce NewsBreak: Local News & Alerts",
+          "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3h4NzhYSDFYaTg4M3ZFMjhYSjd4bDVqcFhLX1pPaW8zT0ViRERRa0RmZ0JaTE9jQ21HNTJNTkU2UW5pMzNLM1RXU0JiMGpsRDFVb21RRnRZdjBkRVZyR2hZejBVSDdKTUZOUi1JZHJIamdSZmRRWkJ0QlAtQWNaRHZzX19WOGVncEU3MUtBR1I3LVllc201Y2lwOGhxQjE4d2tYdkhSVGZwMFdoUnpZVlJMaUlzbVV2ZTFIT2p4MEQ2S2pINGU0NA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3h4NzhYSDFYaTg4M3ZFMjhYSjd4bDVqcFhLX1pPaW8zT0ViRERRa0RmZ0JaTE9jQ21HNTJNTkU2UW5pMzNLM1RXU0JiMGpsRDFVb21RRnRZdjBkRVZyR2hZejBVSDdKTUZOUi1JZHJIamdSZmRRWkJ0QlAtQWNaRHZzX19WOGVncEU3MUtBR1I3LVllc201Y2lwOGhxQjE4d2tYdkhSVGZwMFdoUnpZVlJMaUlzbVV2ZTFIT2p4MEQ2S2pINGU0NA?oc=5",
+          "time": "2026-12-25T13:25:21Z",
+          "published_date": "2026-12-25T13:25:21Z",
+          "publishedDate": "2026-12-25T13:25:21Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
         {
           "id": "dc30a24d099c",
           "sourceLabel": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
@@ -640,167 +1110,6 @@
           "credit": {
             "sourceId": "guardian_world",
             "sourceUrl": "https://www.theguardian.com/world/rss",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "4269d7f18c43",
-          "sourceLabel": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "sourceName": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "sourceType": "international",
-          "title": "Ukraine and Russia accuse each other of violating Christmas truce",
-          "summary": "A 48-hour Christmas truce between Ukraine and Russia was marred by mutual accusations of violations ahead of its expiry on Friday night.",
-          "summary_snippet": "A 48-hour Christmas truce between Ukraine and Russia was marred by mutual accusations of violations ahead of its expiry on Friday night.",
-          "source": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "time": "2026-12-25T11:43:30Z",
-          "published_date": "2026-12-25T11:43:30Z",
-          "publishedDate": "2026-12-25T11:43:30Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "rfi_world",
-            "sourceUrl": "https://www.rfi.fr/en/general/rss",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "fea36a0c8abd867d",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "npr.org",
-        "news.google.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "2026-12-25T08:37:35Z",
-      "lastSeen": "2026-12-25T10:56:42Z",
-      "urls": [
-        "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPemlXaTNjcDJBdkFoSXk0MUxFZWRkU0xCUTJNY2RQZjBLNkFIcTNELUZHaklXaWZUNkotN3ZYRzhGYXNRc3JsUktaTjZMQ1lyd3NxZWR4dlB6ZGVSeHlrZDNhLU5ha2llbENKeUZlWWpxMGgxVmk1THh0U0Y3amFSOThJM2hFdXBpTHJyODliRzBaYkRjYXFnSkNuVV9hMk9ldExmNTEtNlJuNDRRWS1PMXRXbDQ2Qnd0XzR0UUdLTWdTMFF1ejFCblgtOU9EaTF3bU1VOTVBTGIzaWQxRWpyWFFHTk9pYXZUZkNSRlZELXM4VV9jNEdONTRhYmd2QQ?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "550945b02c33",
-          "sourceLabel": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "sourceName": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "sourceType": "us-politics",
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-          "summary_snippet": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-          "source": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "time": "2026-12-25T10:56:42Z",
-          "published_date": "2026-12-25T10:56:42Z",
-          "publishedDate": "2026-12-25T10:56:42Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "npr_news",
-            "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "a02f381d993d",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
-          "sourceType": "china-economics",
-          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - The Globe and Mail",
-          "summary": "Trump says he will sign a bill curbing China's access to advanced US computing chips The Globe and Mail",
-          "summary_snippet": "Trump says he will sign a bill curbing China's access to advanced US computing chips The Globe and Mail",
-          "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPemlXaTNjcDJBdkFoSXk0MUxFZWRkU0xCUTJNY2RQZjBLNkFIcTNELUZHaklXaWZUNkotN3ZYRzhGYXNRc3JsUktaTjZMQ1lyd3NxZWR4dlB6ZGVSeHlrZDNhLU5ha2llbENKeUZlWWpxMGgxVmk1THh0U0Y3amFSOThJM2hFdXBpTHJyODliRzBaYkRjYXFnSkNuVV9hMk9ldExmNTEtNlJuNDRRWS1PMXRXbDQ2Qnd0XzR0UUdLTWdTMFF1ejFCblgtOU9EaTF3bU1VOTVBTGIzaWQxRWpyWFFHTk9pYXZUZkNSRlZELXM4VV9jNEdONTRhYmd2QQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPemlXaTNjcDJBdkFoSXk0MUxFZWRkU0xCUTJNY2RQZjBLNkFIcTNELUZHaklXaWZUNkotN3ZYRzhGYXNRc3JsUktaTjZMQ1lyd3NxZWR4dlB6ZGVSeHlrZDNhLU5ha2llbENKeUZlWWpxMGgxVmk1THh0U0Y3amFSOThJM2hFdXBpTHJyODliRzBaYkRjYXFnSkNuVV9hMk9ldExmNTEtNlJuNDRRWS1PMXRXbDQ2Qnd0XzR0UUdLTWdTMFF1ejFCblgtOU9EaTF3bU1VOTVBTGIzaWQxRWpyWFFHTk9pYXZUZkNSRlZELXM4VV9jNEdONTRhYmd2QQ?oc=5",
-          "time": "2026-12-25T08:37:35Z",
-          "published_date": "2026-12-25T08:37:35Z",
-          "publishedDate": "2026-12-25T08:37:35Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "china_economy",
-            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "49537687e1d5225c",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "aljazeera.com"
-      ],
-      "anchors": [
-        "china"
-      ],
-      "firstSeen": "2026-12-25T08:54:51Z",
-      "lastSeen": "2026-12-25T09:03:34Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-        "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
-      ],
-      "reports": [
-        {
-          "id": "043cef8a32e1",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
-          "sourceType": "china-economics",
-          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
-          "summary": "Trump set to sign bill seeking AI chip curbs on China: What we know Al Jazeera",
-          "summary_snippet": "Trump set to sign bill seeking AI chip curbs on China: What we know Al Jazeera",
-          "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-          "time": "2026-12-25T09:03:34Z",
-          "published_date": "2026-12-25T09:03:34Z",
-          "publishedDate": "2026-12-25T09:03:34Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "china_economy",
-            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "22158a2f1061",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-          "sourceType": "international",
-          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-          "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-          "summary_snippet": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-          "source": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-          "time": "2026-12-25T08:54:51Z",
-          "published_date": "2026-12-25T08:54:51Z",
-          "publishedDate": "2026-12-25T08:54:51Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
             "feedFormat": "rss"
           }
         }
@@ -855,8 +1164,8 @@
       ]
     },
     {
-      "id": "08eea89c3c78b991",
-      "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
+      "id": "cab09a0d85b19b11",
+      "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
       "category": "diplomatic",
       "confidence": "low",
       "reportCount": 2,
@@ -870,15 +1179,15 @@
       "firstSeen": "Fri, 08 Nov 2024 08:00:00 GMT",
       "lastSeen": "Thu, 22 Apr 2021 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5"
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5"
       ],
       "reports": [
         {
-          "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
-          "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "time": "Thu, 22 Apr 2021 07:00:00 GMT",
+          "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
+          "published_date": "Fri, 08 Nov 2024 08:00:00 GMT",
+          "time": "Fri, 08 Nov 2024 08:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -888,10 +1197,10 @@
           "credit_metadata": "Google News RSS fallback"
         },
         {
-          "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
-          "published_date": "Fri, 08 Nov 2024 08:00:00 GMT",
-          "time": "Fri, 08 Nov 2024 08:00:00 GMT",
+          "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
+          "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
+          "time": "Thu, 22 Apr 2021 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -954,6 +1263,140 @@
       ]
     },
     {
+      "id": "63911faedc3456cf",
+      "title": "Green forest fire notification in Central African Republic",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "gdacs.org"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-25T16:01:27Z",
+      "lastSeen": "2026-12-25T20:00:44Z",
+      "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747"
+      ],
+      "reports": [
+        {
+          "id": "e93fb9ac3ff7",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 22/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+          "summary_snippet": "On 22/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+          "time": "2026-12-25T20:00:44Z",
+          "published_date": "2026-12-25T20:00:44Z",
+          "publishedDate": "2026-12-25T20:00:44Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "93b0c3be3663",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+          "summary_snippet": "On 19/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+          "time": "2026-12-25T16:01:27Z",
+          "published_date": "2026-12-25T16:01:27Z",
+          "publishedDate": "2026-12-25T16:01:27Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "310e265dca96d38d",
+      "title": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships - Business Upturn",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "iran"
+      ],
+      "firstSeen": "2026-12-25T19:50:53Z",
+      "lastSeen": "2026-12-25T19:50:53Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnBlcC1KdVZVZnN5RVZ6TTU0TmJtbkF4bkJ5WjdxS1lIbmwtNWpYLW1VMmlZZmsxREJjTTdLWkQ0RnlaeHRUU2RRUHNGNUgzTjRXQ0M5MWFQVlAtNldnckU1am1vVmh5NmEtaVFXZy12ZFdoMktWdEpHdkdrQ25xTmhpS1QtX3hEN0NMbUN6aHNUNUhsbk1KbWxiemRNNU52U25SemdQaWtvbWRWaHAxUGtsOVhIT25rcjhjNVJ1RkdyRXV5NXhLei1iVUZDVnE0NnUzdlZQME1XOUZVN2VkdW1nS2w1VFpQZUxBV3FJOG9ZdFhJTUtxaHBuRWFyb1JFVkE?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "796e793c6b1b",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5",
+          "sourceType": "china-economics",
+          "title": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships - Business Upturn",
+          "summary": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn",
+          "summary_snippet": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5",
+          "time": "2026-12-25T19:50:53Z",
+          "published_date": "2026-12-25T19:50:53Z",
+          "publishedDate": "2026-12-25T19:50:53Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "ddc887287970",
+          "sourceLabel": "Google News — China Economy / Trade",
+          "sourceName": "Google News — China Economy / Trade",
+          "sourceType": "china-economics",
+          "title": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships - Business Upturn",
+          "summary": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn",
+          "summary_snippet": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnBlcC1KdVZVZnN5RVZ6TTU0TmJtbkF4bkJ5WjdxS1lIbmwtNWpYLW1VMmlZZmsxREJjTTdLWkQ0RnlaeHRUU2RRUHNGNUgzTjRXQ0M5MWFQVlAtNldnckU1am1vVmh5NmEtaVFXZy12ZFdoMktWdEpHdkdrQ25xTmhpS1QtX3hEN0NMbUN6aHNUNUhsbk1KbWxiemRNNU52U25SemdQaWtvbWRWaHAxUGtsOVhIT25rcjhjNVJ1RkdyRXV5NXhLei1iVUZDVnE0NnUzdlZQME1XOUZVN2VkdW1nS2w1VFpQZUxBV3FJOG9ZdFhJTUtxaHBuRWFyb1JFVkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnBlcC1KdVZVZnN5RVZ6TTU0TmJtbkF4bkJ5WjdxS1lIbmwtNWpYLW1VMmlZZmsxREJjTTdLWkQ0RnlaeHRUU2RRUHNGNUgzTjRXQ0M5MWFQVlAtNldnckU1am1vVmh5NmEtaVFXZy12ZFdoMktWdEpHdkdrQ25xTmhpS1QtX3hEN0NMbUN6aHNUNUhsbk1KbWxiemRNNU52U25SemdQaWtvbWRWaHAxUGtsOVhIT25rcjhjNVJ1RkdyRXV5NXhLei1iVUZDVnE0NnUzdlZQME1XOUZVN2VkdW1nS2w1VFpQZUxBV3FJOG9ZdFhJTUtxaHBuRWFyb1JFVkE?oc=5",
+          "time": "2026-12-25T19:50:53Z",
+          "published_date": "2026-12-25T19:50:53Z",
+          "publishedDate": "2026-12-25T19:50:53Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
       "id": "3be111475cdab83b",
       "title": "Trump Backs AI Chip Export Curbs as China Stocks Slide Toward Weekly Losses - gadget.qoo10.co.id",
       "category": "economic",
@@ -975,8 +1418,8 @@
       "reports": [
         {
           "id": "a35d877f75a0",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDF3RnRrSGtZamlXeXRCdG5GOVNSandkVzlPOTJ4ZnlEQ3RDUGMtbG1QN3ZJOFB3a2RNbzVKSktvQ1dKRi1PS19YZ1F3SEQwb21icWp6M1JnQ1pGVTB2WTh4WlBDTl8tSFI2MzVhbkt1NldqUDdDNzgwaFhQcWV6aA?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDF3RnRrSGtZamlXeXRCdG5GOVNSandkVzlPOTJ4ZnlEQ3RDUGMtbG1QN3ZJOFB3a2RNbzVKSktvQ1dKRi1PS19YZ1F3SEQwb21icWp6M1JnQ1pGVTB2WTh4WlBDTl8tSFI2MzVhbkt1NldqUDdDNzgwaFhQcWV6aA?oc=5",
           "sourceType": "china-economics",
           "title": "Trump Backs AI Chip Export Curbs as China Stocks Slide Toward Weekly Losses - gadget.qoo10.co.id",
           "summary": "Trump Backs AI Chip Export Curbs as China Stocks Slide Toward Weekly Losses gadget.qoo10.co.id",
@@ -998,8 +1441,8 @@
         },
         {
           "id": "8e067aa33faf",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oaUxBTEtUcGZHNXZUYkwtSEduSm1RWGZMMG50Ny1DcUtEMTl3UGI3UFVaMzN0NUo3VTNGYlNZUmdzVDFMa3IxZ1k0TjBjMC1uM0pqRlFXSVp6ZkJUOUE?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oaUxBTEtUcGZHNXZUYkwtSEduSm1RWGZMMG50Ny1DcUtEMTl3UGI3UFVaMzN0NUo3VTNGYlNZUmdzVDFMa3IxZ1k0TjBjMC1uM0pqRlFXSVp6ZkJUOUE?oc=5",
           "sourceType": "china-economics",
           "title": "Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id",
           "summary": "Trump Backs AI Chip Export Curbs as China Stocks Slide cwibc.co.id",
@@ -1016,6 +1459,72 @@
           "credit": {
             "sourceId": "china_economy",
             "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "12bf1e333acdf92c",
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "channelnewsasia.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-25T19:17:00Z",
+      "lastSeen": "2026-12-25T19:17:28Z",
+      "urls": [
+        "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+        "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
+      ],
+      "reports": [
+        {
+          "id": "ccbd4a6d4ffb",
+          "sourceLabel": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+          "sourceName": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+          "sourceType": "news",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+          "summary_snippet": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+          "source": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+          "url": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+          "time": "2026-12-25T19:17:28Z",
+          "published_date": "2026-12-25T19:17:28Z",
+          "publishedDate": "2026-12-25T19:17:28Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "39ad177da7e4",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+          "summary_snippet": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+          "source": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186",
+          "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186",
+          "time": "2026-12-25T19:17:00Z",
+          "published_date": "2026-12-25T19:17:00Z",
+          "publishedDate": "2026-12-25T19:17:00Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
             "feedFormat": "rss"
           }
         }
@@ -1043,8 +1552,8 @@
       "reports": [
         {
           "id": "53aeb31cbac3",
-          "sourceLabel": "Google News — Afghanistan Security",
-          "sourceName": "Google News — Afghanistan Security",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnA4ZHJhQmNnTy1KcVNhU2w3RWdoV0NYM0FyTkhfSlAwbFNraF96ZEtWSk1NQ0JXbXRsNG16ZHFxa2JOV2Q5QXBtWWNST3hLUWMyQ254dXpFdmNWaGN5WWFyZnZMbzFXN0l4NjZ5UDVtR0dWRGRSRzVoeXZLOWlkRmVQZU1EakpfdkJELUZLVnMtQXVhd21wSTNBbTE4NmhlLUVKZWl3UTNaZlFFVklB?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnA4ZHJhQmNnTy1KcVNhU2w3RWdoV0NYM0FyTkhfSlAwbFNraF96ZEtWSk1NQ0JXbXRsNG16ZHFxa2JOV2Q5QXBtWWNST3hLUWMyQ254dXpFdmNWaGN5WWFyZnZMbzFXN0l4NjZ5UDVtR0dWRGRSRzVoeXZLOWlkRmVQZU1EakpfdkJELUZLVnMtQXVhd21wSTNBbTE4NmhlLUVKZWl3UTNaZlFFVklB?oc=5",
           "sourceType": "south-asia-conflict",
           "title": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' - The Sun",
           "summary": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' The Sun",
@@ -1090,9 +1599,75 @@
       ]
     },
     {
-      "id": "04aff8fd360cde31",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC",
+      "id": "617ba4b1eeb8047b",
+      "title": "Year in review: T&T placed under another SoE lockdown - Trinidad Guardian",
       "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-25T15:54:04Z",
+      "lastSeen": "2026-12-25T15:54:04Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Q3UDI0aWlTZ0gweFlIYzdYSEF2cE8xcGl5b0ZrcDBBajBNaHdlNFZFbXh2Z3pQejdWdDY2ZzdTNmM5dUNheUQ4LXphel9xOW5BRVFkT0xQNUJ0NmZZeVBLN2xsc3BtSHRNSTVkTDFCQnNHSWtFWmw3dEJ2NkFtZmRkTkdPeEZYcmZaWU96cGlwZFhiSUlSc1JHUnJoNlRWR2pqYUEyVUFEQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFRFR2RQdnhjTkVjT3JXbXpzUk1FUWc2dWhCYVhXRGZWMDZSY2dOc2hWbTRjWDNWZDNpamZhbkkxNkJUMmlSTUtYbGpTelhVQUN4eHBCczNUd2kyNHA5Ni1fb19laHlkbzYwT1RXa0tpaUMzUTg4MVY3NlNidlJVZ1BLcEF1TVh3UU8zc0lkTVJIYk1EZF9iMmhlY0hhazZJU3Y2NFlBV0k?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "948a4b7f5e37",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Q3UDI0aWlTZ0gweFlIYzdYSEF2cE8xcGl5b0ZrcDBBajBNaHdlNFZFbXh2Z3pQejdWdDY2ZzdTNmM5dUNheUQ4LXphel9xOW5BRVFkT0xQNUJ0NmZZeVBLN2xsc3BtSHRNSTVkTDFCQnNHSWtFWmw3dEJ2NkFtZmRkTkdPeEZYcmZaWU96cGlwZFhiSUlSc1JHUnJoNlRWR2pqYUEyVUFEQQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Q3UDI0aWlTZ0gweFlIYzdYSEF2cE8xcGl5b0ZrcDBBajBNaHdlNFZFbXh2Z3pQejdWdDY2ZzdTNmM5dUNheUQ4LXphel9xOW5BRVFkT0xQNUJ0NmZZeVBLN2xsc3BtSHRNSTVkTDFCQnNHSWtFWmw3dEJ2NkFtZmRkTkdPeEZYcmZaWU96cGlwZFhiSUlSc1JHUnJoNlRWR2pqYUEyVUFEQQ?oc=5",
+          "sourceType": "counter-cartel",
+          "title": "Year in review: T&T placed under another SoE lockdown - Trinidad Guardian",
+          "summary": "Year in review: T&T placed under another SoE lockdown Trinidad Guardian",
+          "summary_snippet": "Year in review: T&T placed under another SoE lockdown Trinidad Guardian",
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Q3UDI0aWlTZ0gweFlIYzdYSEF2cE8xcGl5b0ZrcDBBajBNaHdlNFZFbXh2Z3pQejdWdDY2ZzdTNmM5dUNheUQ4LXphel9xOW5BRVFkT0xQNUJ0NmZZeVBLN2xsc3BtSHRNSTVkTDFCQnNHSWtFWmw3dEJ2NkFtZmRkTkdPeEZYcmZaWU96cGlwZFhiSUlSc1JHUnJoNlRWR2pqYUEyVUFEQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Q3UDI0aWlTZ0gweFlIYzdYSEF2cE8xcGl5b0ZrcDBBajBNaHdlNFZFbXh2Z3pQejdWdDY2ZzdTNmM5dUNheUQ4LXphel9xOW5BRVFkT0xQNUJ0NmZZeVBLN2xsc3BtSHRNSTVkTDFCQnNHSWtFWmw3dEJ2NkFtZmRkTkdPeEZYcmZaWU96cGlwZFhiSUlSc1JHUnJoNlRWR2pqYUEyVUFEQQ?oc=5",
+          "time": "2026-12-25T15:54:04Z",
+          "published_date": "2026-12-25T15:54:04Z",
+          "publishedDate": "2026-12-25T15:54:04Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_americas_counter_cartel_coalition",
+            "sourceUrl": "https://news.google.com/rss/search?q=%22Americas+Counter+Cartel+Coalition%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "1bf0254cb2fc",
+          "sourceLabel": "Google News — Americas Counter Cartel Coalition",
+          "sourceName": "Google News — Americas Counter Cartel Coalition",
+          "sourceType": "counter-cartel",
+          "title": "Year in review: T&T placed under another SoE lockdown - Trinidad Guardian",
+          "summary": "Year in review: T&T placed under another SoE lockdown Trinidad Guardian",
+          "summary_snippet": "Year in review: T&T placed under another SoE lockdown Trinidad Guardian",
+          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFRFR2RQdnhjTkVjT3JXbXpzUk1FUWc2dWhCYVhXRGZWMDZSY2dOc2hWbTRjWDNWZDNpamZhbkkxNkJUMmlSTUtYbGpTelhVQUN4eHBCczNUd2kyNHA5Ni1fb19laHlkbzYwT1RXa0tpaUMzUTg4MVY3NlNidlJVZ1BLcEF1TVh3UU8zc0lkTVJIYk1EZF9iMmhlY0hhazZJU3Y2NFlBV0k?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFRFR2RQdnhjTkVjT3JXbXpzUk1FUWc2dWhCYVhXRGZWMDZSY2dOc2hWbTRjWDNWZDNpamZhbkkxNkJUMmlSTUtYbGpTelhVQUN4eHBCczNUd2kyNHA5Ni1fb19laHlkbzYwT1RXa0tpaUMzUTg4MVY3NlNidlJVZ1BLcEF1TVh3UU8zc0lkTVJIYk1EZF9iMmhlY0hhazZJU3Y2NFlBV0k?oc=5",
+          "time": "2026-12-25T15:54:04Z",
+          "published_date": "2026-12-25T15:54:04Z",
+          "publishedDate": "2026-12-25T15:54:04Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_americas_counter_cartel_coalition",
+            "sourceUrl": "https://news.google.com/rss/search?q=%22Americas+Counter+Cartel+Coalition%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "88a65f6feef14ffc",
+      "title": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues - Business Upturn",
+      "category": "conflict",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
@@ -1104,29 +1679,29 @@
         "uk",
         "ukraine"
       ],
-      "firstSeen": "2026-12-25T12:26:20Z",
-      "lastSeen": "2026-12-25T13:03:48Z",
+      "firstSeen": "2026-12-25T15:08:00Z",
+      "lastSeen": "2026-12-25T15:08:00Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5"
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGJRRlB1Y09PNm5TdlA4MEwtcDdFMXJnaUtyWHNMVDJEd1g0Y2VrUjFkeVItZS0zM19mN2hXdE5GdG1VQkd3X0YzY3NQVDFTZFF5bGJBUGdFZHh3LVMzN3RiSFdTMHZYc0VhaTVzOC1FYzVpb25WekZqRktJTlJoXzFSUF9oRFRGbWE0QnAxR1lvU2UxUW1IODlIOGtHVHZuS3lHekZ1aWU1N3FBOVpYMG81UkpUSXhrRGkycjh2UFQ3SlFuVUN4VjlLVG5TUGM?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeTg4UTVJXzRRa2J1MmdPSVdIMl8zd24zYk5FYmRQTjc5bFN2QnItbkN6Y2daY282S2RKeGNJWUJNckkxQmZnTl9mUGEtWVBnU0tqb3c2Xy1oc2VJRU8tckpUWkVBV2VaSWFFVlBFVXFEbnFqM25fMXlQeWE1c3BVY0ZBRERBcmxiekhGLTQ4dkxabGhLVHN6d1oyZzBwWmJ2SVBONl9OUWRJY2dnWXI0aWs4U1RWaW1Ma0RWblhMVE1FUzcwNEhxMURB?oc=5"
       ],
       "reports": [
         {
-          "id": "3d37b7900305",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "id": "b83b601518c2",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGJRRlB1Y09PNm5TdlA4MEwtcDdFMXJnaUtyWHNMVDJEd1g0Y2VrUjFkeVItZS0zM19mN2hXdE5GdG1VQkd3X0YzY3NQVDFTZFF5bGJBUGdFZHh3LVMzN3RiSFdTMHZYc0VhaTVzOC1FYzVpb25WekZqRktJTlJoXzFSUF9oRFRGbWE0QnAxR1lvU2UxUW1IODlIOGtHVHZuS3lHekZ1aWU1N3FBOVpYMG81UkpUSXhrRGkycjh2UFQ3SlFuVUN4VjlLVG5TUGM?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGJRRlB1Y09PNm5TdlA4MEwtcDdFMXJnaUtyWHNMVDJEd1g0Y2VrUjFkeVItZS0zM19mN2hXdE5GdG1VQkd3X0YzY3NQVDFTZFF5bGJBUGdFZHh3LVMzN3RiSFdTMHZYc0VhaTVzOC1FYzVpb25WekZqRktJTlJoXzFSUF9oRFRGbWE0QnAxR1lvU2UxUW1IODlIOGtHVHZuS3lHekZ1aWU1N3FBOVpYMG81UkpUSXhrRGkycjh2UFQ3SlFuVUN4VjlLVG5TUGM?oc=5",
           "sourceType": "europe-conflict",
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC",
-          "summary": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC",
-          "summary_snippet": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
-          "time": "2026-12-25T13:03:48Z",
-          "published_date": "2026-12-25T13:03:48Z",
-          "publishedDate": "2026-12-25T13:03:48Z",
-          "tag": "World",
+          "title": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues - Business Upturn",
+          "summary": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues Business Upturn",
+          "summary_snippet": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGJRRlB1Y09PNm5TdlA4MEwtcDdFMXJnaUtyWHNMVDJEd1g0Y2VrUjFkeVItZS0zM19mN2hXdE5GdG1VQkd3X0YzY3NQVDFTZFF5bGJBUGdFZHh3LVMzN3RiSFdTMHZYc0VhaTVzOC1FYzVpb25WekZqRktJTlJoXzFSUF9oRFRGbWE0QnAxR1lvU2UxUW1IODlIOGtHVHZuS3lHekZ1aWU1N3FBOVpYMG81UkpUSXhrRGkycjh2UFQ3SlFuVUN4VjlLVG5TUGM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGJRRlB1Y09PNm5TdlA4MEwtcDdFMXJnaUtyWHNMVDJEd1g0Y2VrUjFkeVItZS0zM19mN2hXdE5GdG1VQkd3X0YzY3NQVDFTZFF5bGJBUGdFZHh3LVMzN3RiSFdTMHZYc0VhaTVzOC1FYzVpb25WekZqRktJTlJoXzFSUF9oRFRGbWE0QnAxR1lvU2UxUW1IODlIOGtHVHZuS3lHekZ1aWU1N3FBOVpYMG81UkpUSXhrRGkycjh2UFQ3SlFuVUN4VjlLVG5TUGM?oc=5",
+          "time": "2026-12-25T15:08:00Z",
+          "published_date": "2026-12-25T15:08:00Z",
+          "publishedDate": "2026-12-25T15:08:00Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
             "sourceId": "google_news_ukraine_war",
@@ -1135,21 +1710,21 @@
           }
         },
         {
-          "id": "c7579482454e",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
+          "id": "5e157200797b",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
           "sourceType": "europe-conflict",
-          "title": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes - The Eastern Herald",
-          "summary": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes The Eastern Herald",
-          "summary_snippet": "Russia Says Ukraine Broke the Christmas Truce 3,556 Times, a Claim Kyiv Disputes The Eastern Herald",
-          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUVaOVhJeEl4V0djTjNOVkVHTmZydHREVmFyR0xycEVIX1hZN20xT3Q4S0NtazJaX3c4QWJxbDVzNkI5eU9PclJ0V0c2VF90c3h0QjdPSTY2Wk1YbDM2ZGFxUG01MGlUeVVteHgtVGJsdU80Yi1RWEJ2dVAtb0drT3RaWFNwcWJVaDlPTHE0ZE5pNnQxMGNwX1VfbGE?oc=5",
-          "time": "2026-12-25T12:26:20Z",
-          "published_date": "2026-12-25T12:26:20Z",
-          "publishedDate": "2026-12-25T12:26:20Z",
-          "tag": "World",
+          "title": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues - Business Upturn",
+          "summary": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues Business Upturn",
+          "summary_snippet": "Russia-Ukraine Christmas truce holds back long-range strikes, but frontline fighting continues Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeTg4UTVJXzRRa2J1MmdPSVdIMl8zd24zYk5FYmRQTjc5bFN2QnItbkN6Y2daY282S2RKeGNJWUJNckkxQmZnTl9mUGEtWVBnU0tqb3c2Xy1oc2VJRU8tckpUWkVBV2VaSWFFVlBFVXFEbnFqM25fMXlQeWE1c3BVY0ZBRERBcmxiekhGLTQ4dkxabGhLVHN6d1oyZzBwWmJ2SVBONl9OUWRJY2dnWXI0aWs4U1RWaW1Ma0RWblhMVE1FUzcwNEhxMURB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeTg4UTVJXzRRa2J1MmdPSVdIMl8zd24zYk5FYmRQTjc5bFN2QnItbkN6Y2daY282S2RKeGNJWUJNckkxQmZnTl9mUGEtWVBnU0tqb3c2Xy1oc2VJRU8tckpUWkVBV2VaSWFFVlBFVXFEbnFqM25fMXlQeWE1c3BVY0ZBRERBcmxiekhGLTQ4dkxabGhLVHN6d1oyZzBwWmJ2SVBONl9OUWRJY2dnWXI0aWs4U1RWaW1Ma0RWblhMVE1FUzcwNEhxMURB?oc=5",
+          "time": "2026-12-25T15:08:00Z",
+          "published_date": "2026-12-25T15:08:00Z",
+          "publishedDate": "2026-12-25T15:08:00Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
             "sourceId": "google_news_ukraine_war",
@@ -1187,6 +1762,40 @@
           "sourceLabel": "UN News",
           "sourceType": "fallback-news",
           "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "baf257a1d0417adc",
+      "title": "White House Press Release - President Trump Announces Arrival of First One Million Barrels of Oil in Texas Thanks to Historic Oil Deal - The American Presidency Project",
+      "category": "political",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "america"
+      ],
+      "firstSeen": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDhQNTRCNGRkSi04UTl1SHo4ZU1ydC1nNng1TlV4M0ZyYVBKZ1VtYjBXYnktMmFUYjdvbUdZVzBxbmRlRHZQNE1oblVmWkYyN0dXV01IY05tUnFpZFd1dS1kd1N2ZVdDWFR0UGk2TXlrXzF4SjRYWkJ6TEpaWW1mU1lFN0pwYWZQem5TbVltdmhHRWVPQW1oZ2RDX0J0U3FqVzFNaVVjRHpic0NPQUFWWTNvNG9rbWFNUVBYVTREVjA2LVlhYkUxeDh4UQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "White House Press Release - President Trump Announces Arrival of First One Million Barrels of Oil in Texas Thanks to Historic Oil Deal - The American Presidency Project",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDhQNTRCNGRkSi04UTl1SHo4ZU1ydC1nNng1TlV4M0ZyYVBKZ1VtYjBXYnktMmFUYjdvbUdZVzBxbmRlRHZQNE1oblVmWkYyN0dXV01IY05tUnFpZFd1dS1kd1N2ZVdDWFR0UGk2TXlrXzF4SjRYWkJ6TEpaWW1mU1lFN0pwYWZQem5TbVltdmhHRWVPQW1oZ2RDX0J0U3FqVzFNaVVjRHpic0NPQUFWWTNvNG9rbWFNUVBYVTREVjA2LVlhYkUxeDh4UQ?oc=5",
+          "published_date": "Wed, 28 Oct 2026 07:00:00 GMT",
+          "time": "Wed, 28 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The American Presidency Project",
+          "summary": "Fallback discovery via Google News RSS; publisher: The American Presidency Project",
+          "source": "The American Presidency Project",
+          "sourceLabel": "The American Presidency Project",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1704,39 +2313,7 @@
           "source": "Al Jazeera",
           "sourceLabel": "Al Jazeera",
           "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "dbc08013b03ee23b",
-      "title": "US military kills 2 suspected narco-traffickers in Caribbean - Anadolu Ajansı",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 23 Dec 2026 04:11:23 GMT",
-      "lastSeen": "Wed, 23 Dec 2026 04:11:23 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVppUzN6Wk9XWWEtV0E3Q3ZoMFgybGdZcmFYeU9lbl81T0doTXVvc0hMYWZRRVVTd01sSUw5OFA4TjNUR00ybFJ1OFd6SnFNR2xvUWxOVy13QW0zcW95UEUxTTRGakljMlRLRXFaN0NXOGR0WTJyUXgtNHZBc2tkcF9Uc0ZpcW5vSEpTS2Q3Smk2dnI5MWtuUXd6NFFlSzQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US military kills 2 suspected narco-traffickers in Caribbean - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVppUzN6Wk9XWWEtV0E3Q3ZoMFgybGdZcmFYeU9lbl81T0doTXVvc0hMYWZRRVVTd01sSUw5OFA4TjNUR00ybFJ1OFd6SnFNR2xvUWxOVy13QW0zcW95UEUxTTRGakljMlRLRXFaN0NXOGR0WTJyUXgtNHZBc2tkcF9Uc0ZpcW5vSEpTS2Q3Smk2dnI5MWtuUXd6NFFlSzQ?oc=5",
-          "published_date": "Wed, 23 Dec 2026 04:11:23 GMT",
-          "time": "Wed, 23 Dec 2026 04:11:23 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Anadolu Ajansı",
-          "summary": "Fallback discovery via Google News RSS; publisher: Anadolu Ajansı",
-          "source": "Anadolu Ajansı",
-          "sourceLabel": "Anadolu Ajansı",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2537,8 +3114,8 @@
       ]
     },
     {
-      "id": "8cefa4bd864e9969",
-      "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
+      "id": "841ba2387b5c662e",
+      "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - U.S. Department of War (.gov)",
       "category": "general",
       "confidence": "low",
       "reportCount": 1,
@@ -2550,20 +3127,52 @@
       "firstSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
       "lastSeen": "Wed, 02 Sep 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREx1ei1uOU1nYmo3VWg5cEFac1FKcXVaQ1RxU3EtRUVSc0FjYkdEaGc2c09waVBaR3pQSTQwcHdjdlJiTS1rZ1AyZnhTQjlNRXF0cTZfWnNrbl80SDlLQ1pfTkZXOWRSZUlnRHl3OF9CWmpFbFh1MGYtbVlHT01laWY0MVF6RDNzRjFCSENHWC1FSmUzSWZGNEJ4SjhZbVlmMGtsQzZ4RGtOUDlhRVBzNW1JOExtYWpVd1BTU09aXzhYeE1zcFVfaERkdUlZN3lTaW8xZlpB?oc=5"
       ],
       "reports": [
         {
-          "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - US Southern Command (SOUTHCOM) (.mil)",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDREY1NkbVFsakdGcGNDeEU5S25YejhIRVZJd2ZQLVkzcGZOcWVlOHE4ZGFPVDY2M1J4czN6RUxqWXV0QlV1Z2RpZ3hGeXNlcFhWTU45X2FsV1ZjZlJfTU5HUTgtMktaZl9lRnJ6UTduT3FwNEVRMUJJb0RZZllyaGx0VERqSF9fbnR2ZU43U0dkMDZvVlZLX1lQelBvY3VheFZ5bnUxZTE4WVZwWHR1cTFaeUNhWElhTlFndG83Vmg1VnNnWDFwdDY1X0tUVEVobjNRUA?oc=5",
+          "title": "Officials Provide Progress Update on Major Operation 1 Year After its Launch - U.S. Department of War (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREx1ei1uOU1nYmo3VWg5cEFac1FKcXVaQ1RxU3EtRUVSc0FjYkdEaGc2c09waVBaR3pQSTQwcHdjdlJiTS1rZ1AyZnhTQjlNRXF0cTZfWnNrbl80SDlLQ1pfTkZXOWRSZUlnRHl3OF9CWmpFbFh1MGYtbVlHT01laWY0MVF6RDNzRjFCSENHWC1FSmUzSWZGNEJ4SjhZbVlmMGtsQzZ4RGtOUDlhRVBzNW1JOExtYWpVd1BTU09aXzhYeE1zcFVfaERkdUlZN3lTaW8xZlpB?oc=5",
           "published_date": "Wed, 02 Sep 2026 07:00:00 GMT",
           "time": "Wed, 02 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
-          "summary": "Fallback discovery via Google News RSS; publisher: US Southern Command (SOUTHCOM) (.mil)",
-          "source": "US Southern Command (SOUTHCOM) (.mil)",
-          "sourceLabel": "US Southern Command (SOUTHCOM) (.mil)",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: U.S. Department of War (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: U.S. Department of War (.gov)",
+          "source": "U.S. Department of War (.gov)",
+          "sourceLabel": "U.S. Department of War (.gov)",
           "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "aa029d4d125f5b1e",
+      "title": "Trump is using a $500M no-bid contract to build his White House ballroom - The Washington Post",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpOZk11NjBhVlNtSGJsTDcyMnA0Yy1PSzg4WlIyUy12Y19lVjh1WngwVlpGS1NzTmhBUXVoT21ZcVR4ZDI4MnpFdDJoX05oY1docVRpenlPandpUnhMNUJPQmtUVC1pQW5adFJ0SHBxTl9ReXc4cURkLVJhR09tZ2hSellTMWkzTHlIb3BXemw1UzlkQ3hVbV8zWUlVZFNnV3Bpd0dsSEU1QjZKdzVTWlln?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump is using a $500M no-bid contract to build his White House ballroom - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpOZk11NjBhVlNtSGJsTDcyMnA0Yy1PSzg4WlIyUy12Y19lVjh1WngwVlpGS1NzTmhBUXVoT21ZcVR4ZDI4MnpFdDJoX05oY1docVRpenlPandpUnhMNUJPQmtUVC1pQW5adFJ0SHBxTl9ReXc4cURkLVJhR09tZ2hSellTMWkzTHlIb3BXemw1UzlkQ3hVbV8zWUlVZFNnV3Bpd0dsSEU1QjZKdzVTWlln?oc=5",
+          "published_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "time": "Tue, 30 Jun 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Washington Post",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Washington Post",
+          "source": "The Washington Post",
+          "sourceLabel": "The Washington Post",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @WhiteHouse",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2598,38 +3207,6 @@
           "sourceLabel": "Reuters",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "9b808377f6ecd0dc",
-      "title": "The Secretary-General Remarks to the General Assembly Ad Hoc Committee Announcement of Voluntary Contributions to UNRWA - UNRWA",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmh2UDhTUFRUVkZrVlEybTVURmxzYTQ5SlpobGZSX09zQWhmcFV0QzBSdzc3YWZFZ2s5S0dENXJEMFBQOGdTOUxSYnZxY1FxSlBYbVEtM2toLUhFZnBscGhoNGRxSWlrT0Z6dnpZV0MtZjRKWGlzVklGdXg0UHBIZWt5M0dVUEx6clZfeUQ1cGE3Z0JuZjNjTlgwZXM1a1gxVWZZS19VRGV4NUN4UHJIZUE0c2s?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "The Secretary-General Remarks to the General Assembly Ad Hoc Committee Announcement of Voluntary Contributions to UNRWA - UNRWA",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmh2UDhTUFRUVkZrVlEybTVURmxzYTQ5SlpobGZSX09zQWhmcFV0QzBSdzc3YWZFZ2s5S0dENXJEMFBQOGdTOUxSYnZxY1FxSlBYbVEtM2toLUhFZnBscGhoNGRxSWlrT0Z6dnpZV0MtZjRKWGlzVklGdXg0UHBIZWt5M0dVUEx6clZfeUQ1cGE3Z0JuZjNjTlgwZXM1a1gxVWZZS19VRGV4NUN4UHJIZUE0c2s?oc=5",
-          "published_date": "Tue, 30 Jun 2026 07:00:00 GMT",
-          "time": "Tue, 30 Jun 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UNRWA",
-          "summary": "Fallback discovery via Google News RSS; publisher: UNRWA",
-          "source": "UNRWA",
-          "sourceLabel": "UNRWA",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -3018,234 +3595,6 @@
           "sourceLabel": "NASA (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "919a6cab596612c7",
-      "title": "NASA’s Roman Coronagraph Achieves Key Goal - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Dec 2026 18:17:59 GMT",
-      "lastSeen": "Tue, 22 Dec 2026 18:17:59 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqQ0R3NExOaXR3anBuQThaT0NzWWVlc0NjV0REVDdvY2RUX19NRXZzWmU5c2ctemI0cWxJcUd5ZDJGdUR6ZkJBNkc5Y1lPYWpIdGNJbC1sc3NVNWltOVB4eXpZdVNHdVh6N2RvdGlEbi1SWmhKMzRuUXhPYjM?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s Roman Coronagraph Achieves Key Goal - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqQ0R3NExOaXR3anBuQThaT0NzWWVlc0NjV0REVDdvY2RUX19NRXZzWmU5c2ctemI0cWxJcUd5ZDJGdUR6ZkJBNkc5Y1lPYWpIdGNJbC1sc3NVNWltOVB4eXpZdVNHdVh6N2RvdGlEbi1SWmhKMzRuUXhPYjM?oc=5",
-          "published_date": "Tue, 22 Dec 2026 18:17:59 GMT",
-          "time": "Tue, 22 Dec 2026 18:17:59 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "source": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceLabel": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "d71a3bc9113e6c54",
-      "title": "U.S. military holds drills near Guantánamo; pushback against Cuba action grows - Miami Herald",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Dec 2026 17:36:00 GMT",
-      "lastSeen": "Tue, 22 Dec 2026 17:36:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdwSWRDRlJyM2M0bGVvb3cyVkJOT0RHZVZoOTR3WEM0NTFGRW05d0l6VV9yLWE2ZWZqWTQwTUhfbTVmWG80WEpCOG04MXhhVWMzOHNmcGtzYm1LSGZPN2VfTHZscERic1kwQ0NEcUxrdTZsa3lLSlhJNkxscHVfNHZydVEwVDVLWWdxaGhDR0TSAZABQVVfeXFMT1BJcTBsV2YxWEE0ZzlhUGN1Ylhzb2xZc3pYZTRtZnhyMnNLUklLS0RTS01UYjdERzBUeUxlVmk0SjVMXzMtbkctdFo3cWx2WUhfQ1ZsdkxVcDY0Ri1CemtQdWpZOXhKTEFrRzQyb2V1YlFMWHNYRUhCZjhYdG50TmpfNTlBVkd4RTY2RlV2eUNE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "U.S. military holds drills near Guantánamo; pushback against Cuba action grows - Miami Herald",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdwSWRDRlJyM2M0bGVvb3cyVkJOT0RHZVZoOTR3WEM0NTFGRW05d0l6VV9yLWE2ZWZqWTQwTUhfbTVmWG80WEpCOG04MXhhVWMzOHNmcGtzYm1LSGZPN2VfTHZscERic1kwQ0NEcUxrdTZsa3lLSlhJNkxscHVfNHZydVEwVDVLWWdxaGhDR0TSAZABQVVfeXFMT1BJcTBsV2YxWEE0ZzlhUGN1Ylhzb2xZc3pYZTRtZnhyMnNLUklLS0RTS01UYjdERzBUeUxlVmk0SjVMXzMtbkctdFo3cWx2WUhfQ1ZsdkxVcDY0Ri1CemtQdWpZOXhKTEFrRzQyb2V1YlFMWHNYRUhCZjhYdG50TmpfNTlBVkd4RTY2RlV2eUNE?oc=5",
-          "published_date": "Tue, 22 Dec 2026 17:36:00 GMT",
-          "time": "Tue, 22 Dec 2026 17:36:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Miami Herald",
-          "summary": "Fallback discovery via Google News RSS; publisher: Miami Herald",
-          "source": "Miami Herald",
-          "sourceLabel": "Miami Herald",
-          "sourceType": "fallback-news",
-          "fallbackFor": "SOUTHCOM Official Reporting — GDELT Mirror",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "9a1b357b3b57df8a",
-      "title": "Trump says he doesn’t know if admin ‘will be able’ to sell Red Cross HQ after deal sparks blowback - CNN",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Dec 2026 17:12:57 GMT",
-      "lastSeen": "Tue, 22 Dec 2026 17:12:57 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Trump says he doesn’t know if admin ‘will be able’ to sell Red Cross HQ after deal sparks blowback - CNN",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
-          "published_date": "Tue, 22 Dec 2026 17:12:57 GMT",
-          "time": "Tue, 22 Dec 2026 17:12:57 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CNN",
-          "summary": "Fallback discovery via Google News RSS; publisher: CNN",
-          "source": "CNN",
-          "sourceLabel": "CNN",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "5157784003440931",
-      "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat - EL PAÍS English",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "colombia"
-      ],
-      "firstSeen": "Tue, 22 Dec 2026 14:27:18 GMT",
-      "lastSeen": "Tue, 22 Dec 2026 14:27:18 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5",
-          "published_date": "Tue, 22 Dec 2026 14:27:18 GMT",
-          "time": "Tue, 22 Dec 2026 14:27:18 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: EL PAÍS English",
-          "summary": "Fallback discovery via Google News RSS; publisher: EL PAÍS English",
-          "source": "EL PAÍS English",
-          "sourceLabel": "EL PAÍS English",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "e022205a57795ce2",
-      "title": "White House Ballroom Continues Proud Presidential Legacy - The White House (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 21 Oct 2025 07:00:00 GMT",
-      "lastSeen": "Tue, 21 Oct 2025 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDY3NEgzVWJLbWR3aU1DSjFxaVRmQmNNbjBnN3ZzVk9yUHBFMUctMXNSUTIzaXJXTEN4ckRUTzg2RTZsT0dFMk9Xd29zcGEtR2gtRkxqZjNQVmtGZW1jSmRBaXpXb3dvTUYxOXpGVWJrcnVyYTM5VHg1OS1pbVhQN3J3VzFHYTk2bWdTbUpJWXJHYXIyUEE?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House Ballroom Continues Proud Presidential Legacy - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDY3NEgzVWJLbWR3aU1DSjFxaVRmQmNNbjBnN3ZzVk9yUHBFMUctMXNSUTIzaXJXTEN4ckRUTzg2RTZsT0dFMk9Xd29zcGEtR2gtRkxqZjNQVmtGZW1jSmRBaXpXb3dvTUYxOXpGVWJrcnVyYTM5VHg1OS1pbVhQN3J3VzFHYTk2bWdTbUpJWXJHYXIyUEE?oc=5",
-          "published_date": "Tue, 21 Oct 2025 07:00:00 GMT",
-          "time": "Tue, 21 Oct 2025 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "118de3f0584192c9",
-      "title": "NATO official: KFOR will remain deployed where security is most needed - Kosovo Online",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEg0eVpMbzRvY3ZhVi10SGhxaGp4OHliTGsxZTdxbWg3R0tLVGFXeTIybDNoS1BVd3M2d2EtZGhtcHZCMm5GU0Y3YXpEZVFpa29ZZHMxNmM1T1V4Z0NrVXNWMW1VRW4tOE9LVnJIZk5VczlSS2ZleVRLX3NicXNhWDc5RktaRFJEZFVkcm14VkNnQjRIdkt1cEw4OFdYcFBrVGdYS0NrT3Z1Q0lLZmM4akp4Nmw3a2ZERU9hTVpUdTQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NATO official: KFOR will remain deployed where security is most needed - Kosovo Online",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEg0eVpMbzRvY3ZhVi10SGhxaGp4OHliTGsxZTdxbWg3R0tLVGFXeTIybDNoS1BVd3M2d2EtZGhtcHZCMm5GU0Y3YXpEZVFpa29ZZHMxNmM1T1V4Z0NrVXNWMW1VRW4tOE9LVnJIZk5VczlSS2ZleVRLX3NicXNhWDc5RktaRFJEZFVkcm14VkNnQjRIdkt1cEw4OFdYcFBrVGdYS0NrT3Z1Q0lLZmM4akp4Nmw3a2ZERU9hTVpUdTQ?oc=5",
-          "published_date": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "time": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Kosovo Online",
-          "summary": "Fallback discovery via Google News RSS; publisher: Kosovo Online",
-          "source": "Kosovo Online",
-          "sourceLabel": "Kosovo Online",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "120126f8c01ae97c",
-      "title": "‘Business as usual is a business of death’: UN adopts road safety pledge over US objection - UN News",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YY3pDcUR2NGRXeVU0UVhnTHlKTG9mQXJQMjB4c3VYU2FKWjVvRDhGb09COVZHazBHZlRaWDd6TVNTRDVwQnFnNWZLaXdUWW9vTS1LeUFHTQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "‘Business as usual is a business of death’: UN adopts road safety pledge over US objection - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YY3pDcUR2NGRXeVU0UVhnTHlKTG9mQXJQMjB4c3VYU2FKWjVvRDhGb09COVZHazBHZlRaWDd6TVNTRDVwQnFnNWZLaXdUWW9vTS1LeUFHTQ?oc=5",
-          "published_date": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "time": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UN News",
-          "summary": "Fallback discovery via Google News RSS; publisher: UN News",
-          "source": "UN News",
-          "sourceLabel": "UN News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
