@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:37:01.544226Z",
+  "updatedAt": "2026-12-25T00:40:50.451108Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
@@ -225,8 +225,8 @@
       "reports": [
         {
           "id": "d6dad6fb06f6",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034737",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034737",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 15/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
@@ -248,8 +248,8 @@
         },
         {
           "id": "9fae0543c05e",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan, Central African Republic",
           "summary": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
@@ -271,8 +271,8 @@
         },
         {
           "id": "9c034f88e8b2",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 20/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
@@ -294,8 +294,8 @@
         },
         {
           "id": "35473045e6d5",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in South Sudan",
           "summary": "On 22/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
@@ -318,94 +318,189 @@
       ]
     },
     {
-      "id": "4535817a0f46e322",
-      "title": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance",
-      "category": "general",
+      "id": "5e25194de87d99f1",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "category": "economic",
       "confidence": "moderate",
       "reportCount": 3,
       "sourceCount": 2,
       "sources": [
-        "rfi.fr",
+        "channelnewsasia.com",
         "news.google.com"
       ],
       "anchors": [
-        "haiti",
-        "uk"
+        "russia",
+        "uk",
+        "ukraine"
       ],
-      "firstSeen": "2026-12-24T11:41:30Z",
-      "lastSeen": "2026-12-24T11:41:30Z",
+      "firstSeen": "2026-12-24T17:15:53Z",
+      "lastSeen": "2026-12-24T21:19:00Z",
       "urls": [
-        "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDZ3UmE2YS1pSTRxdWFwTmNlUUhHSGtqQURVLXd2UHIxUmZRRzRBVjlmQXE3OXJrdFNsWEVvN0dyb2RWY2doNEdfaUJJN3Q1YUlLbGl5eHZNLXNkTTBzZ2NiRzJYX3hxMUVUdXdYME5WTy1tbjA4b2E3ZGF3bjdEeFM2OG5XdjNaWVV0bEJR?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmhzYnpJWTFhc0JiRXA5RzRHa3FLdVVuMGxULU93MExFVzE1ek5oaXhiSXpjeV9FcDhickFMWFE3blMyc1U3MFJWWUtyZjZ5UGg4a091YVowMW8wU0VZYVZEdlZ6bEUzc2lJbXdseWhZQ2Y4bGdUWGdzN2NyOXRTdU1FeXpFZzBodmRyMjNBYjdIQ2JjR2M5QVU5VFNpa1JFSGE4Z2stSGh3MGVsMGExZkt2Y0tHTDZremVlRmdzQVhteTA?oc=5"
+        "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5"
       ],
       "reports": [
         {
-          "id": "e3669abdee8d",
-          "sourceLabel": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-          "sourceName": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-          "sourceType": "international",
-          "title": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance",
-          "summary": "Hundreds of thousands of people in Haiti need “urgent assistance” as fighting between security forces and armed gangs has forced thousands from their homes, the United Nations has warned.",
-          "summary_snippet": "Hundreds of thousands of people in Haiti need “urgent assistance” as fighting between security forces and armed gangs has forced thousands from their homes, the United Nations has warned.",
-          "source": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-          "url": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-          "time": "2026-12-24T11:41:30Z",
-          "published_date": "2026-12-24T11:41:30Z",
-          "publishedDate": "2026-12-24T11:41:30Z",
-          "tag": "World",
+          "id": "a10395692284",
+          "sourceLabel": "CNA World",
+          "sourceName": "CNA World",
+          "sourceType": "news",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "summary": "Most of the front stays “calm”, Volodymyr Zelenskyy says, though Kyiv reports Russian drone attacks and shelling during the ceasefire.",
+          "summary_snippet": "Most of the front stays “calm”, Volodymyr Zelenskyy says, though Kyiv reports Russian drone attacks and shelling during the ceasefire.",
+          "source": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "time": "2026-12-24T21:19:00Z",
+          "published_date": "2026-12-24T21:19:00Z",
+          "publishedDate": "2026-12-24T21:19:00Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "rfi_world",
-            "sourceUrl": "https://www.rfi.fr/en/general/rss",
+            "sourceId": "cna_world",
+            "sourceUrl": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "94d0bd2b6974",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDZ3UmE2YS1pSTRxdWFwTmNlUUhHSGtqQURVLXd2UHIxUmZRRzRBVjlmQXE3OXJrdFNsWEVvN0dyb2RWY2doNEdfaUJJN3Q1YUlLbGl5eHZNLXNkTTBzZ2NiRzJYX3hxMUVUdXdYME5WTy1tbjA4b2E3ZGF3bjdEeFM2OG5XdjNaWVV0bEJR?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDZ3UmE2YS1pSTRxdWFwTmNlUUhHSGtqQURVLXd2UHIxUmZRRzRBVjlmQXE3OXJrdFNsWEVvN0dyb2RWY2doNEdfaUJJN3Q1YUlLbGl5eHZNLXNkTTBzZ2NiRzJYX3hxMUVUdXdYME5WTy1tbjA4b2E3ZGF3bjdEeFM2OG5XdjNaWVV0bEJR?oc=5",
-          "sourceType": "humanitarian",
-          "title": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance - AOL.co.uk",
-          "summary": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance AOL.co.uk",
-          "summary_snippet": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance AOL.co.uk",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDZ3UmE2YS1pSTRxdWFwTmNlUUhHSGtqQURVLXd2UHIxUmZRRzRBVjlmQXE3OXJrdFNsWEVvN0dyb2RWY2doNEdfaUJJN3Q1YUlLbGl5eHZNLXNkTTBzZ2NiRzJYX3hxMUVUdXdYME5WTy1tbjA4b2E3ZGF3bjdEeFM2OG5XdjNaWVV0bEJR?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDZ3UmE2YS1pSTRxdWFwTmNlUUhHSGtqQURVLXd2UHIxUmZRRzRBVjlmQXE3OXJrdFNsWEVvN0dyb2RWY2doNEdfaUJJN3Q1YUlLbGl5eHZNLXNkTTBzZ2NiRzJYX3hxMUVUdXdYME5WTy1tbjA4b2E3ZGF3bjdEeFM2OG5XdjNaWVV0bEJR?oc=5",
-          "time": "2026-12-24T11:41:30Z",
-          "published_date": "2026-12-24T11:41:30Z",
-          "publishedDate": "2026-12-24T11:41:30Z",
+          "id": "b21e947ce933",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Yahoo News UK",
+          "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Yahoo News UK",
+          "summary_snippet": "Ukraine and Russia trade blame over violations as Christmas truce begins Yahoo News UK",
+          "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
+          "time": "2026-12-24T17:48:44Z",
+          "published_date": "2026-12-24T17:48:44Z",
+          "publishedDate": "2026-12-24T17:48:44Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_humanitarian",
-            "sourceUrl": "https://news.google.com/rss/search?q=humanitarian+crisis+disaster+displacement+food+insecurity+emergency+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "f6f36d707e56",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmhzYnpJWTFhc0JiRXA5RzRHa3FLdVVuMGxULU93MExFVzE1ek5oaXhiSXpjeV9FcDhickFMWFE3blMyc1U3MFJWWUtyZjZ5UGg4a091YVowMW8wU0VZYVZEdlZ6bEUzc2lJbXdseWhZQ2Y4bGdUWGdzN2NyOXRTdU1FeXpFZzBodmRyMjNBYjdIQ2JjR2M5QVU5VFNpa1JFSGE4Z2stSGh3MGVsMGExZkt2Y0tHTDZremVlRmdzQVhteTA?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmhzYnpJWTFhc0JiRXA5RzRHa3FLdVVuMGxULU93MExFVzE1ek5oaXhiSXpjeV9FcDhickFMWFE3blMyc1U3MFJWWUtyZjZ5UGg4a091YVowMW8wU0VZYVZEdlZ6bEUzc2lJbXdseWhZQ2Y4bGdUWGdzN2NyOXRTdU1FeXpFZzBodmRyMjNBYjdIQ2JjR2M5QVU5VFNpa1JFSGE4Z2stSGh3MGVsMGExZkt2Y0tHTDZremVlRmdzQVhteTA?oc=5",
-          "sourceType": "americas-conflict",
-          "title": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance - RFI",
-          "summary": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance RFI",
-          "summary_snippet": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance RFI",
-          "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmhzYnpJWTFhc0JiRXA5RzRHa3FLdVVuMGxULU93MExFVzE1ek5oaXhiSXpjeV9FcDhickFMWFE3blMyc1U3MFJWWUtyZjZ5UGg4a091YVowMW8wU0VZYVZEdlZ6bEUzc2lJbXdseWhZQ2Y4bGdUWGdzN2NyOXRTdU1FeXpFZzBodmRyMjNBYjdIQ2JjR2M5QVU5VFNpa1JFSGE4Z2stSGh3MGVsMGExZkt2Y0tHTDZremVlRmdzQVhteTA?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmhzYnpJWTFhc0JiRXA5RzRHa3FLdVVuMGxULU93MExFVzE1ek5oaXhiSXpjeV9FcDhickFMWFE3blMyc1U3MFJWWUtyZjZ5UGg4a091YVowMW8wU0VZYVZEdlZ6bEUzc2lJbXdseWhZQ2Y4bGdUWGdzN2NyOXRTdU1FeXpFZzBodmRyMjNBYjdIQ2JjR2M5QVU5VFNpa1JFSGE4Z2stSGh3MGVsMGExZkt2Y0tHTDZremVlRmdzQVhteTA?oc=5",
-          "time": "2026-12-24T11:41:30Z",
-          "published_date": "2026-12-24T11:41:30Z",
-          "publishedDate": "2026-12-24T11:41:30Z",
+          "id": "0d66571dcb68",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame - The Eastern Herald",
+          "summary": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame The Eastern Herald",
+          "summary_snippet": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame The Eastern Herald",
+          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
+          "time": "2026-12-24T17:15:53Z",
+          "published_date": "2026-12-24T17:15:53Z",
+          "publishedDate": "2026-12-24T17:15:53Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_haiti_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Haiti+gangs+Port-au-Prince+transitional+government+security+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e390cae99025d4ac",
+      "title": "Putin Says Russia Ukraine Christmas Ceasefire Is Holding - cwibc.co.id",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 3,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-24T16:01:19Z",
+      "lastSeen": "2026-12-25T00:29:00Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTTVjbUpHRm1BX1ZoRXpUWFlmSlk4ZG9rbmpSUmYtZVhjdlFXNDc0NFRtdVpEams3cDY5bUhjNHFFcE54a2FkTTViTG9mekQ5U3NJWTdOWUhHeUFEVzRCeUVYQXJObG1fRV9MQUljcV8?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0JNb0xiQzk0eWpQeUdRbUV0VHltUGFid0p6SUxRU0tfcklXQkVXTzZQVVZaZElyQ3VZTDlJZTNNR0U4ZnoxT2l4b1RLUlB1R2ZOV29RcWVnalkzU28xMmZRSmxWWjBVQlF4bDV3SjZ4S2ZMYWRPWjF1TWhSRlMyNFpn?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0luaktJM2gxWGplQnFIR1F4YllFdHZpclBYa3ROdmtsck9GbV9sdU5scDVYZnJYYnFGWXVhazZCVTJOV3pOUzI1T3RvUmZzMjBpMnFwVXBDZldLQXduNTByN0JzT1F0eUpTWHNOVkVZM2dBb2dXenRPN3Zna0ZVN2NoUGE3dS1FY2JsaTQyQTg5RFoyd2JBcXBn?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "e5c56e6c1e00",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Putin Says Russia Ukraine Christmas Ceasefire Is Holding - cwibc.co.id",
+          "summary": "Putin Says Russia Ukraine Christmas Ceasefire Is Holding cwibc.co.id",
+          "summary_snippet": "Putin Says Russia Ukraine Christmas Ceasefire Is Holding cwibc.co.id",
+          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTTVjbUpHRm1BX1ZoRXpUWFlmSlk4ZG9rbmpSUmYtZVhjdlFXNDc0NFRtdVpEams3cDY5bUhjNHFFcE54a2FkTTViTG9mekQ5U3NJWTdOWUhHeUFEVzRCeUVYQXJObG1fRV9MQUljcV8?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTTVjbUpHRm1BX1ZoRXpUWFlmSlk4ZG9rbmpSUmYtZVhjdlFXNDc0NFRtdVpEams3cDY5bUhjNHFFcE54a2FkTTViTG9mekQ5U3NJWTdOWUhHeUFEVzRCeUVYQXJObG1fRV9MQUljcV8?oc=5",
+          "time": "2026-12-25T00:29:00Z",
+          "published_date": "2026-12-25T00:29:00Z",
+          "publishedDate": "2026-12-25T00:29:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "71b366708acb",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding - Yahoo News UK",
+          "summary": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding Yahoo News UK",
+          "summary_snippet": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding Yahoo News UK",
+          "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0JNb0xiQzk0eWpQeUdRbUV0VHltUGFid0p6SUxRU0tfcklXQkVXTzZQVVZaZElyQ3VZTDlJZTNNR0U4ZnoxT2l4b1RLUlB1R2ZOV29RcWVnalkzU28xMmZRSmxWWjBVQlF4bDV3SjZ4S2ZMYWRPWjF1TWhSRlMyNFpn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0JNb0xiQzk0eWpQeUdRbUV0VHltUGFid0p6SUxRU0tfcklXQkVXTzZQVVZaZElyQ3VZTDlJZTNNR0U4ZnoxT2l4b1RLUlB1R2ZOV29RcWVnalkzU28xMmZRSmxWWjBVQlF4bDV3SjZ4S2ZMYWRPWjF1TWhSRlMyNFpn?oc=5",
+          "time": "2026-12-24T21:41:17Z",
+          "published_date": "2026-12-24T21:41:17Z",
+          "publishedDate": "2026-12-24T21:41:17Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "9913b84a13c4",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0luaktJM2gxWGplQnFIR1F4YllFdHZpclBYa3ROdmtsck9GbV9sdU5scDVYZnJYYnFGWXVhazZCVTJOV3pOUzI1T3RvUmZzMjBpMnFwVXBDZldLQXduNTByN0JzT1F0eUpTWHNOVkVZM2dBb2dXenRPN3Zna0ZVN2NoUGE3dS1FY2JsaTQyQTg5RFoyd2JBcXBn?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0luaktJM2gxWGplQnFIR1F4YllFdHZpclBYa3ROdmtsck9GbV9sdU5scDVYZnJYYnFGWXVhazZCVTJOV3pOUzI1T3RvUmZzMjBpMnFwVXBDZldLQXduNTByN0JzT1F0eUpTWHNOVkVZM2dBb2dXenRPN3Zna0ZVN2NoUGE3dS1FY2JsaTQyQTg5RFoyd2JBcXBn?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine, Russia presidents say ceasefire is holding, Kyiv urges truce extension - DW.com",
+          "summary": "Ukraine, Russia presidents say ceasefire is holding, Kyiv urges truce extension DW.com",
+          "summary_snippet": "Ukraine, Russia presidents say ceasefire is holding, Kyiv urges truce extension DW.com",
+          "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0luaktJM2gxWGplQnFIR1F4YllFdHZpclBYa3ROdmtsck9GbV9sdU5scDVYZnJYYnFGWXVhazZCVTJOV3pOUzI1T3RvUmZzMjBpMnFwVXBDZldLQXduNTByN0JzT1F0eUpTWHNOVkVZM2dBb2dXenRPN3Zna0ZVN2NoUGE3dS1FY2JsaTQyQTg5RFoyd2JBcXBn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0luaktJM2gxWGplQnFIR1F4YllFdHZpclBYa3ROdmtsck9GbV9sdU5scDVYZnJYYnFGWXVhazZCVTJOV3pOUzI1T3RvUmZzMjBpMnFwVXBDZldLQXduNTByN0JzT1F0eUpTWHNOVkVZM2dBb2dXenRPN3Zna0ZVN2NoUGE3dS1FY2JsaTQyQTg5RFoyd2JBcXBn?oc=5",
+          "time": "2026-12-24T16:01:19Z",
+          "published_date": "2026-12-24T16:01:19Z",
+          "publishedDate": "2026-12-24T16:01:19Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -432,8 +527,8 @@
       "reports": [
         {
           "id": "7986a17abcec",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034743",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034743",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in Central African Republic, Chad",
           "summary": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 24/12/2026.",
@@ -455,8 +550,8 @@
         },
         {
           "id": "24aeb80b7afd",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in Central African Republic",
           "summary": "On 21/12/2026, a forest fire started in Central African Republic, until 24/12/2026.",
@@ -478,8 +573,8 @@
         },
         {
           "id": "9a06eaa68f3e",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034736",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034736",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in Central African Republic, Chad",
           "summary": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 24/12/2026.",
@@ -526,8 +621,8 @@
       "reports": [
         {
           "id": "c40c1e2d508a",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQm1jbks0clZ2bTRYUXFGd1RWSWp6Z0RlTnFocGl0R0RUWGMybW0tTTl5V0d1Zl9pTUIzQ3ZJM1lRclItN3pZdlZBdnh1MWliRDhETWk4WFhROFlSRFI1ajNCUzR4dng2R1hlSVM3allYQzNqTGRJaXNCbF9UMmFpZDFzTm1UZFB0VldKRnpUczRKTGZPb1g5ZFJWWGlFTTI5MWVJ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQm1jbks0clZ2bTRYUXFGd1RWSWp6Z0RlTnFocGl0R0RUWGMybW0tTTl5V0d1Zl9pTUIzQ3ZJM1lRclItN3pZdlZBdnh1MWliRDhETWk4WFhROFlSRFI1ajNCUzR4dng2R1hlSVM3allYQzNqTGRJaXNCbF9UMmFpZDFzTm1UZFB0VldKRnpUczRKTGZPb1g5ZFJWWGlFTTI5MWVJ?oc=5",
           "sourceType": "europe-conflict",
           "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire - ABC News & Headlines – Australian Broadcasting Corporation",
           "summary": "Ukraine and Russia accuse each other of breaching holiday ceasefire ABC News & Headlines – Australian Broadcasting Corporation",
@@ -549,8 +644,8 @@
         },
         {
           "id": "745a69030dda",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRVlxdmE1WThsbHV6YWhXQW4zYkdxQXZwM1Rib016OXVRcmlWQ20zaXUzTUljYy1FZEx1Z0VGZlNhZE5sTGY3UkVDbmhGZ1BLeTdDNjYxNjRnbXI5MGxMdXFvVlU5dHROQ3RUMTRGRVRGU0h5OFdiNUFLdHlsS2Myd1hyUEZTVDNDRHcwOU5URjFOVUN3Rzk3TDdIX1ljLXlpcGotRDBwc0RYTHVfY2dyZ1FLWlV4YkxqQ0c1ZHlxNjkwcFFmazhRZE02ZmpTSGJoUUJudWl3cTgxcHBMRmZ2cHQzWTAwLXRrdkdtRWd4U0JENUNDMGRaZG0yeWs1ZXRiSkp2WHg3MA?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRVlxdmE1WThsbHV6YWhXQW4zYkdxQXZwM1Rib016OXVRcmlWQ20zaXUzTUljYy1FZEx1Z0VGZlNhZE5sTGY3UkVDbmhGZ1BLeTdDNjYxNjRnbXI5MGxMdXFvVlU5dHROQ3RUMTRGRVRGU0h5OFdiNUFLdHlsS2Myd1hyUEZTVDNDRHcwOU5URjFOVUN3Rzk3TDdIX1ljLXlpcGotRDBwc0RYTHVfY2dyZ1FLWlV4YkxqQ0c1ZHlxNjkwcFFmazhRZE02ZmpTSGJoUUJudWl3cTgxcHBMRmZ2cHQzWTAwLXRrdkdtRWd4U0JENUNDMGRaZG0yeWs1ZXRiSkp2WHg3MA?oc=5",
           "sourceType": "europe-conflict",
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - Bozeman Daily Chronicle",
           "summary": "Russia and Ukraine accuse each other of violating Christmas ceasefire Bozeman Daily Chronicle",
@@ -572,8 +667,8 @@
         },
         {
           "id": "65e4c9de219f",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0lhcG93d1FjYWFXcGhjWm9PY0JZM2ZYbXpPQ1JOZmVwYU1aSzZubHc5VUJYSzZqSGRsbVJQelNORnNsdGlGdFpOaVpOVFp4TWlZUVRnZHQxaHlEWFE0eWM0enlFbEVSR19yUXpKaHZyMF9ZRHZvbndVVDB2RG95bjJpN1hMYTB0LW56WTZQVFY4aTVXYk82dFhIZERiN05z?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0lhcG93d1FjYWFXcGhjWm9PY0JZM2ZYbXpPQ1JOZmVwYU1aSzZubHc5VUJYSzZqSGRsbVJQelNORnNsdGlGdFpOaVpOVFp4TWlZUVRnZHQxaHlEWFE0eWM0enlFbEVSR19yUXpKaHZyMF9ZRHZvbndVVDB2RG95bjJpN1hMYTB0LW56WTZQVFY4aTVXYk82dFhIZERiN05z?oc=5",
           "sourceType": "europe-conflict",
           "title": "Russia and Ukraine Accuse Each Other of Breaking Christmas Ceasefire - gadget.qoo10.co.id",
           "summary": "Russia and Ukraine Accuse Each Other of Breaking Christmas Ceasefire gadget.qoo10.co.id",
@@ -596,94 +691,93 @@
       ]
     },
     {
-      "id": "8e90949712a658c7",
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Yahoo News UK",
-      "category": "economic",
+      "id": "e834ec22d7b80109",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "category": "general",
       "confidence": "low",
       "reportCount": 3,
       "sourceCount": 1,
       "sources": [
-        "news.google.com"
+        "bbc.co.uk"
       ],
       "anchors": [
-        "russia",
         "uk",
         "ukraine"
       ],
-      "firstSeen": "2026-12-24T16:41:10Z",
-      "lastSeen": "2026-12-24T17:48:44Z",
+      "firstSeen": "2026-12-24T13:22:27Z",
+      "lastSeen": "2026-12-24T14:15:54Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCaGlkNkNxTHRjajBiVHZSVi1kUzdveUs3LTVCdDRITzRHWm83ZUZKMDVjbXMzaUNBU1NuYjVSQTNiZkRWLV9MWERGVWt5bjk0dWItekZmTEMwNXY5LXc2ZDl2WnpKZGswZGZ6NkpseF9JZGs?oc=5"
+        "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
       ],
       "reports": [
         {
-          "id": "b21e947ce933",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Yahoo News UK",
-          "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Yahoo News UK",
-          "summary_snippet": "Ukraine and Russia trade blame over violations as Christmas truce begins Yahoo News UK",
-          "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnM5M085YVl3M0V0Ti1tT0ZJeUtIYVVlbnI3TG9sdzk1NXFCaVVxYVNaSWVBcmhRTm9pa2FTSThjcHpxOWZvd1VMaExZY0RDU3Y5cjVCS2N6bk81ZlA5c0lwN2t2OTVIS2RJc2pDekV4ZzZhbFZQckE3OFJDWjFueWZWMEpPdw?oc=5",
-          "time": "2026-12-24T17:48:44Z",
-          "published_date": "2026-12-24T17:48:44Z",
-          "publishedDate": "2026-12-24T17:48:44Z",
-          "tag": "World",
+          "id": "0c7dd5443f13",
+          "sourceLabel": "BBC Europe",
+          "sourceName": "BBC Europe",
+          "sourceType": "regional",
+          "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+          "summary": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+          "summary_snippet": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+          "source": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-24T14:15:54Z",
+          "published_date": "2026-12-24T14:15:54Z",
+          "publishedDate": "2026-12-24T14:15:54Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "bbc_europe",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "0d66571dcb68",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame - The Eastern Herald",
-          "summary": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame The Eastern Herald",
-          "summary_snippet": "Christmas Truce Holds in Patches as Russia and Ukraine Trade Blame The Eastern Herald",
-          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTV5X283aGUzUnc5eHdSSlZhdEZJcW42d3c5bzZNcTB3MDFqODhuQVZZWjhwSGZUdDRvNTYzSTdGLUFJdjdnc1NGUV9TNC0wMmR2TWc5Ymd3TWtzRmx5Z3NKSVJhSVloOFNkaWQ3ejRrLTlQdk1TaC11UnBVb1lOY0ZOZ0dQX2dfNF8yNmpnOW02aUF5LTFMOXNQalU5dw?oc=5",
-          "time": "2026-12-24T17:15:53Z",
-          "published_date": "2026-12-24T17:15:53Z",
-          "publishedDate": "2026-12-24T17:15:53Z",
-          "tag": "World",
+          "id": "66ac60b62caa",
+          "sourceLabel": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "sourceType": "international",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+          "summary_snippet": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+          "source": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-24T13:27:00Z",
+          "published_date": "2026-12-24T13:27:00Z",
+          "publishedDate": "2026-12-24T13:27:00Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "c01e36b7f23e",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Ukraine and Russia trade accusations over truce violations - RTE.ie",
-          "summary": "Ukraine and Russia trade accusations over truce violations RTE.ie",
-          "summary_snippet": "Ukraine and Russia trade accusations over truce violations RTE.ie",
-          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCaGlkNkNxTHRjajBiVHZSVi1kUzdveUs3LTVCdDRITzRHWm83ZUZKMDVjbXMzaUNBU1NuYjVSQTNiZkRWLV9MWERGVWt5bjk0dWItekZmTEMwNXY5LXc2ZDl2WnpKZGswZGZ6NkpseF9JZGs?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCaGlkNkNxTHRjajBiVHZSVi1kUzdveUs3LTVCdDRITzRHWm83ZUZKMDVjbXMzaUNBU1NuYjVSQTNiZkRWLV9MWERGVWt5bjk0dWItekZmTEMwNXY5LXc2ZDl2WnpKZGswZGZ6NkpseF9JZGs?oc=5",
-          "time": "2026-12-24T16:41:10Z",
-          "published_date": "2026-12-24T16:41:10Z",
-          "publishedDate": "2026-12-24T16:41:10Z",
-          "tag": "World",
+          "id": "f6ef7a89ad7c",
+          "sourceLabel": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+          "sourceName": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+          "sourceType": "international",
+          "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+          "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+          "summary_snippet": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+          "source": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-24T13:22:27Z",
+          "published_date": "2026-12-24T13:22:27Z",
+          "publishedDate": "2026-12-24T13:22:27Z",
+          "tag": "Breaking",
           "confidence": "DEVELOPING",
-          "breaking": false,
+          "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "bbc_world",
+            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
             "feedFormat": "rss"
           }
         }
@@ -714,8 +808,8 @@
       "reports": [
         {
           "id": "0d28485636ec",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "sourceLabel": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
           "sourceType": "international",
           "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
           "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
@@ -737,8 +831,8 @@
         },
         {
           "id": "3c8c9292f096",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZEVoOUJXcmJNZ2VSelhsOUhGc2UtZldIVHEtaFZxRHNjVVIyNkJ5NlpqdEpiMlZuQ2phRjFCMkhfSEttSjRRQWVhUnhfQ0M3SEM2MnV2a1JMYzRTcjhhZFdQb3dIMmNQY0IwTjNXdGpoalFCV1l0ckVDdUpiUlJlX1JCNUpjZk1vc0hWU0pDZl9UMzBaencyV01YNjlVNHJtT1d1VnNPT01hRnJoRGNDWmpuTGJBNEU2ZW5WeGN6MFRvN0JjeWfSAcsBQVVfeXFMTWYtVG5NTWlBa3R0akdnNU5YYzZZYXdWb2lEWWtSTjRNZUpJcUZfWmtUdVRBb0hVU0h0UEkyNWNadkJDc1poSU1ZMjVjOE1ES2F2cjVQMlBnX3pQQV9oZ2dJeWxHYlRuWGJBWW1JWVlyNXVBODRVTTlsUU5VNjdMNXFuV2pZdHZRbHNWTll1akdxaDJPNVNIbkpDRERyYkxQLVlBak1jT1dPZmFWODlhTzNmVW5sZXhma0xDOTUtbjdtRWFqaEdiZlpiS3M?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZEVoOUJXcmJNZ2VSelhsOUhGc2UtZldIVHEtaFZxRHNjVVIyNkJ5NlpqdEpiMlZuQ2phRjFCMkhfSEttSjRRQWVhUnhfQ0M3SEM2MnV2a1JMYzRTcjhhZFdQb3dIMmNQY0IwTjNXdGpoalFCV1l0ckVDdUpiUlJlX1JCNUpjZk1vc0hWU0pDZl9UMzBaencyV01YNjlVNHJtT1d1VnNPT01hRnJoRGNDWmpuTGJBNEU2ZW5WeGN6MFRvN0JjeWfSAcsBQVVfeXFMTWYtVG5NTWlBa3R0akdnNU5YYzZZYXdWb2lEWWtSTjRNZUpJcUZfWmtUdVRBb0hVU0h0UEkyNWNadkJDc1poSU1ZMjVjOE1ES2F2cjVQMlBnX3pQQV9oZ2dJeWxHYlRuWGJBWW1JWVlyNXVBODRVTTlsUU5VNjdMNXFuV2pZdHZRbHNWTll1akdxaDJPNVNIbkpDRERyYkxQLVlBak1jT1dPZmFWODlhTzNmVW5sZXhma0xDOTUtbjdtRWFqaEdiZlpiS3M?oc=5",
           "sourceType": "europe-conflict",
           "title": "U.S. working with russia and Ukraine to find solution for lasting peace - Rubio - Ukranews",
           "summary": "U.S. working with russia and Ukraine to find solution for lasting peace - Rubio Ukranews",
@@ -783,8 +877,8 @@
       "reports": [
         {
           "id": "1bb54c84463c",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObU53VkFqTW1LbWRfSk14UElJYjN6bkt6OTRCZHpCbDQ5RzFTNkFTNEhCWXgxd29qcDlCWllHNXNnVm1KSnJPWVpLUjRXWWtYMkV0ajBMTFB4cW1IQURJWlFPRnU0dzJ0S1FMNk5qeVUxeXAycXUxQTQ5Y3cwTkpKUXVTdklndnhHQ3pnaHAtb3hwdUhRWVZXV3B6MmVUc2lIZ3pR0gGjAUFVX3lxTE5tTndWQWpNbUttZF9KTXhQSUliM3puS3o5NEJkekJsNDlHMVM2QVM0SEJZeDF3b2pwOUJaWUc1c2dWbUpKck9ZWktSNFdZa1gyRXRqMExMUHhxbUhBRElaUU9GdTR3MnRLUUw2Tmp5VTF5cDJxdTFBNDljdzBOSkpRdVN2SWd2eEdDemdocC1veHB1SFFZVldXcHoyZVRzaUhnelE?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObU53VkFqTW1LbWRfSk14UElJYjN6bkt6OTRCZHpCbDQ5RzFTNkFTNEhCWXgxd29qcDlCWllHNXNnVm1KSnJPWVpLUjRXWWtYMkV0ajBMTFB4cW1IQURJWlFPRnU0dzJ0S1FMNk5qeVUxeXAycXUxQTQ5Y3cwTkpKUXVTdklndnhHQ3pnaHAtb3hwdUhRWVZXV3B6MmVUc2lIZ3pR0gGjAUFVX3lxTE5tTndWQWpNbUttZF9KTXhQSUliM3puS3o5NEJkekJsNDlHMVM2QVM0SEJZeDF3b2pwOUJaWUc1c2dWbUpKck9ZWktSNFdZa1gyRXRqMExMUHhxbUhBRElaUU9GdTR3MnRLUUw2Tmp5VTF5cDJxdTFBNDljdzBOSkpRdVN2SWd2eEdDemdocC1veHB1SFFZVldXcHoyZVRzaUhnelE?oc=5",
           "sourceType": "europe-conflict",
           "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’ - The Hill",
           "summary": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’ The Hill",
@@ -830,55 +924,6 @@
       ]
     },
     {
-      "id": "2ea922f9bf256dfb",
-      "title": "NATO prepared to defend allies from any Iranian threat, official says - Washington Times",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "iran",
-        "nato"
-      ],
-      "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXRtSHhob196XzZQbUZYUkx2N3MwNnZBNkJacmczamdNRzJUekRsNWNnYTQ3WjhINlJEcDdhVlJ2VmVCNTlBa1psdl96cEJTb244OGI3eHBWZXYxa0JzVjB1VXQtNzNSRFJMelZOc1FSZmRKeXhHWkdiVlNWaVRyYVc2NlYtWWpfVUROcWMybHJGRUZZMnZGdm8tM3pWM2lVZmoydHZsSThCdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01aVNKS0wtd2VFMld4YjA1YU5xcC1VV3JDUFVnM0hmOHd5eHZCbGxnYy1vRDhocTRRSk5NSEI2cDhYVHY1VFAtNGxfSQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NATO prepared to defend allies from any Iranian threat, official says - Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXRtSHhob196XzZQbUZYUkx2N3MwNnZBNkJacmczamdNRzJUekRsNWNnYTQ3WjhINlJEcDdhVlJ2VmVCNTlBa1psdl96cEJTb244OGI3eHBWZXYxa0JzVjB1VXQtNzNSRFJMelZOc1FSZmRKeXhHWkdiVlNWaVRyYVc2NlYtWWpfVUROcWMybHJGRUZZMnZGdm8tM3pWM2lVZmoydHZsSThCdw?oc=5",
-          "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "time": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Washington Times",
-          "summary": "Fallback discovery via Google News RSS; publisher: Washington Times",
-          "source": "Washington Times",
-          "sourceLabel": "Washington Times",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "NATO ‘prepared’ to defend allies amid reported Iran threat - The New Region",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01aVNKS0wtd2VFMld4YjA1YU5xcC1VV3JDUFVnM0hmOHd5eHZCbGxnYy1vRDhocTRRSk5NSEI2cDhYVHY1VFAtNGxfSQ?oc=5",
-          "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "time": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The New Region",
-          "summary": "Fallback discovery via Google News RSS; publisher: The New Region",
-          "source": "The New Region",
-          "sourceLabel": "The New Region",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "61c53cd5f04eb7ec",
       "title": "Joint statement - North Atlantic Treaty Organization | NATO",
       "category": "diplomatic",
@@ -916,6 +961,54 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnBuTTFkSmNsd1RyQUQ2NGFka0d6aUxnSWZnYlhYaHNFbC0ydlJlOW94SjIxVmh0emFfZDNPdUMzb2xpeUhuR0NUOVEzdmZkSVRTSnpfWTVFZG5QTjR2TlZiZXF0TEp4cHRRU1VtRjFzWXVmaXQ1b3NMdVBMLTBwejJXSnVtRVlfVTFOaW1tMHhXY1RtU0F3QV9mdVluYUgzUUNYdFlrYXFLM1g3VnFsSHRSUEU0blg4WDVrb1dXTWNMSG0wMHVmWmd3blRFTU5M?oc=5",
           "published_date": "Thu, 24 Mar 2022 07:00:00 GMT",
           "time": "Thu, 24 Mar 2022 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "cab09a0d85b19b11",
+      "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Fri, 08 Nov 2024 08:00:00 GMT",
+      "lastSeen": "Thu, 22 Apr 2021 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
+          "published_date": "Fri, 08 Nov 2024 08:00:00 GMT",
+          "time": "Fri, 08 Nov 2024 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        },
+        {
+          "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
+          "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
+          "time": "Thu, 22 Apr 2021 07:00:00 GMT",
           "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
           "source": "North Atlantic Treaty Organization | NATO",
@@ -978,75 +1071,9 @@
       ]
     },
     {
-      "id": "acda6f3706b2aabf",
-      "title": "Green forest fire notification in Côte d'Ivoire",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "gdacs.org"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-24T12:04:32Z",
-      "lastSeen": "2026-12-24T20:01:44Z",
-      "urls": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034733"
-      ],
-      "reports": [
-        {
-          "id": "9c576a90ea9d",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Côte d'Ivoire",
-          "summary": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026.",
-          "summary_snippet": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
-          "time": "2026-12-24T20:01:44Z",
-          "published_date": "2026-12-24T20:01:44Z",
-          "publishedDate": "2026-12-24T20:01:44Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "5bfdf0430e2d",
-          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034733",
-          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034733",
-          "sourceType": "climate-hazard",
-          "title": "Green forest fire notification in Côte d'Ivoire",
-          "summary": "On 15/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026.",
-          "summary_snippet": "On 15/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026.",
-          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034733",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034733",
-          "time": "2026-12-24T12:04:32Z",
-          "published_date": "2026-12-24T12:04:32Z",
-          "publishedDate": "2026-12-24T12:04:32Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "gdacs_global_disaster_alerts",
-            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "44bed2b7691eb0cc",
-      "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - WGAU Radio | Athens, GA",
-      "category": "general",
+      "id": "6ab22df5db70ee41",
+      "title": "Christmas Ceasefire Largely Holds in Ukraine as Kyiv and Moscow Trade Violation Claims - Cameroon Concord",
+      "category": "diplomatic",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
@@ -1054,58 +1081,195 @@
         "news.google.com"
       ],
       "anchors": [
-        "gaza"
+        "russia",
+        "uk",
+        "ukraine"
       ],
-      "firstSeen": "2026-12-24T11:32:20Z",
-      "lastSeen": "2026-12-24T18:01:16Z",
+      "firstSeen": "2026-12-24T20:43:00Z",
+      "lastSeen": "2026-12-24T21:05:32Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2F0amlnUmQ2V09xbmxEbUl2dGJQM3VZcE56SWRsQ2ZLbk5CWVY4VE83MzllaU9ieUFHcnJ1UXVPZVBlYnZxc1FYa1hKc1dlQXhCdG9zUktSS0t1TXRxWmhjMWdtaFRWX2RBcHc2Y0NEblhmUnRGRXdyLWRZd2J6ZUI4UnNpRUNL0gGcAUFVX3lxTE1LRXE2QWYyaGY2cDRub1ZOcWpxckhlclhCN1UxQWlKT08yajByWVRLTkM2dU01WDBNX1Q5cllvTkFsMjJJMW4tTGhjVkNDZ3F4bURpZnhUbXFyRHZzMmVpZmhISTlwUVljTmJsamp6RVR5em5ZNWpBSmhyNGF4OFVKY0d0UG5mMzJrVG5Dd3dtWDBKRUtfUWtoZkVrRw?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWFoYTFkRTZEbzNjQVVlV0pJeWRkOHBBUzVEbjRYVHlNNG0wUXhSMDRuUG1jRmtkUnNnUWJ6TGFiM3N1Wnc1WV8zUzFYV0J0THR0QkVUSTd3dXBHMjVJeXZjOTZJUG4wSGdFWl96SVEwYmxHUVN1dWJHOHJSQWpNREEyM09ZdDg4cUJ6NGJB0gGiAUFVX3lxTE5GQXFjc1BiTFRJSmxKa09xOExBcFJlNldtUFhBTmQ1Y0tuR0RvOEs4eVZkcmFrek9vdVd0Vno0UlFUUGF6SUF3UHFCVDVwVkE4Q2xEMlF0TEt5LW5CVkUzZGxTcW1qMWRXVnVKMGdhSEFOTG5MLUxjUGRjWnFoajIxU2F2elRMRFA1S3N1M3NLY1Q5aV9faFVkRGEyYm9ya1JPdw?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3JtaU5oMWszSmJhbHhpVFoyRnZHWVJMVDUtTkxMU0hpa1cyUGM1T3IwTlZxV2YzT3FxOEVnNmFPNndZY2tNd3VpOTQ4NTZqcTVyUFJaQVFrVzl4VmQ4azJKM1JWMmZVV05POW1UOG85WDFHN2IzYkZqc3NhVGNheVJlTlFTdThUbzA2RGRhdWtMLTdtbUp1RUM2NDJxNThUbVJr?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1dLS192M2hqdTlrSmszY1VPUGwwczBLTTVRVTBhN2hvb2ZtbURZaElMWDdZa2M4ZGVrUmMwZ2ZjWnE5blphSmJxYnBuVUFtT2tBTXVZS0owV0pGcklueTlpeEc1NVVOaUVuRkJvdk5Ba3lYXzlOT3NCT2ZCZ1RJcmVfM09RM1Z1R2hDTjJoeVRLdTNiTzYzQUJPQQ?oc=5"
       ],
       "reports": [
         {
-          "id": "157664c532cf",
-          "sourceLabel": "Google News — Middle East Security",
-          "sourceName": "Google News — Middle East Security",
-          "sourceType": "middle-east",
-          "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - WGAU Radio | Athens, GA",
-          "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news WGAU Radio | Athens, GA",
-          "summary_snippet": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news WGAU Radio | Athens, GA",
-          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2F0amlnUmQ2V09xbmxEbUl2dGJQM3VZcE56SWRsQ2ZLbk5CWVY4VE83MzllaU9ieUFHcnJ1UXVPZVBlYnZxc1FYa1hKc1dlQXhCdG9zUktSS0t1TXRxWmhjMWdtaFRWX2RBcHc2Y0NEblhmUnRGRXdyLWRZd2J6ZUI4UnNpRUNL0gGcAUFVX3lxTE1LRXE2QWYyaGY2cDRub1ZOcWpxckhlclhCN1UxQWlKT08yajByWVRLTkM2dU01WDBNX1Q5cllvTkFsMjJJMW4tTGhjVkNDZ3F4bURpZnhUbXFyRHZzMmVpZmhISTlwUVljTmJsamp6RVR5em5ZNWpBSmhyNGF4OFVKY0d0UG5mMzJrVG5Dd3dtWDBKRUtfUWtoZkVrRw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2F0amlnUmQ2V09xbmxEbUl2dGJQM3VZcE56SWRsQ2ZLbk5CWVY4VE83MzllaU9ieUFHcnJ1UXVPZVBlYnZxc1FYa1hKc1dlQXhCdG9zUktSS0t1TXRxWmhjMWdtaFRWX2RBcHc2Y0NEblhmUnRGRXdyLWRZd2J6ZUI4UnNpRUNL0gGcAUFVX3lxTE1LRXE2QWYyaGY2cDRub1ZOcWpxckhlclhCN1UxQWlKT08yajByWVRLTkM2dU01WDBNX1Q5cllvTkFsMjJJMW4tTGhjVkNDZ3F4bURpZnhUbXFyRHZzMmVpZmhISTlwUVljTmJsamp6RVR5em5ZNWpBSmhyNGF4OFVKY0d0UG5mMzJrVG5Dd3dtWDBKRUtfUWtoZkVrRw?oc=5",
-          "time": "2026-12-24T18:01:16Z",
-          "published_date": "2026-12-24T18:01:16Z",
-          "publishedDate": "2026-12-24T18:01:16Z",
+          "id": "16877f825b49",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Christmas Ceasefire Largely Holds in Ukraine as Kyiv and Moscow Trade Violation Claims - Cameroon Concord",
+          "summary": "Christmas Ceasefire Largely Holds in Ukraine as Kyiv and Moscow Trade Violation Claims Cameroon Concord",
+          "summary_snippet": "Christmas Ceasefire Largely Holds in Ukraine as Kyiv and Moscow Trade Violation Claims Cameroon Concord",
+          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3JtaU5oMWszSmJhbHhpVFoyRnZHWVJMVDUtTkxMU0hpa1cyUGM1T3IwTlZxV2YzT3FxOEVnNmFPNndZY2tNd3VpOTQ4NTZqcTVyUFJaQVFrVzl4VmQ4azJKM1JWMmZVV05POW1UOG85WDFHN2IzYkZqc3NhVGNheVJlTlFTdThUbzA2RGRhdWtMLTdtbUp1RUM2NDJxNThUbVJr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3JtaU5oMWszSmJhbHhpVFoyRnZHWVJMVDUtTkxMU0hpa1cyUGM1T3IwTlZxV2YzT3FxOEVnNmFPNndZY2tNd3VpOTQ4NTZqcTVyUFJaQVFrVzl4VmQ4azJKM1JWMmZVV05POW1UOG85WDFHN2IzYkZqc3NhVGNheVJlTlFTdThUbzA2RGRhdWtMLTdtbUp1RUM2NDJxNThUbVJr?oc=5",
+          "time": "2026-12-24T21:05:32Z",
+          "published_date": "2026-12-24T21:05:32Z",
+          "publishedDate": "2026-12-24T21:05:32Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_middle_east_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Gaza+Iran+Israel+Yemen+Syria+Iraq+conflict+missile+drone+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "9b8a25ec8895",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWFoYTFkRTZEbzNjQVVlV0pJeWRkOHBBUzVEbjRYVHlNNG0wUXhSMDRuUG1jRmtkUnNnUWJ6TGFiM3N1Wnc1WV8zUzFYV0J0THR0QkVUSTd3dXBHMjVJeXZjOTZJUG4wSGdFWl96SVEwYmxHUVN1dWJHOHJSQWpNREEyM09ZdDg4cUJ6NGJB0gGiAUFVX3lxTE5GQXFjc1BiTFRJSmxKa09xOExBcFJlNldtUFhBTmQ1Y0tuR0RvOEs4eVZkcmFrek9vdVd0Vno0UlFUUGF6SUF3UHFCVDVwVkE4Q2xEMlF0TEt5LW5CVkUzZGxTcW1qMWRXVnVKMGdhSEFOTG5MLUxjUGRjWnFoajIxU2F2elRMRFA1S3N1M3NLY1Q5aV9faFVkRGEyYm9ya1JPdw?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWFoYTFkRTZEbzNjQVVlV0pJeWRkOHBBUzVEbjRYVHlNNG0wUXhSMDRuUG1jRmtkUnNnUWJ6TGFiM3N1Wnc1WV8zUzFYV0J0THR0QkVUSTd3dXBHMjVJeXZjOTZJUG4wSGdFWl96SVEwYmxHUVN1dWJHOHJSQWpNREEyM09ZdDg4cUJ6NGJB0gGiAUFVX3lxTE5GQXFjc1BiTFRJSmxKa09xOExBcFJlNldtUFhBTmQ1Y0tuR0RvOEs4eVZkcmFrek9vdVd0Vno0UlFUUGF6SUF3UHFCVDVwVkE4Q2xEMlF0TEt5LW5CVkUzZGxTcW1qMWRXVnVKMGdhSEFOTG5MLUxjUGRjWnFoajIxU2F2elRMRFA1S3N1M3NLY1Q5aV9faFVkRGEyYm9ya1JPdw?oc=5",
-          "sourceType": "middle-east",
-          "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news - Action News Jax",
-          "summary": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news Action News Jax",
-          "summary_snippet": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news Action News Jax",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWFoYTFkRTZEbzNjQVVlV0pJeWRkOHBBUzVEbjRYVHlNNG0wUXhSMDRuUG1jRmtkUnNnUWJ6TGFiM3N1Wnc1WV8zUzFYV0J0THR0QkVUSTd3dXBHMjVJeXZjOTZJUG4wSGdFWl96SVEwYmxHUVN1dWJHOHJSQWpNREEyM09ZdDg4cUJ6NGJB0gGiAUFVX3lxTE5GQXFjc1BiTFRJSmxKa09xOExBcFJlNldtUFhBTmQ1Y0tuR0RvOEs4eVZkcmFrek9vdVd0Vno0UlFUUGF6SUF3UHFCVDVwVkE4Q2xEMlF0TEt5LW5CVkUzZGxTcW1qMWRXVnVKMGdhSEFOTG5MLUxjUGRjWnFoajIxU2F2elRMRFA1S3N1M3NLY1Q5aV9faFVkRGEyYm9ya1JPdw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWFoYTFkRTZEbzNjQVVlV0pJeWRkOHBBUzVEbjRYVHlNNG0wUXhSMDRuUG1jRmtkUnNnUWJ6TGFiM3N1Wnc1WV8zUzFYV0J0THR0QkVUSTd3dXBHMjVJeXZjOTZJUG4wSGdFWl96SVEwYmxHUVN1dWJHOHJSQWpNREEyM09ZdDg4cUJ6NGJB0gGiAUFVX3lxTE5GQXFjc1BiTFRJSmxKa09xOExBcFJlNldtUFhBTmQ1Y0tuR0RvOEs4eVZkcmFrek9vdVd0Vno0UlFUUGF6SUF3UHFCVDVwVkE4Q2xEMlF0TEt5LW5CVkUzZGxTcW1qMWRXVnVKMGdhSEFOTG5MLUxjUGRjWnFoajIxU2F2elRMRFA1S3N1M3NLY1Q5aV9faFVkRGEyYm9ya1JPdw?oc=5",
-          "time": "2026-12-24T11:32:20Z",
-          "published_date": "2026-12-24T11:32:20Z",
-          "publishedDate": "2026-12-24T11:32:20Z",
+          "id": "35f7f7b80c05",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
+          "summary": "Ukraine and Russia say Christmas ceasefire largely holding The Times",
+          "summary_snippet": "Ukraine and Russia say Christmas ceasefire largely holding The Times",
+          "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1dLS192M2hqdTlrSmszY1VPUGwwczBLTTVRVTBhN2hvb2ZtbURZaElMWDdZa2M4ZGVrUmMwZ2ZjWnE5blphSmJxYnBuVUFtT2tBTXVZS0owV0pGcklueTlpeEc1NVVOaUVuRkJvdk5Ba3lYXzlOT3NCT2ZCZ1RJcmVfM09RM1Z1R2hDTjJoeVRLdTNiTzYzQUJPQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1dLS192M2hqdTlrSmszY1VPUGwwczBLTTVRVTBhN2hvb2ZtbURZaElMWDdZa2M4ZGVrUmMwZ2ZjWnE5blphSmJxYnBuVUFtT2tBTXVZS0owV0pGcklueTlpeEc1NVVOaUVuRkJvdk5Ba3lYXzlOT3NCT2ZCZ1RJcmVfM09RM1Z1R2hDTjJoeVRLdTNiTzYzQUJPQQ?oc=5",
+          "time": "2026-12-24T20:43:00Z",
+          "published_date": "2026-12-24T20:43:00Z",
+          "publishedDate": "2026-12-24T20:43:00Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_middle_east_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Gaza+Iran+Israel+Yemen+Syria+Iraq+conflict+missile+drone+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f9bac487fd26d5dd",
+      "title": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia - Ukranews",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk"
+      ],
+      "firstSeen": "2026-12-24T18:05:01Z",
+      "lastSeen": "2026-12-24T18:05:01Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBvUHlKZXlJbzkzbDY4eU1CMjdZMk1Vc1ZDQjQxQkZDbG53aVRFSnNFN2ZVTzhlbUJnZzYwbFNyNXVRQXEtLWRCYnpITXN6ZGdvT3lXcWJaMmNLdThGc2lkd3Qtd1ljNnRIMTFxQjRCMll6MU9vNXhyTlhCNy1KX1BNa3RoV2NmNUtJd01yZERXTE5UYW9acmVicWxGM0lYOFdVb2RlQXNmVl9WQXotY3lxSmYzOW9FQ1IwTmlOTjUtWl82OXo1WmRZWHl0YVZt0gHWAUFVX3lxTE43TTlIajhOOHJwR0l1a1ZCLVFBZVpIclgwYzRWOUo1czV3NzZsR2xTVjVYZTdfbW5nOWVscFdPSmFSVzYycEU2TC0wR0Zoc19ZMWxQbFJSYzdLdEM0eXJwcVY5M09OV3RKYzAtRzVLc0xPMkNONXFBMFVkbHBrbGItRlZPbllZMXNheHlULUZzR1VvOW50N1hBaFNlbHk4NTMyM29wSWdQRmltRUZUM2pJRnJxR1cxMDBaT1VjRVRPclo5NExUVGZkN3k5M1E5Z3c0RFFVR1E?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUdsWDZJQlBxUVVwcVFlNHRvLU9pR1hrUHltOFk2d0NGY0QwbnBNbEZZb0Jsb3pqVHVHWHRXOUJTdF81dHpYRVY4c2JsOXZDT29sUHlIOFFLVzRnUm5wWUlINEZ2eExJMEhnUzFXbUJ0ZlhJLXVZQ0tlR1FRUHc1NGZsblRhNDZwaTVKUFNrb1BXeWlBZ3Zfbm5LUXVROXE4U01ZODdiSWRnZmlCMWpPMVdJakJZVldZVFRzQXc0Rjdzbi1nNFV0enhZLUJucE3SAdYBQVVfeXFMTjdNOUhqOE44cnBHSXVrVkItUUFlWkhyWDBjNFY5SjVzNXc3NmxHbFNWNVhlN19tbmc5ZWxwV09KYVJXNjJwRTZMLTBHRmhzX1kxbFBsUlJjN0t0QzR5cnBxVjkzT05XdEpjMC1HNUtzTE8yQ041cUEwVWRscGtsYi1GVk9uWVkxc2F4eVQtRnNHVW85bnQ3WEFoU2VseTg1MzIzb3BJZ1BGaW1FRlQzaklGcnFHVzEwMFpPVWNFVE9yWjk0TFRUZmQ3eTkzUTlndzREUVVHUQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "05e70dabb24e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBvUHlKZXlJbzkzbDY4eU1CMjdZMk1Vc1ZDQjQxQkZDbG53aVRFSnNFN2ZVTzhlbUJnZzYwbFNyNXVRQXEtLWRCYnpITXN6ZGdvT3lXcWJaMmNLdThGc2lkd3Qtd1ljNnRIMTFxQjRCMll6MU9vNXhyTlhCNy1KX1BNa3RoV2NmNUtJd01yZERXTE5UYW9acmVicWxGM0lYOFdVb2RlQXNmVl9WQXotY3lxSmYzOW9FQ1IwTmlOTjUtWl82OXo1WmRZWHl0YVZt0gHWAUFVX3lxTE43TTlIajhOOHJwR0l1a1ZCLVFBZVpIclgwYzRWOUo1czV3NzZsR2xTVjVYZTdfbW5nOWVscFdPSmFSVzYycEU2TC0wR0Zoc19ZMWxQbFJSYzdLdEM0eXJwcVY5M09OV3RKYzAtRzVLc0xPMkNONXFBMFVkbHBrbGItRlZPbllZMXNheHlULUZzR1VvOW50N1hBaFNlbHk4NTMyM29wSWdQRmltRUZUM2pJRnJxR1cxMDBaT1VjRVRPclo5NExUVGZkN3k5M1E5Z3c0RFFVR1E?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBvUHlKZXlJbzkzbDY4eU1CMjdZMk1Vc1ZDQjQxQkZDbG53aVRFSnNFN2ZVTzhlbUJnZzYwbFNyNXVRQXEtLWRCYnpITXN6ZGdvT3lXcWJaMmNLdThGc2lkd3Qtd1ljNnRIMTFxQjRCMll6MU9vNXhyTlhCNy1KX1BNa3RoV2NmNUtJd01yZERXTE5UYW9acmVicWxGM0lYOFdVb2RlQXNmVl9WQXotY3lxSmYzOW9FQ1IwTmlOTjUtWl82OXo1WmRZWHl0YVZt0gHWAUFVX3lxTE43TTlIajhOOHJwR0l1a1ZCLVFBZVpIclgwYzRWOUo1czV3NzZsR2xTVjVYZTdfbW5nOWVscFdPSmFSVzYycEU2TC0wR0Zoc19ZMWxQbFJSYzdLdEM0eXJwcVY5M09OV3RKYzAtRzVLc0xPMkNONXFBMFVkbHBrbGItRlZPbllZMXNheHlULUZzR1VvOW50N1hBaFNlbHk4NTMyM29wSWdQRmltRUZUM2pJRnJxR1cxMDBaT1VjRVRPclo5NExUVGZkN3k5M1E5Z3c0RFFVR1E?oc=5",
+          "sourceType": "europe-conflict",
+          "title": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia - Ukranews",
+          "summary": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia Ukranews",
+          "summary_snippet": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia Ukranews",
+          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBvUHlKZXlJbzkzbDY4eU1CMjdZMk1Vc1ZDQjQxQkZDbG53aVRFSnNFN2ZVTzhlbUJnZzYwbFNyNXVRQXEtLWRCYnpITXN6ZGdvT3lXcWJaMmNLdThGc2lkd3Qtd1ljNnRIMTFxQjRCMll6MU9vNXhyTlhCNy1KX1BNa3RoV2NmNUtJd01yZERXTE5UYW9acmVicWxGM0lYOFdVb2RlQXNmVl9WQXotY3lxSmYzOW9FQ1IwTmlOTjUtWl82OXo1WmRZWHl0YVZt0gHWAUFVX3lxTE43TTlIajhOOHJwR0l1a1ZCLVFBZVpIclgwYzRWOUo1czV3NzZsR2xTVjVYZTdfbW5nOWVscFdPSmFSVzYycEU2TC0wR0Zoc19ZMWxQbFJSYzdLdEM0eXJwcVY5M09OV3RKYzAtRzVLc0xPMkNONXFBMFVkbHBrbGItRlZPbllZMXNheHlULUZzR1VvOW50N1hBaFNlbHk4NTMyM29wSWdQRmltRUZUM2pJRnJxR1cxMDBaT1VjRVRPclo5NExUVGZkN3k5M1E5Z3c0RFFVR1E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazBvUHlKZXlJbzkzbDY4eU1CMjdZMk1Vc1ZDQjQxQkZDbG53aVRFSnNFN2ZVTzhlbUJnZzYwbFNyNXVRQXEtLWRCYnpITXN6ZGdvT3lXcWJaMmNLdThGc2lkd3Qtd1ljNnRIMTFxQjRCMll6MU9vNXhyTlhCNy1KX1BNa3RoV2NmNUtJd01yZERXTE5UYW9acmVicWxGM0lYOFdVb2RlQXNmVl9WQXotY3lxSmYzOW9FQ1IwTmlOTjUtWl82OXo1WmRZWHl0YVZt0gHWAUFVX3lxTE43TTlIajhOOHJwR0l1a1ZCLVFBZVpIclgwYzRWOUo1czV3NzZsR2xTVjVYZTdfbW5nOWVscFdPSmFSVzYycEU2TC0wR0Zoc19ZMWxQbFJSYzdLdEM0eXJwcVY5M09OV3RKYzAtRzVLc0xPMkNONXFBMFVkbHBrbGItRlZPbllZMXNheHlULUZzR1VvOW50N1hBaFNlbHk4NTMyM29wSWdQRmltRUZUM2pJRnJxR1cxMDBaT1VjRVRPclo5NExUVGZkN3k5M1E5Z3c0RFFVR1E?oc=5",
+          "time": "2026-12-24T18:05:01Z",
+          "published_date": "2026-12-24T18:05:01Z",
+          "publishedDate": "2026-12-24T18:05:01Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "a33a06ec348b",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia - Ukranews",
+          "summary": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia Ukranews",
+          "summary_snippet": "No missile strikes, but drone attacks along front lines. Zelenskyy speaks about status of ceasefire with russia Ukranews",
+          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUdsWDZJQlBxUVVwcVFlNHRvLU9pR1hrUHltOFk2d0NGY0QwbnBNbEZZb0Jsb3pqVHVHWHRXOUJTdF81dHpYRVY4c2JsOXZDT29sUHlIOFFLVzRnUm5wWUlINEZ2eExJMEhnUzFXbUJ0ZlhJLXVZQ0tlR1FRUHc1NGZsblRhNDZwaTVKUFNrb1BXeWlBZ3Zfbm5LUXVROXE4U01ZODdiSWRnZmlCMWpPMVdJakJZVldZVFRzQXc0Rjdzbi1nNFV0enhZLUJucE3SAdYBQVVfeXFMTjdNOUhqOE44cnBHSXVrVkItUUFlWkhyWDBjNFY5SjVzNXc3NmxHbFNWNVhlN19tbmc5ZWxwV09KYVJXNjJwRTZMLTBHRmhzX1kxbFBsUlJjN0t0QzR5cnBxVjkzT05XdEpjMC1HNUtzTE8yQ041cUEwVWRscGtsYi1GVk9uWVkxc2F4eVQtRnNHVW85bnQ3WEFoU2VseTg1MzIzb3BJZ1BGaW1FRlQzaklGcnFHVzEwMFpPVWNFVE9yWjk0TFRUZmQ3eTkzUTlndzREUVVHUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUdsWDZJQlBxUVVwcVFlNHRvLU9pR1hrUHltOFk2d0NGY0QwbnBNbEZZb0Jsb3pqVHVHWHRXOUJTdF81dHpYRVY4c2JsOXZDT29sUHlIOFFLVzRnUm5wWUlINEZ2eExJMEhnUzFXbUJ0ZlhJLXVZQ0tlR1FRUHc1NGZsblRhNDZwaTVKUFNrb1BXeWlBZ3Zfbm5LUXVROXE4U01ZODdiSWRnZmlCMWpPMVdJakJZVldZVFRzQXc0Rjdzbi1nNFV0enhZLUJucE3SAdYBQVVfeXFMTjdNOUhqOE44cnBHSXVrVkItUUFlWkhyWDBjNFY5SjVzNXc3NmxHbFNWNVhlN19tbmc5ZWxwV09KYVJXNjJwRTZMLTBHRmhzX1kxbFBsUlJjN0t0QzR5cnBxVjkzT05XdEpjMC1HNUtzTE8yQ041cUEwVWRscGtsYi1GVk9uWVkxc2F4eVQtRnNHVW85bnQ3WEFoU2VseTg1MzIzb3BJZ1BGaW1FRlQzaklGcnFHVzEwMFpPVWNFVE9yWjk0TFRUZmQ3eTkzUTlndzREUVVHUQ?oc=5",
+          "time": "2026-12-24T18:05:01Z",
+          "published_date": "2026-12-24T18:05:01Z",
+          "publishedDate": "2026-12-24T18:05:01Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1c4fd3ce5255caad",
+      "title": "Kuwait intercepts incoming drones in second attack this week - Firstpost",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-24T17:53:32Z",
+      "lastSeen": "2026-12-24T17:53:32Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzFxa1BHbGl2V0taT1hRYzlYaW0yVDJFNDdwUFlYMmNrRklPTy1Zc1h2NU0xQXFQRGdZVTNpZ1k2N0tublFULWNsZFQ4eHVQYW1Vb2o4VEVzLU0wbDBsNHpYZWNoc1pIQ19jSVY1Vy1PV3BYclZCOHRJMWF2WGpNWTRIcGtpNTNpUVMwbkZoUkVNdUw5LTNmSTNQT2NNOFF2b2RuNVJzTTdSbjY4VXBvMNIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQdIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "5e2a6222fc75",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzFxa1BHbGl2V0taT1hRYzlYaW0yVDJFNDdwUFlYMmNrRklPTy1Zc1h2NU0xQXFQRGdZVTNpZ1k2N0tublFULWNsZFQ4eHVQYW1Vb2o4VEVzLU0wbDBsNHpYZWNoc1pIQ19jSVY1Vy1PV3BYclZCOHRJMWF2WGpNWTRIcGtpNTNpUVMwbkZoUkVNdUw5LTNmSTNQT2NNOFF2b2RuNVJzTTdSbjY4VXBvMNIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzFxa1BHbGl2V0taT1hRYzlYaW0yVDJFNDdwUFlYMmNrRklPTy1Zc1h2NU0xQXFQRGdZVTNpZ1k2N0tublFULWNsZFQ4eHVQYW1Vb2o4VEVzLU0wbDBsNHpYZWNoc1pIQ19jSVY1Vy1PV3BYclZCOHRJMWF2WGpNWTRIcGtpNTNpUVMwbkZoUkVNdUw5LTNmSTNQT2NNOFF2b2RuNVJzTTdSbjY4VXBvMNIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "sourceType": "middle-east-conflict",
+          "title": "Kuwait intercepts incoming drones in second attack this week - Firstpost",
+          "summary": "Kuwait intercepts incoming drones in second attack this week Firstpost",
+          "summary_snippet": "Kuwait intercepts incoming drones in second attack this week Firstpost",
+          "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzFxa1BHbGl2V0taT1hRYzlYaW0yVDJFNDdwUFlYMmNrRklPTy1Zc1h2NU0xQXFQRGdZVTNpZ1k2N0tublFULWNsZFQ4eHVQYW1Vb2o4VEVzLU0wbDBsNHpYZWNoc1pIQ19jSVY1Vy1PV3BYclZCOHRJMWF2WGpNWTRIcGtpNTNpUVMwbkZoUkVNdUw5LTNmSTNQT2NNOFF2b2RuNVJzTTdSbjY4VXBvMNIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzFxa1BHbGl2V0taT1hRYzlYaW0yVDJFNDdwUFlYMmNrRklPTy1Zc1h2NU0xQXFQRGdZVTNpZ1k2N0tublFULWNsZFQ4eHVQYW1Vb2o4VEVzLU0wbDBsNHpYZWNoc1pIQ19jSVY1Vy1PV3BYclZCOHRJMWF2WGpNWTRIcGtpNTNpUVMwbkZoUkVNdUw5LTNmSTNQT2NNOFF2b2RuNVJzTTdSbjY4VXBvMNIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "time": "2026-12-24T17:53:32Z",
+          "published_date": "2026-12-24T17:53:32Z",
+          "publishedDate": "2026-12-24T17:53:32Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "e65849bdc861",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Kuwait intercepts incoming drones in second attack this week - Firstpost",
+          "summary": "Kuwait intercepts incoming drones in second attack this week Firstpost",
+          "summary_snippet": "Kuwait intercepts incoming drones in second attack this week Firstpost",
+          "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQdIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQdIBtgFBVV95cUxNR2p2cjQ0alk0MUJMT3A3ZXhyaXJSbDBkMG5ZVjlDMXJtU19hNVNRRGcwLVZqdllYSU1Ea2RHeGZyam5ZbFVBWWdBMDVCMkdMVXJiblBUODRROHJ5RUt2Sk5YZ3VKZFJmcGlxcl9ldm9HZk04OG9pOWk0MVJRc0w2c2d1NE9leFN0ay1fend0bUNGZmhJRnRJMFNSSFg5c253Y2FIQjNINy01M2Jxa01BZTZvM08zQQ?oc=5",
+          "time": "2026-12-24T17:53:32Z",
+          "published_date": "2026-12-24T17:53:32Z",
+          "publishedDate": "2026-12-24T17:53:32Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1133,8 +1297,8 @@
       "reports": [
         {
           "id": "e61de1488985",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjlyWUlnMlhpU3ZaOHFWN2VwOVI5TGFoMjFRelpWZnloS2h1X0Jfa3NIcGJqbUFIR2tPUmU5S0VwclB5ekJyNS1nV21xR2Z6aDhGRGtYN0g5emIzYVJrYVpkNjdkWGpMbzJVOThMSkExR0tVX1Y0M29hOVp2TUpEbVJNc2JKN1dJRWNrZkhOV04wSXF1TXRXV0xtSWRDaWFlbWVPdGU5WWp3M1JVWGJJWHJGdUluRm9MeTVSQkdMUmgtWnFGOGVvd0FYQWtxN1Y0MWlucWZjbjJNa1c0UzlHQVY2Y0IxYjFsTU5MSk9nVC02Zw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjlyWUlnMlhpU3ZaOHFWN2VwOVI5TGFoMjFRelpWZnloS2h1X0Jfa3NIcGJqbUFIR2tPUmU5S0VwclB5ekJyNS1nV21xR2Z6aDhGRGtYN0g5emIzYVJrYVpkNjdkWGpMbzJVOThMSkExR0tVX1Y0M29hOVp2TUpEbVJNc2JKN1dJRWNrZkhOV04wSXF1TXRXV0xtSWRDaWFlbWVPdGU5WWp3M1JVWGJJWHJGdUluRm9MeTVSQkdMUmgtWnFGOGVvd0FYQWtxN1Y0MWlucWZjbjJNa1c0UzlHQVY2Y0IxYjFsTU5MSk9nVC02Zw?oc=5",
           "sourceType": "china-economics",
           "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It - The Globe and Mail",
           "summary": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It The Globe and Mail",
@@ -1202,8 +1366,8 @@
       "reports": [
         {
           "id": "e6b10b8fa602",
-          "sourceLabel": "Google News — Somalia Security",
-          "sourceName": "Google News — Somalia Security",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tDd1NDUm42TW1STTF2RXd0ZTE4Qm5zaWZ4QTdvZDBXMVZvdnNKY0xpNFVINmcyQzlMZ0ZsUG1XaHRtcG1HX25za2NRd0tLUGpyaDY3dExwMFljVUh4ekktR21EWm5hOHl5TDFmekszSzBacDJTbWo5VmpxWU5GTnk2aDhRVy1XaVFvQW9uWC04TEFxV1HSAZsBQVVfeXFMT3F1Q0RYSlhmY2NMa3hoLWs1RnFFU21McDNtaXBKMmY2bFhnMnY1MWRYS1VUODFDWTlkelBzOFBMRzVlaHMtOTlkTkMwUFNZZlNEQ0diSmJBNWYza2pZdngydmUzQklqMEkxMXhIMXY1R1VOWUViLWtCN2lhNklmOXZCYkxUUkN6aTA5aGZQa2hfVHNPRm9kQVktbE0?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tDd1NDUm42TW1STTF2RXd0ZTE4Qm5zaWZ4QTdvZDBXMVZvdnNKY0xpNFVINmcyQzlMZ0ZsUG1XaHRtcG1HX25za2NRd0tLUGpyaDY3dExwMFljVUh4ekktR21EWm5hOHl5TDFmekszSzBacDJTbWo5VmpxWU5GTnk2aDhRVy1XaVFvQW9uWC04TEFxV1HSAZsBQVVfeXFMT3F1Q0RYSlhmY2NMa3hoLWs1RnFFU21McDNtaXBKMmY2bFhnMnY1MWRYS1VUODFDWTlkelBzOFBMRzVlaHMtOTlkTkMwUFNZZlNEQ0diSmJBNWYza2pZdngydmUzQklqMEkxMXhIMXY1R1VOWUViLWtCN2lhNklmOXZCYkxUUkN6aTA5aGZQa2hfVHNPRm9kQVktbE0?oc=5",
           "sourceType": "africa-conflict",
           "title": "UN extends African Union peacekeeping mission in Somalia - RT International",
           "summary": "UN extends African Union peacekeeping mission in Somalia RT International",
@@ -1249,9 +1413,9 @@
       ]
     },
     {
-      "id": "632dbc8c3e11a983",
-      "title": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 - KCJJ",
-      "category": "general",
+      "id": "d283cd34035fab07",
+      "title": "Stocks get Christmas lift from US-China trade truce, dollar firm - Kitco",
+      "category": "economic",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
@@ -1259,195 +1423,58 @@
         "news.google.com"
       ],
       "anchors": [
-        "america"
+        "china"
       ],
-      "firstSeen": "2026-12-24T13:08:36Z",
-      "lastSeen": "2026-12-24T13:37:53Z",
+      "firstSeen": "2026-12-24T13:19:26Z",
+      "lastSeen": "2026-12-24T13:44:44Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlvTlNfRXl5Yzg3Zm1zdlpPbWVJUkotYWR2NkljQUpRZ2JxS1EwUHloWVM2R3VIOGUzSHR0ZC0tRFY3Z3pEOUU1XzZNWXIwWXlhZXFtaEVmWlduN2ZkblJJcTVnTlE4d1kzRzBlNXdFSFdMem9mal9Dd0J2SFEyZlpLU25mVG9zSllONkZERHZ6alNzb2ZyZDdMWnVxSVRBQlF1NkJBWFVZczhJdHRrbWpNN0gwR2lETVJ1eG5tZ0FZUVhvaEZxYUd1X1RXZkZtOTJSZERlQ1JRYUN5MGs0QUZsWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWVXSFNxTXZkal9zQS1yX2h4WkdnQlRROVd6akU4OGMtZHJScnY0TmdMazFYLVZNWmtqNXl5RmpCMm5JM0N1VVdTd0xGSkQyMHpxRm81RGhManpMbjBqSzl4T0ZrdTZWVGtYZWo0UjRVTW9hc3RTdHZBWUstYTNXRG52SnMtcG1BMGhjTXlDOFRzZEdUbmxYMXk3SFhfZnNzM3RsYlFwTWhuYkM1YXI3UV9WRUU2QXJ5eUMwQk1fVVlhYkJWZWM4SmhqQkZ1dGdLZWZBdWRfZHdnVmRpd09JN0RaUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDJmUklkS1hpckZnQ2luU2hkdjJfZlhuUDRxSlpSLUZjYzh0UkVIaWdnV2ZqcnU1OGZxR3BGVjU0djNQcUtXb0IyZzAtT0RCa1QzOU43Vm40X3NQOXZXZktDTk1Gdy1UZ1Z2VTh5M0huekJXTXFaRnp6MXl4QXpiSHhEV0dfMVdLSGlPNWY5ZEZjOEQtVjFSNDBuVE9yOUpvYXc4SEdmWWxZWnJINkE?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
       ],
       "reports": [
         {
-          "id": "5a20cf847142",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlvTlNfRXl5Yzg3Zm1zdlpPbWVJUkotYWR2NkljQUpRZ2JxS1EwUHloWVM2R3VIOGUzSHR0ZC0tRFY3Z3pEOUU1XzZNWXIwWXlhZXFtaEVmWlduN2ZkblJJcTVnTlE4d1kzRzBlNXdFSFdMem9mal9Dd0J2SFEyZlpLU25mVG9zSllONkZERHZ6alNzb2ZyZDdMWnVxSVRBQlF1NkJBWFVZczhJdHRrbWpNN0gwR2lETVJ1eG5tZ0FZUVhvaEZxYUd1X1RXZkZtOTJSZERlQ1JRYUN5MGs0QUZsWQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlvTlNfRXl5Yzg3Zm1zdlpPbWVJUkotYWR2NkljQUpRZ2JxS1EwUHloWVM2R3VIOGUzSHR0ZC0tRFY3Z3pEOUU1XzZNWXIwWXlhZXFtaEVmWlduN2ZkblJJcTVnTlE4d1kzRzBlNXdFSFdMem9mal9Dd0J2SFEyZlpLU25mVG9zSllONkZERHZ6alNzb2ZyZDdMWnVxSVRBQlF1NkJBWFVZczhJdHRrbWpNN0gwR2lETVJ1eG5tZ0FZUVhvaEZxYUd1X1RXZkZtOTJSZERlQ1JRYUN5MGs0QUZsWQ?oc=5",
-          "sourceType": "south-asia-conflict",
-          "title": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 - KCJJ",
-          "summary": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 KCJJ",
-          "summary_snippet": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 KCJJ",
-          "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlvTlNfRXl5Yzg3Zm1zdlpPbWVJUkotYWR2NkljQUpRZ2JxS1EwUHloWVM2R3VIOGUzSHR0ZC0tRFY3Z3pEOUU1XzZNWXIwWXlhZXFtaEVmWlduN2ZkblJJcTVnTlE4d1kzRzBlNXdFSFdMem9mal9Dd0J2SFEyZlpLU25mVG9zSllONkZERHZ6alNzb2ZyZDdMWnVxSVRBQlF1NkJBWFVZczhJdHRrbWpNN0gwR2lETVJ1eG5tZ0FZUVhvaEZxYUd1X1RXZkZtOTJSZERlQ1JRYUN5MGs0QUZsWQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlvTlNfRXl5Yzg3Zm1zdlpPbWVJUkotYWR2NkljQUpRZ2JxS1EwUHloWVM2R3VIOGUzSHR0ZC0tRFY3Z3pEOUU1XzZNWXIwWXlhZXFtaEVmWlduN2ZkblJJcTVnTlE4d1kzRzBlNXdFSFdMem9mal9Dd0J2SFEyZlpLU25mVG9zSllONkZERHZ6alNzb2ZyZDdMWnVxSVRBQlF1NkJBWFVZczhJdHRrbWpNN0gwR2lETVJ1eG5tZ0FZUVhvaEZxYUd1X1RXZkZtOTJSZERlQ1JRYUN5MGs0QUZsWQ?oc=5",
-          "time": "2026-12-24T13:37:53Z",
-          "published_date": "2026-12-24T13:37:53Z",
-          "publishedDate": "2026-12-24T13:37:53Z",
+          "id": "f70a120ec6d5",
+          "sourceLabel": "Google News — Global Economics",
+          "sourceName": "Google News — Global Economics",
+          "sourceType": "economics",
+          "title": "Stocks get Christmas lift from US-China trade truce, dollar firm - Kitco",
+          "summary": "Stocks get Christmas lift from US-China trade truce, dollar firm Kitco",
+          "summary_snippet": "Stocks get Christmas lift from US-China trade truce, dollar firm Kitco",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDJmUklkS1hpckZnQ2luU2hkdjJfZlhuUDRxSlpSLUZjYzh0UkVIaWdnV2ZqcnU1OGZxR3BGVjU0djNQcUtXb0IyZzAtT0RCa1QzOU43Vm40X3NQOXZXZktDTk1Gdy1UZ1Z2VTh5M0huekJXTXFaRnp6MXl4QXpiSHhEV0dfMVdLSGlPNWY5ZEZjOEQtVjFSNDBuVE9yOUpvYXc4SEdmWWxZWnJINkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDJmUklkS1hpckZnQ2luU2hkdjJfZlhuUDRxSlpSLUZjYzh0UkVIaWdnV2ZqcnU1OGZxR3BGVjU0djNQcUtXb0IyZzAtT0RCa1QzOU43Vm40X3NQOXZXZktDTk1Gdy1UZ1Z2VTh5M0huekJXTXFaRnp6MXl4QXpiSHhEV0dfMVdLSGlPNWY5ZEZjOEQtVjFSNDBuVE9yOUpvYXc4SEdmWWxZWnJINkE?oc=5",
+          "time": "2026-12-24T13:44:44Z",
+          "published_date": "2026-12-24T13:44:44Z",
+          "publishedDate": "2026-12-24T13:44:44Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_global_economics",
+            "sourceUrl": "https://news.google.com/rss/search?q=oil+inflation+tariff+trade+interest+rate+central+bank+stocks+bonds+currency+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "5e1c8671d71e",
-          "sourceLabel": "Google News — Afghanistan Security",
-          "sourceName": "Google News — Afghanistan Security",
-          "sourceType": "south-asia-conflict",
-          "title": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 - Carroll Broadcasting Company",
-          "summary": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 Carroll Broadcasting Company",
-          "summary_snippet": "U.S. confirms death of Afghan-American businessman Mahmood Shah Habibi who was detained in Afghanistan since 2022 Carroll Broadcasting Company",
-          "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWVXSFNxTXZkal9zQS1yX2h4WkdnQlRROVd6akU4OGMtZHJScnY0TmdMazFYLVZNWmtqNXl5RmpCMm5JM0N1VVdTd0xGSkQyMHpxRm81RGhManpMbjBqSzl4T0ZrdTZWVGtYZWo0UjRVTW9hc3RTdHZBWUstYTNXRG52SnMtcG1BMGhjTXlDOFRzZEdUbmxYMXk3SFhfZnNzM3RsYlFwTWhuYkM1YXI3UV9WRUU2QXJ5eUMwQk1fVVlhYkJWZWM4SmhqQkZ1dGdLZWZBdWRfZHdnVmRpd09JN0RaUQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWVXSFNxTXZkal9zQS1yX2h4WkdnQlRROVd6akU4OGMtZHJScnY0TmdMazFYLVZNWmtqNXl5RmpCMm5JM0N1VVdTd0xGSkQyMHpxRm81RGhManpMbjBqSzl4T0ZrdTZWVGtYZWo0UjRVTW9hc3RTdHZBWUstYTNXRG52SnMtcG1BMGhjTXlDOFRzZEdUbmxYMXk3SFhfZnNzM3RsYlFwTWhuYkM1YXI3UV9WRUU2QXJ5eUMwQk1fVVlhYkJWZWM4SmhqQkZ1dGdLZWZBdWRfZHdnVmRpd09JN0RaUQ?oc=5",
-          "time": "2026-12-24T13:08:36Z",
-          "published_date": "2026-12-24T13:08:36Z",
-          "publishedDate": "2026-12-24T13:08:36Z",
+          "id": "356a83d86c60",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+          "sourceType": "economics",
+          "title": "Stocks get Christmas lift from US-China trade truce, dollar firm - Reuters",
+          "summary": "Stocks get Christmas lift from US-China trade truce, dollar firm Reuters",
+          "summary_snippet": "Stocks get Christmas lift from US-China trade truce, dollar firm Reuters",
+          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+          "time": "2026-12-24T13:19:26Z",
+          "published_date": "2026-12-24T13:19:26Z",
+          "publishedDate": "2026-12-24T13:19:26Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "71edc6c5a18ff31f",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "bbc.co.uk"
-      ],
-      "anchors": [
-        "uk",
-        "ukraine"
-      ],
-      "firstSeen": "2026-12-24T13:22:27Z",
-      "lastSeen": "2026-12-24T13:27:00Z",
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
-      ],
-      "reports": [
-        {
-          "id": "66ac60b62caa",
-          "sourceLabel": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "sourceName": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "sourceType": "international",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "summary_snippet": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "source": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-24T13:27:00Z",
-          "published_date": "2026-12-24T13:27:00Z",
-          "publishedDate": "2026-12-24T13:27:00Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f6ef7a89ad7c",
-          "sourceLabel": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-          "sourceName": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-          "sourceType": "international",
-          "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-          "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-          "summary_snippet": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-          "source": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-24T13:22:27Z",
-          "published_date": "2026-12-24T13:22:27Z",
-          "publishedDate": "2026-12-24T13:22:27Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "bbc_world",
-            "sourceUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0183295eae2d420e",
-      "title": "Afghanistan claims retaliatory strikes on Pakistan - DW.com",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "uk"
-      ],
-      "firstSeen": "2026-12-24T11:06:49Z",
-      "lastSeen": "2026-12-24T11:10:43Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVdobmc4SlJjVUVFS3NRSjNPQU80NU5wclRBaWswVTQwWjlYMjB3cUhwSTRwd2hhVFRsc1FCWEhpdUh6RDg0NTZqcHpHTF9WRmE4elp0R3VkMVFkYlJLVHIxd1Y5TlJkYUxPSTJoVUROLUdoeVFXeUtKMWVybmpFOXJpZ2tJQzVGRUVndFFn?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "c5cf67294987",
-          "sourceLabel": "Google News — Afghanistan Security",
-          "sourceName": "Google News — Afghanistan Security",
-          "sourceType": "south-asia-conflict",
-          "title": "Afghanistan claims retaliatory strikes on Pakistan - DW.com",
-          "summary": "Afghanistan claims retaliatory strikes on Pakistan DW.com",
-          "summary_snippet": "Afghanistan claims retaliatory strikes on Pakistan DW.com",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
-          "time": "2026-12-24T11:10:43Z",
-          "published_date": "2026-12-24T11:10:43Z",
-          "publishedDate": "2026-12-24T11:10:43Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "8c2a17501c86",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVdobmc4SlJjVUVFS3NRSjNPQU80NU5wclRBaWswVTQwWjlYMjB3cUhwSTRwd2hhVFRsc1FCWEhpdUh6RDg0NTZqcHpHTF9WRmE4elp0R3VkMVFkYlJLVHIxd1Y5TlJkYUxPSTJoVUROLUdoeVFXeUtKMWVybmpFOXJpZ2tJQzVGRUVndFFn?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVdobmc4SlJjVUVFS3NRSjNPQU80NU5wclRBaWswVTQwWjlYMjB3cUhwSTRwd2hhVFRsc1FCWEhpdUh6RDg0NTZqcHpHTF9WRmE4elp0R3VkMVFkYlJLVHIxd1Y5TlJkYUxPSTJoVUROLUdoeVFXeUtKMWVybmpFOXJpZ2tJQzVGRUVndFFn?oc=5",
-          "sourceType": "south-asia-conflict",
-          "title": "Afghanistan claims retaliatory strikes on Pakistan - www.dukagjini.com",
-          "summary": "Afghanistan claims retaliatory strikes on Pakistan www.dukagjini.com",
-          "summary_snippet": "Afghanistan claims retaliatory strikes on Pakistan www.dukagjini.com",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVdobmc4SlJjVUVFS3NRSjNPQU80NU5wclRBaWswVTQwWjlYMjB3cUhwSTRwd2hhVFRsc1FCWEhpdUh6RDg0NTZqcHpHTF9WRmE4elp0R3VkMVFkYlJLVHIxd1Y5TlJkYUxPSTJoVUROLUdoeVFXeUtKMWVybmpFOXJpZ2tJQzVGRUVndFFn?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVdobmc4SlJjVUVFS3NRSjNPQU80NU5wclRBaWswVTQwWjlYMjB3cUhwSTRwd2hhVFRsc1FCWEhpdUh6RDg0NTZqcHpHTF9WRmE4elp0R3VkMVFkYlJLVHIxd1Y5TlJkYUxPSTJoVUROLUdoeVFXeUtKMWVybmpFOXJpZ2tJQzVGRUVndFFn?oc=5",
-          "time": "2026-12-24T11:06:49Z",
-          "published_date": "2026-12-24T11:06:49Z",
-          "publishedDate": "2026-12-24T11:06:49Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "google_news_global_economics",
+            "sourceUrl": "https://news.google.com/rss/search?q=oil+inflation+tariff+trade+interest+rate+central+bank+stocks+bonds+currency+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1910,6 +1937,38 @@
       ]
     },
     {
+      "id": "299de7cedd0794ab",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean - Al Jazeera",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 23 Dec 2026 07:04:18 GMT",
+      "lastSeen": "Wed, 23 Dec 2026 07:04:18 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVJJOUdNcmNGWHlveDhBWTdKdU82R0JqTDVFSHZINWpaVXB6bjZLZ3ZWRnFiUDFzdjdlQ0tjS0xyZUp3UFNSVGRTTjdYUW9vRFIzalVSdXBrOENfX2lkeWR6TnpiZndJSmtNNFB1eHFvY0NhaDFrV0JXbGRsUHRNdm1tMG9VcGVuUHdvV1VkTHlOZk9vUGZ2MUNxeGxMTllkTHIwUlZqZlFHQ1M5MmdkejU3MlXSAboBQVVfeXFMUHFubVQwajdYMGJmRC0tdzRTRVB2MDh6dE5QaWxDbzRiNndDT3YxVjdnRU9IZm1kRTBQTTNweGV3LVpvZkpJREtNempvOTU2emxRa3JhdmJYcWtKUF9STEhUUXNXZ2NBckI3WVZFVnNQR1ZGR29GUHVORlhORWNjZkRTOWlyWVpneXBCaDIwMWlmak05VDVIWG41SXVnQkVXejF5UXB5RDJPZzVhWjJHMmRhMmVMTkxST1h3?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVJJOUdNcmNGWHlveDhBWTdKdU82R0JqTDVFSHZINWpaVXB6bjZLZ3ZWRnFiUDFzdjdlQ0tjS0xyZUp3UFNSVGRTTjdYUW9vRFIzalVSdXBrOENfX2lkeWR6TnpiZndJSmtNNFB1eHFvY0NhaDFrV0JXbGRsUHRNdm1tMG9VcGVuUHdvV1VkTHlOZk9vUGZ2MUNxeGxMTllkTHIwUlZqZlFHQ1M5MmdkejU3MlXSAboBQVVfeXFMUHFubVQwajdYMGJmRC0tdzRTRVB2MDh6dE5QaWxDbzRiNndDT3YxVjdnRU9IZm1kRTBQTTNweGV3LVpvZkpJREtNempvOTU2emxRa3JhdmJYcWtKUF9STEhUUXNXZ2NBckI3WVZFVnNQR1ZGR29GUHVORlhORWNjZkRTOWlyWVpneXBCaDIwMWlmak05VDVIWG41SXVnQkVXejF5UXB5RDJPZzVhWjJHMmRhMmVMTkxST1h3?oc=5",
+          "published_date": "Wed, 23 Dec 2026 07:04:18 GMT",
+          "time": "Wed, 23 Dec 2026 07:04:18 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
+          "source": "Al Jazeera",
+          "sourceLabel": "Al Jazeera",
+          "sourceType": "fallback-news",
+          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "ae8d9cd0fe2722e6",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module - NASA (.gov)",
       "category": "general",
@@ -2047,33 +2106,36 @@
       ]
     },
     {
-      "id": "eee1d2dbcf6316fc",
-      "title": "U.S. says strike on alleged drug boat kills 4 in eastern Pacific, marking 26th known strike - PBS",
-      "category": "conflict",
+      "id": "dccb26f9fa049143",
+      "title": "NATO ‘prepared’ to defend allies amid reported Iran threat - The New Region",
+      "category": "diplomatic",
       "confidence": "low",
       "reportCount": 1,
       "sourceCount": 1,
       "sources": [
         "news.google.com"
       ],
-      "anchors": [],
-      "firstSeen": "Wed, 17 Dec 2025 08:00:00 GMT",
-      "lastSeen": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "anchors": [
+        "iran",
+        "nato"
+      ],
+      "firstSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 19 Aug 2026 07:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkx1c0ZVcHZSdmdYVlM2NDFrYk9oaU1tempDQWpvc3NlbURua21jZFdNNkd6X0t4LUJMRmtzZzNaQVNBdTM4UTR4dnhIZ1N5c1NNdncyQjB4Qll6ZVRjQ1pxVzRLNmd5T09ONHZRV003MUdnMHRMS3RWQ19rTTBYZVA4ZHctRTE2VUFsdmxqRDd5d1RvRUpLV1FIVkVyM1BTRm9yT0x5Wk10cl9kN2REZU5yMU5HUEpLc1UzTmJ2TGdkazA?oc=5"
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01aVNKS0wtd2VFMld4YjA1YU5xcC1VV3JDUFVnM0hmOHd5eHZCbGxnYy1vRDhocTRRSk5NSEI2cDhYVHY1VFAtNGxfSQ?oc=5"
       ],
       "reports": [
         {
-          "title": "U.S. says strike on alleged drug boat kills 4 in eastern Pacific, marking 26th known strike - PBS",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkx1c0ZVcHZSdmdYVlM2NDFrYk9oaU1tempDQWpvc3NlbURua21jZFdNNkd6X0t4LUJMRmtzZzNaQVNBdTM4UTR4dnhIZ1N5c1NNdncyQjB4Qll6ZVRjQ1pxVzRLNmd5T09ONHZRV003MUdnMHRMS3RWQ19rTTBYZVA4ZHctRTE2VUFsdmxqRDd5d1RvRUpLV1FIVkVyM1BTRm9yT0x5Wk10cl9kN2REZU5yMU5HUEpLc1UzTmJ2TGdkazA?oc=5",
-          "published_date": "Wed, 17 Dec 2025 08:00:00 GMT",
-          "time": "Wed, 17 Dec 2025 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
+          "title": "NATO ‘prepared’ to defend allies amid reported Iran threat - The New Region",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01aVNKS0wtd2VFMld4YjA1YU5xcC1VV3JDUFVnM0hmOHd5eHZCbGxnYy1vRDhocTRRSk5NSEI2cDhYVHY1VFAtNGxfSQ?oc=5",
+          "published_date": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "time": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The New Region",
+          "summary": "Fallback discovery via Google News RSS; publisher: The New Region",
+          "source": "The New Region",
+          "sourceLabel": "The New Region",
           "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2170,6 +2232,40 @@
           "sourceLabel": "NASA Science (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "0f10f42d81a615e0",
+      "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
+      "category": "diplomatic",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "nato"
+      ],
+      "firstSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
+      "lastSeen": "Wed, 12 Nov 2025 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Collective defence and Article 5 - North Atlantic Treaty Organization | NATO",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFRoaGdzSXNHMlM5ejFsQkxvOGZZYV9ucG1JU1FQUkU3NHdZN1RTOFZDYmZ4MkpSMFBGTXZBSWJHNFBFamR3WHhVUmpxRFBEQ1Z0NjFsM1ZmdmhsZDRSVXBsQU1yZ1lfMWVXOFRLTU9MY25VTmo5RHp2UEhXdVczUmtTREFJVVR4SXhfNG8xVXRLZw?oc=5",
+          "published_date": "Wed, 12 Nov 2025 08:00:00 GMT",
+          "time": "Wed, 12 Nov 2025 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
+          "source": "North Atlantic Treaty Organization | NATO",
+          "sourceLabel": "North Atlantic Treaty Organization | NATO",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2636,6 +2732,38 @@
       ]
     },
     {
+      "id": "fad16948b82ae4d0",
+      "title": "International Day of the World’s Indigenous Peoples 2026 - Division for Inclusive Social Development",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 30 Jun 2026 23:14:04 GMT",
+      "lastSeen": "Tue, 30 Jun 2026 23:14:04 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWThiWHlEUjNhMThsdHRDMzQzaklaNWdaNDdJQ0xtNWUxUzByRFpINlBNUHZGNFlTcFhDbmFPeWtYeTh6cXRFUDU3NnUzR1NXb1JqRU1yM1hLcG5WS3gtSGN0VGVSQXRFTXl6RkttR2ExZHFkWWFaUg?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "International Day of the World’s Indigenous Peoples 2026 - Division for Inclusive Social Development",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWThiWHlEUjNhMThsdHRDMzQzaklaNWdaNDdJQ0xtNWUxUzByRFpINlBNUHZGNFlTcFhDbmFPeWtYeTh6cXRFUDU3NnUzR1NXb1JqRU1yM1hLcG5WS3gtSGN0VGVSQXRFTXl6RkttR2ExZHFkWWFaUg?oc=5",
+          "published_date": "Tue, 30 Jun 2026 23:14:04 GMT",
+          "time": "Tue, 30 Jun 2026 23:14:04 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Division for Inclusive Social Development",
+          "summary": "Fallback discovery via Google News RSS; publisher: Division for Inclusive Social Development",
+          "source": "Division for Inclusive Social Development",
+          "sourceLabel": "Division for Inclusive Social Development",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "fcd2c34449d21a25",
       "title": "Next NATO summit in Albania in doubt amid US reluctance and low defence spending - Reuters",
       "category": "diplomatic",
@@ -2864,38 +2992,6 @@
       ]
     },
     {
-      "id": "7540dbe4323f3bcc",
-      "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
-      "category": "political",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "8d5df0f12ac0e302",
       "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
       "category": "general",
@@ -2921,6 +3017,38 @@
           "summary": "Fallback discovery via Google News RSS; publisher: BBC",
           "source": "BBC",
           "sourceLabel": "BBC",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "7540dbe4323f3bcc",
+      "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
+      "category": "political",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTR1MUtUWVhRRkY5YnZuaE1OQTFlRDQ2YURvMEVtQlZ0X29EeHZSWGhEX3lJWmRDS2FzMjllWm1Zbkx4ZnNTdkpYVm1hNjE0X2ppTmE5dWZJOEYzZDdKUzB0dXJnaTdxMUlCQW9Wc3pBZkUzY2cwNV96TE9NYUtDZGZubXh6Si0tcENQblYtM3FSRUZUNDJHc09CaFBwTUxJWXItWEYwbzJlZ2xVVGdfY0J4ZjFvMkh3eWpKaA?oc=5",
+          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "source": "The White House (.gov)",
+          "sourceLabel": "The White House (.gov)",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -3058,6 +3186,38 @@
       ]
     },
     {
+      "id": "fc470d43b6e866a8",
+      "title": "Trump Wants to Do What, Exactly, With the Red Cross Building? - The New York Times",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Dec 2026 17:46:18 GMT",
+      "lastSeen": "Tue, 22 Dec 2026 17:46:18 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNm43RkZIQVVMTkZWeDhiTDM3SVFDZkJRd0p0WTR2ZmRnY0pLOS1haHVtM25mUlV2dFp2RE0zNk5nbFlLcFNGYjdLVmZFcjRjVUUxUmZleEdIaDkzcFVxZVhiQXpKX2dNWU96NmRyaXBGdEs5bU5oaFB4Tm9aYXd0NQ?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump Wants to Do What, Exactly, With the Red Cross Building? - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNm43RkZIQVVMTkZWeDhiTDM3SVFDZkJRd0p0WTR2ZmRnY0pLOS1haHVtM25mUlV2dFp2RE0zNk5nbFlLcFNGYjdLVmZFcjRjVUUxUmZleEdIaDkzcFVxZVhiQXpKX2dNWU96NmRyaXBGdEs5bU5oaFB4Tm9aYXd0NQ?oc=5",
+          "published_date": "Tue, 22 Dec 2026 17:46:18 GMT",
+          "time": "Tue, 22 Dec 2026 17:46:18 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The New York Times",
+          "summary": "Fallback discovery via Google News RSS; publisher: The New York Times",
+          "source": "The New York Times",
+          "sourceLabel": "The New York Times",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "1c07681c9a7788a5",
       "title": "Trump says American Red Cross building to become part of White House - South China Morning Post",
       "category": "general",
@@ -3157,8 +3317,8 @@
       ]
     },
     {
-      "id": "07b804ff9377b096",
-      "title": "US military strikes third suspected drug boat in 3 days, killing 4 - NewsNation",
+      "id": "5157784003440931",
+      "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat - EL PAÍS English",
       "category": "conflict",
       "confidence": "low",
       "reportCount": 1,
@@ -3166,24 +3326,90 @@
       "sources": [
         "news.google.com"
       ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Dec 2026 00:44:10 GMT",
-      "lastSeen": "Tue, 22 Dec 2026 00:44:10 GMT",
+      "anchors": [
+        "colombia"
+      ],
+      "firstSeen": "Tue, 22 Dec 2026 14:27:18 GMT",
+      "lastSeen": "Tue, 22 Dec 2026 14:27:18 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0VUaXg1Zk4tYTNkTlg1aFh6OGdVVGMtUHhSeFl0bWpRc3FDTTRnYXE3OS1LdDJLcGRlbVdJbUZlTjhLNWFzR0JsZWtMcWFZVEFyYUltanJ3d2pkXzhzQ0s1NVN1bFZqTjc3SlJMaEhCMHNkcGFVUHRtZE5KV0Nzdm1JRGdpSXVxcXdBRksyYThQdENPVXNrRtIBngFBVV95cUxObzg2SXpmMzlnQm5SUDg5UFpWb1JWd3h1VnZFR1BwNWdfX3lzQm1CRG04SzlFeWtyYTlVZWRpdVFtOVpySjVab3NhcENFa0VVTDFKem9nM2wtcUpUVlhxTjFFV2Q0Ynd6Z2U4QlVKaGVkQkNSN2JtVHlzcVBNUkdpRHpZYllEa2xxUmNJeEp5WjJ1V3lXYlZZSXNLeUZVZw?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5"
       ],
       "reports": [
         {
-          "title": "US military strikes third suspected drug boat in 3 days, killing 4 - NewsNation",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0VUaXg1Zk4tYTNkTlg1aFh6OGdVVGMtUHhSeFl0bWpRc3FDTTRnYXE3OS1LdDJLcGRlbVdJbUZlTjhLNWFzR0JsZWtMcWFZVEFyYUltanJ3d2pkXzhzQ0s1NVN1bFZqTjc3SlJMaEhCMHNkcGFVUHRtZE5KV0Nzdm1JRGdpSXVxcXdBRksyYThQdENPVXNrRtIBngFBVV95cUxObzg2SXpmMzlnQm5SUDg5UFpWb1JWd3h1VnZFR1BwNWdfX3lzQm1CRG04SzlFeWtyYTlVZWRpdVFtOVpySjVab3NhcENFa0VVTDFKem9nM2wtcUpUVlhxTjFFV2Q0Ynd6Z2U4QlVKaGVkQkNSN2JtVHlzcVBNUkdpRHpZYllEa2xxUmNJeEp5WjJ1V3lXYlZZSXNLeUZVZw?oc=5",
-          "published_date": "Tue, 22 Dec 2026 00:44:10 GMT",
-          "time": "Tue, 22 Dec 2026 00:44:10 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NewsNation",
-          "summary": "Fallback discovery via Google News RSS; publisher: NewsNation",
-          "source": "NewsNation",
-          "sourceLabel": "NewsNation",
+          "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat - EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5",
+          "published_date": "Tue, 22 Dec 2026 14:27:18 GMT",
+          "time": "Tue, 22 Dec 2026 14:27:18 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: EL PAÍS English",
+          "summary": "Fallback discovery via Google News RSS; publisher: EL PAÍS English",
+          "source": "EL PAÍS English",
+          "sourceLabel": "EL PAÍS English",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "fb47d9604bc55769",
+      "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation - CBS News",
+      "category": "political",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Dec 2026 14:20:00 GMT",
+      "lastSeen": "Tue, 22 Dec 2026 14:20:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5",
+          "published_date": "Tue, 22 Dec 2026 14:20:00 GMT",
+          "time": "Tue, 22 Dec 2026 14:20:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "summary": "Fallback discovery via Google News RSS; publisher: CBS News",
+          "source": "CBS News",
+          "sourceLabel": "CBS News",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8274004d2471b7d4",
+      "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters - The New York Times",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Dec 2026 08:50:54 GMT",
+      "lastSeen": "Tue, 22 Dec 2026 08:50:54 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnRsSWI5cjZZMU96LTlSUDRXR2xkTFJ6dEtPNzNESmIzSmJNM09xak5WX0lVcDRGcDV1NVd5c29TUWNPd0ZHY2thYlFLenU3WEhqU01ONWlhUUZISlg1eVBLM2l0bDFzZkg3TlhKakJOUVhoTXU1MDlTTzM5SWVhV0xZbU1RRU1yT3UzaTVn?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnRsSWI5cjZZMU96LTlSUDRXR2xkTFJ6dEtPNzNESmIzSmJNM09xak5WX0lVcDRGcDV1NVd5c29TUWNPd0ZHY2thYlFLenU3WEhqU01ONWlhUUZISlg1eVBLM2l0bDFzZkg3TlhKakJOUVhoTXU1MDlTTzM5SWVhV0xZbU1RRU1yT3UzaTVn?oc=5",
+          "published_date": "Tue, 22 Dec 2026 08:50:54 GMT",
+          "time": "Tue, 22 Dec 2026 08:50:54 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The New York Times",
+          "summary": "Fallback discovery via Google News RSS; publisher: The New York Times",
+          "source": "The New York Times",
+          "sourceLabel": "The New York Times",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -3250,198 +3476,6 @@
           "sourceLabel": "Kosovo Online",
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "120126f8c01ae97c",
-      "title": "‘Business as usual is a business of death’: UN adopts road safety pledge over US objection - UN News",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YY3pDcUR2NGRXeVU0UVhnTHlKTG9mQXJQMjB4c3VYU2FKWjVvRDhGb09COVZHazBHZlRaWDd6TVNTRDVwQnFnNWZLaXdUWW9vTS1LeUFHTQ?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "‘Business as usual is a business of death’: UN adopts road safety pledge over US objection - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YY3pDcUR2NGRXeVU0UVhnTHlKTG9mQXJQMjB4c3VYU2FKWjVvRDhGb09COVZHazBHZlRaWDd6TVNTRDVwQnFnNWZLaXdUWW9vTS1LeUFHTQ?oc=5",
-          "published_date": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "time": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UN News",
-          "summary": "Fallback discovery via Google News RSS; publisher: UN News",
-          "source": "UN News",
-          "sourceLabel": "UN News",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "42337819cacfb6b5",
-      "title": "CNN Condemns the White House’s Attacks on Journalist Kristen Holmes: Here’s What to Know - Time Magazine",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTVldTRmSVpjQmJyZl9KZTctYVF3VWtzbnl4M0ZPNGg1Z1VpMmJKeU1haWExX21tNEdaWmQzNENEMjRWX1pkTXh5cHdaMGVxT1Bza2xzTDA5S194U0NwR1NTNVA4S21PVkFqMlc5YzA0WTNneVBLUXNiNkhGZVVVLXpBOU54Skw1N3RRaGE2NA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "CNN Condemns the White House’s Attacks on Journalist Kristen Holmes: Here’s What to Know - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTVldTRmSVpjQmJyZl9KZTctYVF3VWtzbnl4M0ZPNGg1Z1VpMmJKeU1haWExX21tNEdaWmQzNENEMjRWX1pkTXh5cHdaMGVxT1Bza2xzTDA5S194U0NwR1NTNVA4S21PVkFqMlc5YzA0WTNneVBLUXNiNkhGZVVVLXpBOU54Skw1N3RRaGE2NA?oc=5",
-          "published_date": "Tue, 18 Aug 2026 07:00:00 GMT",
-          "time": "Tue, 18 Aug 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Time Magazine",
-          "summary": "Fallback discovery via Google News RSS; publisher: Time Magazine",
-          "source": "Time Magazine",
-          "sourceLabel": "Time Magazine",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "1675e11fc91f93a3",
-      "title": "NASA Invites Media, Public to View Roman Telescope’s First Images - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA Invites Media, Public to View Roman Telescope’s First Images - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5",
-          "published_date": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "time": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "446f548096f458d7",
-      "title": "US military kills two men in new strike on vessel in eastern Pacific - Al Jazeera",
-      "category": "conflict",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 14 Apr 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 14 Apr 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcGQySVc0LUVqYUR4YUNuTjdKREQ4Tl9XYVpwN3RoVUFtZlpoR1VyVFptUXdNRmprSEtCVm9xbncwbzNrMHJMc1F0Q2lVX0lhUUpPUHpPdHBkdnMtMWdqYmVOUUJ5aUk4bXhJellRMnRwWlNRNy1JNnN2TkZnWGZQNnFiN2c1ZW43WGtDaXlZSVhwMEc2bDJlRi11Y3dSZzBIUy1TNnd3dE9OUGY1c3fSAbMBQVVfeXFMTmY4YmVsSVJ4NFhaOE0wWWdneENjNEJCa21DclpRU3hiX0g4elk0cDRYS196SkNXWEhEbWs2ZkVQR3VEWG5fdEEzbDRKdDdIUlY2eFNhM2o2V0dvN1pMSVgyN1llRmZqYVc3anF1RENQNGo0N0RhYnBXTDNIWmd0THExaXByVlZTUjRzRUthUTlaVVYxRGxHOTdkR3ZaVnp5bzNucTBLb1ZYZ2NybExJU2RraHM?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "US military kills two men in new strike on vessel in eastern Pacific - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcGQySVc0LUVqYUR4YUNuTjdKREQ4Tl9XYVpwN3RoVUFtZlpoR1VyVFptUXdNRmprSEtCVm9xbncwbzNrMHJMc1F0Q2lVX0lhUUpPUHpPdHBkdnMtMWdqYmVOUUJ5aUk4bXhJellRMnRwWlNRNy1JNnN2TkZnWGZQNnFiN2c1ZW43WGtDaXlZSVhwMEc2bDJlRi11Y3dSZzBIUy1TNnd3dE9OUGY1c3fSAbMBQVVfeXFMTmY4YmVsSVJ4NFhaOE0wWWdneENjNEJCa21DclpRU3hiX0g4elk0cDRYS196SkNXWEhEbWs2ZkVQR3VEWG5fdEEzbDRKdDdIUlY2eFNhM2o2V0dvN1pMSVgyN1llRmZqYVc3anF1RENQNGo0N0RhYnBXTDNIWmd0THExaXByVlZTUjRzRUthUTlaVVYxRGxHOTdkR3ZaVnp5bzNucTBLb1ZYZ2NybExJU2RraHM?oc=5",
-          "published_date": "Tue, 14 Apr 2026 07:00:00 GMT",
-          "time": "Tue, 14 Apr 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "summary": "Fallback discovery via Google News RSS; publisher: Al Jazeera",
-          "source": "Al Jazeera",
-          "sourceLabel": "Al Jazeera",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "3d71b3f0525cdd30",
-      "title": "Katie Zacharia Delivers Powerful Inaugural Briefing as the 37th White House Press Secretary - The White House (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUYwVXJMcEdocWZqQkJDXzRvZHFmY3RxMWVrYzF6aWk5ajhMSkJCN3dUaTNPZGpTbllOSnB0aDllNDh1OU91cVMyZ3RmeTR2NmZaeFphZmdNZ29RZHhDZkY0UzBLNWgwZzM1TEpRcFFhWDdMU0I1Q18yS284cHpKX2gtSGJjNFJXcWt2MFdtd0YzSnRTM2piVldfaGYxYnhsbi1CcDB5Q3dfcVFFZFVLbUtEWUJpcmVWT1VGVDQydmk4YUxBRlFLUGlIOGg?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Katie Zacharia Delivers Powerful Inaugural Briefing as the 37th White House Press Secretary - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUYwVXJMcEdocWZqQkJDXzRvZHFmY3RxMWVrYzF6aWk5ajhMSkJCN3dUaTNPZGpTbllOSnB0aDllNDh1OU91cVMyZ3RmeTR2NmZaeFphZmdNZ29RZHhDZkY0UzBLNWgwZzM1TEpRcFFhWDdMU0I1Q18yS284cHpKX2gtSGJjNFJXcWt2MFdtd0YzSnRTM2piVldfaGYxYnhsbi1CcDB5Q3dfcVFFZFVLbUtEWUJpcmVWT1VGVDQydmk4YUxBRlFLUGlIOGg?oc=5",
-          "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
-          "source": "The White House (.gov)",
-          "sourceLabel": "The White House (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @WhiteHouse",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "49d19cdfe521d036",
-      "title": "WATCH: New White House press secretary Katie Zacharia takes few questions in short first briefing - PBS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: New White House press secretary Katie Zacharia takes few questions in short first briefing - PBS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNQOWp6SmRwMC0zbnVVR3R0Wjl5Z1pCdlNFTTZRRFM2Sm1MMWkybzlYUmpjOHppYjkyWksxUEpwSlRrSzIyWXhRLUY5dm00dWtIX2xLNUxyZDlHUl9OUEVBUExEcDVsdUxRU2pBajduOTU3UUpjQjkzOTJJNzROMHJ1b21HbVFCOGZkZXR1aEEtNW15Q3BNSDhVbTJlZzNVZENFSms4dmplSHNGTGpLaFRMMFk1U0U?oc=5",
-          "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "time": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
