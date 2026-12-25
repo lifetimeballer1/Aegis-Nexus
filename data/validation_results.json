@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T00:40:52.579295Z",
+  "updatedAt": "2026-12-25T06:57:25.533419Z",
   "manifest": {
-    "generatedAt": "2026-12-25T00:40:51.997386Z",
-    "ageSeconds": 2,
+    "generatedAt": "2026-12-25T06:57:25.031244Z",
+    "ageSeconds": 1,
     "stale": false
   },
   "summary": {
@@ -17,85 +17,85 @@
       "contract": "Source health gate",
       "command": "validate_source_health.py",
       "passed": true,
-      "detail": "feeds=70 results=70 rows=1207 healthy=63/70 (90.0%) failed=7 (10.0%) | empty=9 gdeltFallback=0 required-categories=international,security,us-politics | strategic-coverage=china:5, united-states:2",
-      "durationMs": 20
+      "detail": "feeds=70 results=70 rows=1162 healthy=63/70 (90.0%) failed=7 (10.0%) | empty=9 gdeltFallback=0 required-categories=international,security,us-politics | strategic-coverage=china:5, united-states:2",
+      "durationMs": 16
     },
     {
       "contract": "Data resilience gate",
       "command": "validate_data_resilience.py",
       "passed": true,
-      "detail": "PASS: Phase 5 data resilience gate | stories=475 liveArticles=2000 marketIndicators=26 failoverRecords=6 | failoverHealthy=63 failoverDown=7 fallbackCount=6",
-      "durationMs": 272
+      "detail": "PASS: Phase 5 data resilience gate | stories=473 liveArticles=2000 marketIndicators=26 failoverRecords=6 | failoverHealthy=63 failoverDown=7 fallbackCount=6",
+      "durationMs": 231
     },
     {
       "contract": "Data resilience + manifest gate",
       "command": "validate_data_resilience.py --require-manifest",
       "passed": true,
-      "detail": "PASS: Phase 5 data resilience gate | stories=475 liveArticles=2000 marketIndicators=26 failoverRecords=6 | failoverHealthy=63 failoverDown=7 fallbackCount=6",
-      "durationMs": 286
+      "detail": "PASS: Phase 5 data resilience gate | stories=473 liveArticles=2000 marketIndicators=26 failoverRecords=6 | failoverHealthy=63 failoverDown=7 fallbackCount=6",
+      "durationMs": 247
     },
     {
       "contract": "Intelligence Web evidence contract",
       "command": "validate_intelligence_graph.py",
       "passed": true,
-      "detail": "PASS intelligence graph contract: 59 nodes / 237 evidence-backed edges",
-      "durationMs": 23
+      "detail": "PASS intelligence graph contract: 59 nodes / 235 evidence-backed edges",
+      "durationMs": 19
     },
     {
       "contract": "Intelligence Brain contract",
       "command": "validate_intelligence_brain.py",
       "passed": true,
-      "detail": "PASS: Intelligence Brain Phase 1 validation nodes=28 edges=127 kinds={'conflict': 4, 'chokepoint': 1, 'economic': 3, 'cartel': 12, 'country': 8} age=11s | BRAIN FEEDBACK: gaps=5 next-cycle feed targets=5",
-      "durationMs": 427
+      "detail": "PASS: Intelligence Brain Phase 1 validation nodes=28 edges=127 kinds={'conflict': 4, 'cartel': 12, 'economic': 3, 'country': 8, 'chokepoint': 1} age=11s | BRAIN FEEDBACK: gaps=5 next-cycle feed targets=5",
+      "durationMs": 364
     },
     {
       "contract": "Action intelligence contract",
       "command": "validate_action_intelligence.py",
       "passed": true,
-      "detail": "China: 596 Brain evidence items; canonical actor events=221, targeted=12 | Canonical semantic relationships: 68 | PASS: U.S./China action attribution, evidence, targets, and semantic relationships are end-to-end backed",
-      "durationMs": 76
+      "detail": "China: 600 Brain evidence items; canonical actor events=226, targeted=14 | Canonical semantic relationships: 65 | PASS: U.S./China action attribution, evidence, targets, and semantic relationships are end-to-end backed",
+      "durationMs": 73
     },
     {
       "contract": "Operational health gate",
       "command": "validate_operational_health.py",
       "passed": true,
-      "detail": "PASS: Phase 8 operational health gate | stories=475 liveArticles=2000 mapPoints=2880 graph=59/237 brain=28/127 | snapshotAge=6s artifactMaxSkew=7200s uniqueStoryIdentities=475",
-      "durationMs": 181
+      "detail": "PASS: Phase 8 operational health gate | stories=473 liveArticles=2000 mapPoints=2880 graph=59/235 brain=28/127 | snapshotAge=5s artifactMaxSkew=7200s uniqueStoryIdentities=473",
+      "durationMs": 160
     },
     {
       "contract": "Repository integrity gate",
       "command": "validate_repository.py",
       "passed": true,
       "detail": "Local browser references checked: 34 | JSON artifacts checked: 37 | No duplicate real HTML ids or browser script inclusions detected.",
-      "durationMs": 215
+      "durationMs": 186
     },
     {
       "contract": "Performance / mobile gate",
       "command": "validate_performance.py",
       "passed": true,
       "detail": "lazyIntelligenceWeb=True | idlePerformanceObserver=True | reducedMotion=True",
-      "durationMs": 19
+      "durationMs": 16
     },
     {
       "contract": "Security / privacy gate",
       "command": "validate_security.py",
       "passed": true,
       "detail": "PASS client privacy scan (69 assets) | PASS hardening source contract | SECURITY VALIDATION PASSED",
-      "durationMs": 41
+      "durationMs": 31
     },
     {
       "contract": "Event resolution gate",
       "command": "validate_event_resolution.py",
       "passed": true,
       "detail": "validated 79 resolved event groups",
-      "durationMs": 18
+      "durationMs": 16
     },
     {
       "contract": "Pipeline schema gate",
       "command": "validate_pipeline.py",
       "passed": true,
-      "detail": "PIPELINE VALIDATION PASSED: 475 stories, 31 conflicts, 2880 map markers",
-      "durationMs": 134
+      "detail": "PIPELINE VALIDATION PASSED: 473 stories, 31 conflicts, 2880 map markers",
+      "durationMs": 118
     }
   ]
 }
