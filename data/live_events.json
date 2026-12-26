@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:34:22.961275Z",
+  "updatedAt": "2026-12-26T20:23:16.086095Z",
   "window": "recent public reporting",
   "method": "anchor-aware title clustering with category and publication-time agreement; candidate grouping only, not proof reports describe identical facts",
   "events": [
@@ -103,8 +103,8 @@
       "reports": [
         {
           "id": "4a22e763d0fd",
-          "sourceLabel": "GDACS Global Disaster Alerts",
-          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
           "sourceType": "climate-hazard",
           "title": "Green forest fire notification in Australia",
           "summary": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026.",
@@ -196,62 +196,266 @@
       ]
     },
     {
-      "id": "460952ec400f5535",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says - AOL.co.uk",
-      "category": "diplomatic",
+      "id": "63911faedc3456cf",
+      "title": "Green forest fire notification in Central African Republic",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 3,
+      "sourceCount": 1,
+      "sources": [
+        "gdacs.org"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-26T16:07:34Z",
+      "lastSeen": "2026-12-26T20:01:41Z",
+      "urls": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034756"
+      ],
+      "reports": [
+        {
+          "id": "6a5cc9c4f02f",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "summary_snippet": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+          "time": "2026-12-26T20:01:41Z",
+          "published_date": "2026-12-26T20:01:41Z",
+          "publishedDate": "2026-12-26T20:01:41Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "d0d6efce8ffe",
+          "sourceLabel": "GDACS Global Disaster Alerts",
+          "sourceName": "GDACS Global Disaster Alerts",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "summary_snippet": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+          "time": "2026-12-26T20:00:51Z",
+          "published_date": "2026-12-26T20:00:51Z",
+          "publishedDate": "2026-12-26T20:00:51Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "fc420c9e43ca",
+          "sourceLabel": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034756",
+          "sourceName": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034756",
+          "sourceType": "climate-hazard",
+          "title": "Green forest fire notification in Central African Republic",
+          "summary": "On 14/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "summary_snippet": "On 14/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+          "source": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034756",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034756",
+          "time": "2026-12-26T16:07:34Z",
+          "published_date": "2026-12-26T16:07:34Z",
+          "publishedDate": "2026-12-26T16:07:34Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "gdacs_global_disaster_alerts",
+            "sourceUrl": "https://www.gdacs.org/xml/rss.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "12aa6b54dcf09017",
+      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’ - Al Jazeera",
+      "category": "general",
       "confidence": "moderate",
       "reportCount": 2,
       "sourceCount": 2,
       "sources": [
         "news.google.com",
-        "theguardian.com"
+        "aljazeera.com"
       ],
       "anchors": [
-        "uk"
+        "ethiopia",
+        "sudan"
       ],
-      "firstSeen": "2026-12-26T05:10:34Z",
-      "lastSeen": "2026-12-26T14:39:23Z",
+      "firstSeen": "2026-12-26T07:55:15Z",
+      "lastSeen": "2026-12-26T17:03:45Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHhBclQxX2ZYaV9sVkpyU2U0OHNGZHFFV0FweEpaZUVRNnRsd2ZiaUJWNld6bzJqSkVxNncxaS1UVW9kTDZuMTdDTld4eUpjT2x0Ul90NXR4QVFlcXhqNmRDWG9ZQVBPT19PVVpMRno2bjVuaENfNFNlYldONmhjZC1vYi1HNlpn?oc=5",
-        "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+        "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
       ],
       "reports": [
         {
-          "id": "f898984d54af",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
-          "sourceType": "europe-conflict",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says - AOL.co.uk",
-          "summary": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says AOL.co.uk",
-          "summary_snippet": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says AOL.co.uk",
-          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHhBclQxX2ZYaV9sVkpyU2U0OHNGZHFFV0FweEpaZUVRNnRsd2ZiaUJWNld6bzJqSkVxNncxaS1UVW9kTDZuMTdDTld4eUpjT2x0Ul90NXR4QVFlcXhqNmRDWG9ZQVBPT19PVVpMRno2bjVuaENfNFNlYldONmhjZC1vYi1HNlpn?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHhBclQxX2ZYaV9sVkpyU2U0OHNGZHFFV0FweEpaZUVRNnRsd2ZiaUJWNld6bzJqSkVxNncxaS1UVW9kTDZuMTdDTld4eUpjT2x0Ul90NXR4QVFlcXhqNmRDWG9ZQVBPT19PVVpMRno2bjVuaENfNFNlYldONmhjZC1vYi1HNlpn?oc=5",
-          "time": "2026-12-26T14:39:23Z",
-          "published_date": "2026-12-26T14:39:23Z",
-          "publishedDate": "2026-12-26T14:39:23Z",
+          "id": "72c1e0229e83",
+          "sourceLabel": "Google News — Sudan Conflict",
+          "sourceName": "Google News — Sudan Conflict",
+          "sourceType": "africa-conflict",
+          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’ - Al Jazeera",
+          "summary": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’ Al Jazeera",
+          "summary_snippet": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’ Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "time": "2026-12-26T17:03:45Z",
+          "published_date": "2026-12-26T17:03:45Z",
+          "publishedDate": "2026-12-26T17:03:45Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_sudan_conflict",
+            "sourceUrl": "https://news.google.com/rss/search?q=Sudan+SAF+RSF+Darfur+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "dc260f6d60f3",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "sourceType": "international",
+          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
+          "summary_snippet": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
+          "source": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "time": "2026-12-26T07:55:15Z",
+          "published_date": "2026-12-26T07:55:15Z",
+          "publishedDate": "2026-12-26T07:55:15Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_ukraine_war",
-            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "702f38475edaf004",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "news.google.com",
+        "aljazeera.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-26T16:39:26Z",
+      "lastSeen": "2026-12-26T16:48:25Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+        "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      ],
+      "reports": [
+        {
+          "id": "6b14543fd08c",
+          "sourceLabel": "Google News — U.S. Politics",
+          "sourceName": "Google News — U.S. Politics",
+          "sourceType": "us-politics",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera",
+          "summary": "US lawmakers increasingly warn Trump against taking military action in Cuba Al Jazeera",
+          "summary_snippet": "US lawmakers increasingly warn Trump against taking military action in Cuba Al Jazeera",
+          "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+          "time": "2026-12-26T16:48:25Z",
+          "published_date": "2026-12-26T16:48:25Z",
+          "publishedDate": "2026-12-26T16:48:25Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_u_s_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=US+politics+Congress+Senate+White+House+election+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "9b05422579fd",
-          "sourceLabel": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "sourceName": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "id": "8a31a8313cd4",
+          "sourceLabel": "Al Jazeera",
+          "sourceName": "Al Jazeera",
           "sourceType": "international",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukrain",
-          "summary_snippet": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukrain",
-          "source": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "time": "2026-12-26T05:10:34Z",
-          "published_date": "2026-12-26T05:10:34Z",
-          "publishedDate": "2026-12-26T05:10:34Z",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+          "summary_snippet": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+          "source": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+          "time": "2026-12-26T16:39:26Z",
+          "published_date": "2026-12-26T16:39:26Z",
+          "publishedDate": "2026-12-26T16:39:26Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "al_jazeera",
+            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c57922cf6c222d29",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "category": "conflict",
+      "confidence": "moderate",
+      "reportCount": 2,
+      "sourceCount": 2,
+      "sources": [
+        "theguardian.com",
+        "news.google.com"
+      ],
+      "anchors": [
+        "yemen"
+      ],
+      "firstSeen": "2026-12-26T16:22:00Z",
+      "lastSeen": "2026-12-26T16:23:08Z",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "5d35c3f20efe",
+          "sourceLabel": "Guardian World",
+          "sourceName": "Guardian World",
+          "sourceType": "international",
+          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+          "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes ag",
+          "summary_snippet": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes ag",
+          "source": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "time": "2026-12-26T16:23:08Z",
+          "published_date": "2026-12-26T16:23:08Z",
+          "publishedDate": "2026-12-26T16:23:08Z",
           "tag": "Breaking",
           "confidence": "DEVELOPING",
           "breaking": true,
@@ -259,6 +463,29 @@
           "credit": {
             "sourceId": "guardian_world",
             "sourceUrl": "https://www.theguardian.com/world/rss",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "1c5c07e5e33e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
+          "sourceType": "middle-east-conflict",
+          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - The Guardian",
+          "summary": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz The Guardian",
+          "summary_snippet": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
+          "time": "2026-12-26T16:22:00Z",
+          "published_date": "2026-12-26T16:22:00Z",
+          "publishedDate": "2026-12-26T16:22:00Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -287,8 +514,8 @@
       "reports": [
         {
           "id": "f463dab11491",
-          "sourceLabel": "Al Jazeera",
-          "sourceName": "Al Jazeera",
+          "sourceLabel": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+          "sourceName": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
           "sourceType": "international",
           "title": "Ebola death toll surpasses 7,000 in DR Congo",
           "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
@@ -310,8 +537,8 @@
         },
         {
           "id": "ca6af8b33628",
-          "sourceLabel": "DW World",
-          "sourceName": "DW World",
+          "sourceLabel": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
+          "sourceName": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
           "sourceType": "international",
           "title": "DR Congo: Ebola outbreak death toll tops 7,000",
           "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
@@ -356,8 +583,8 @@
       "reports": [
         {
           "id": "58ea1856bdc0",
-          "sourceLabel": "Google News — Ukraine War",
-          "sourceName": "Google News — Ukraine War",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGRQOXN3LUViVzlraGtUTDBUOHZYazZKekMtanN1aTlTYjNsV2c3M1VUY2xQZXIyRnpDY3NPNzBJd2VPM2VoTTk3MVBGMGx4amVFX1Mtel9kTHE3ajl3aDdqYm9ETHlmZVNnM0xoUFBmSkZ3dkQzRnhrMzN1b0pnVW9IZmpKeE5nYXpuOXFuYVl6ZEJLM3BldFFnamN3MFliY3hGOUtKVm1QbEh4dVUxREN30gG_AUFVX3lxTE5VdUpKUVN1Q3UwRllMOVluLU1MZmpYMjhUZTdWQnowamppNjhUOGJ4MVE1NXFmem1lbmMyOU5QVXBoNjlLU2VEVEg1YnVmd0ZfZHVZWUZKeFBqT29rSkxlREwyMlJSUWhvbGZ4TmJaUUd2ZmoxZnd3V3FXX1hMV1RDN1pSbzlOMm8xZXVCNHhYZEk0YmVKTzc1VmR6MEpUR2FWYnVpak1uNjVFVXVXdEtPc0JwTVhmMUN6ZWQtUElR?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGRQOXN3LUViVzlraGtUTDBUOHZYazZKekMtanN1aTlTYjNsV2c3M1VUY2xQZXIyRnpDY3NPNzBJd2VPM2VoTTk3MVBGMGx4amVFX1Mtel9kTHE3ajl3aDdqYm9ETHlmZVNnM0xoUFBmSkZ3dkQzRnhrMzN1b0pnVW9IZmpKeE5nYXpuOXFuYVl6ZEJLM3BldFFnamN3MFliY3hGOUtKVm1QbEh4dVUxREN30gG_AUFVX3lxTE5VdUpKUVN1Q3UwRllMOVluLU1MZmpYMjhUZTdWQnowamppNjhUOGJ4MVE1NXFmem1lbmMyOU5QVXBoNjlLU2VEVEg1YnVmd0ZfZHVZWUZKeFBqT29rSkxlREwyMlJSUWhvbGZ4TmJaUUd2ZmoxZnd3V3FXX1hMV1RDN1pSbzlOMm8xZXVCNHhYZEk0YmVKTzc1VmR6MEpUR2FWYnVpak1uNjVFVXVXdEtPc0JwTVhmMUN6ZWQtUElR?oc=5",
           "sourceType": "europe-conflict",
           "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1, wounding 13 - DT Next",
           "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1, wounding 13 DT Next",
@@ -397,78 +624,6 @@
           "credit": {
             "sourceId": "npr_news",
             "sourceUrl": "https://feeds.npr.org/1001/rss.xml",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "465a3c9e8b20c596",
-      "title": "The Asymmetry of Ethiopian and Egyptian Interests in Sudan - horn review",
-      "category": "general",
-      "confidence": "moderate",
-      "reportCount": 2,
-      "sourceCount": 2,
-      "sources": [
-        "news.google.com",
-        "aljazeera.com"
-      ],
-      "anchors": [
-        "egypt",
-        "ethiopia",
-        "horn",
-        "sudan"
-      ],
-      "firstSeen": "2026-12-26T07:55:15Z",
-      "lastSeen": "2026-12-26T08:01:51Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1hLbUU4dXB1TWVrTEdGMXRvTW5ydGYyS05KcUd3dHN6R01USzFESTIwc1dXVllEbGNCeGNQdDRxc3ZDb1VzVnFGT3dHMFBHZnpSVEJVaENnc1ZDMU5UOFdvc1ctdXo5eDFGU2IyU2xwQW90aDRvdUFIbk5HUU9FRW9SeGd6TE0xZFFFRDRWYVoyUVVJNUhlTg?oc=5",
-        "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-      ],
-      "reports": [
-        {
-          "id": "d6ff514c1373",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1hLbUU4dXB1TWVrTEdGMXRvTW5ydGYyS05KcUd3dHN6R01USzFESTIwc1dXVllEbGNCeGNQdDRxc3ZDb1VzVnFGT3dHMFBHZnpSVEJVaENnc1ZDMU5UOFdvc1ctdXo5eDFGU2IyU2xwQW90aDRvdUFIbk5HUU9FRW9SeGd6TE0xZFFFRDRWYVoyUVVJNUhlTg?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1hLbUU4dXB1TWVrTEdGMXRvTW5ydGYyS05KcUd3dHN6R01USzFESTIwc1dXVllEbGNCeGNQdDRxc3ZDb1VzVnFGT3dHMFBHZnpSVEJVaENnc1ZDMU5UOFdvc1ctdXo5eDFGU2IyU2xwQW90aDRvdUFIbk5HUU9FRW9SeGd6TE0xZFFFRDRWYVoyUVVJNUhlTg?oc=5",
-          "sourceType": "africa-conflict",
-          "title": "The Asymmetry of Ethiopian and Egyptian Interests in Sudan - horn review",
-          "summary": "The Asymmetry of Ethiopian and Egyptian Interests in Sudan horn review",
-          "summary_snippet": "The Asymmetry of Ethiopian and Egyptian Interests in Sudan horn review",
-          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1hLbUU4dXB1TWVrTEdGMXRvTW5ydGYyS05KcUd3dHN6R01USzFESTIwc1dXVllEbGNCeGNQdDRxc3ZDb1VzVnFGT3dHMFBHZnpSVEJVaENnc1ZDMU5UOFdvc1ctdXo5eDFGU2IyU2xwQW90aDRvdUFIbk5HUU9FRW9SeGd6TE0xZFFFRDRWYVoyUVVJNUhlTg?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1hLbUU4dXB1TWVrTEdGMXRvTW5ydGYyS05KcUd3dHN6R01USzFESTIwc1dXVllEbGNCeGNQdDRxc3ZDb1VzVnFGT3dHMFBHZnpSVEJVaENnc1ZDMU5UOFdvc1ctdXo5eDFGU2IyU2xwQW90aDRvdUFIbk5HUU9FRW9SeGd6TE0xZFFFRDRWYVoyUVVJNUhlTg?oc=5",
-          "time": "2026-12-26T08:01:51Z",
-          "published_date": "2026-12-26T08:01:51Z",
-          "publishedDate": "2026-12-26T08:01:51Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_sudan_conflict",
-            "sourceUrl": "https://news.google.com/rss/search?q=Sudan+SAF+RSF+Darfur+conflict+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "dc260f6d60f3",
-          "sourceLabel": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "sourceName": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "sourceType": "international",
-          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-          "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-          "summary_snippet": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-          "source": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "time": "2026-12-26T07:55:15Z",
-          "published_date": "2026-12-26T07:55:15Z",
-          "publishedDate": "2026-12-26T07:55:15Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "al_jazeera",
-            "sourceUrl": "https://www.aljazeera.com/xml/rss/all.xml",
             "feedFormat": "rss"
           }
         }
@@ -523,56 +678,8 @@
       ]
     },
     {
-      "id": "cab09a0d85b19b11",
-      "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato"
-      ],
-      "firstSeen": "Fri, 08 Nov 2024 08:00:00 GMT",
-      "lastSeen": "Thu, 22 Apr 2021 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Statement by the North Atlantic Council on the Democratic People’s Republic of Korea - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXNKUTZoUUFVNG1Lb0RFVVdOamFYQjhJYi1wOHcyeEZ6dHZ5MjFKdUk2SGFVREpBS1d3ZjlCRHZxZlpzaUFzMm9aZ2ZwSzFfbUpRNmNuNi13NGMtdFZKZi1zLXBMVEZZdlMxMmZmbFYwRnIwSDNrN3hLX3VrWHE2Q2t4bXVlUDN5bjU0MlRZVzhJX2h1SVNPUDk4SHV6TFo1SkNfcnJkU1dldFFLX2VoM2NlX1U2d0JkaG9xcHAwd3hyNXB0X2VtTmVvMVJuSXRsdTQ5cU1NZkYtNUs1VktaNFpnX1pYRFhxS2h5b2hFaDA1Ul91OFJiWmQ4a2FOcjVF?oc=5",
-          "published_date": "Fri, 08 Nov 2024 08:00:00 GMT",
-          "time": "Fri, 08 Nov 2024 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
-        {
-          "title": "North Atlantic Council statement in solidarity with the Czech Republic - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhuOHMxdGQ1WW9ZaVh2UjRVQ0lVNUhUUzEzOE4yRlNQUm9DdDZIVnluWGVCNFQ1ZDdDNk9sM0xhTVAteGRTaE96S3dVUDNXZnRUUHRycmQzeGpxNTl6R19JaEtwYk9yb0xwVXRUMmNmQWxaOGwtWnliT2Q1S0JhUUF3U0ttME1pNTZfVmFmTko3anZ3c3UzTnN4UmprVTBtODREdGk4bGVtRFN1WFZtdUJWc1JJUEprS3FQWmJDVGloeGs3WlVxTVFZQ0pUbDNHRjZyd0JkZnZHeXlfM0RVTE1PRmhPbWhGY2Yzd0FYYw?oc=5",
-          "published_date": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "time": "Thu, 22 Apr 2021 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "7b6902e657dd2984",
-      "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
+      "id": "b7375a15c649aed8",
+      "title": "Trump Revises Agreed NATO Statement, Adding Ukraine to Warning Against Expanding Russia’s War - Kyiv Post",
       "category": "diplomatic",
       "confidence": "low",
       "reportCount": 2,
@@ -589,23 +696,10 @@
       "firstSeen": "Fri, 27 Nov 2026 08:00:00 GMT",
       "lastSeen": "Fri, 27 Nov 2026 08:00:00 GMT",
       "urls": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNG56cXJkVFZtbkJReUd2V2xydnk5aWFRUjNFRS14Zk9MdDEwTXd5eXp1SHJzblBzenQ1c3JER3VjZEZBdUdhWUF2TllURkpsaHdLai04QktNWWVVdGF1RzJxMzJ2bWpnMmVwWFpKR0k5YWRpVGJnZlJPUnV0WmlINVZheExQa0s4X3VkbExBNkpOLWZVM0xDN0lzRTBEUllEazQ2RlhFeHNxTFNubUJoRmdmVTVxZ2c?oc=5",
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oU0M3cHdBVFVXOGMyc0Y1VHRyYm5ldkJOTU5rbEE1MEhBYWI4RjJ1Ykk2RlV4MGFMV2dLTlAwdjNlRjRfVzdXTjY3RQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oU0M3cHdBVFVXOGMyc0Y1VHRyYm5ldkJOTU5rbEE1MEhBYWI4RjJ1Ykk2RlV4MGFMV2dLTlAwdjNlRjRfVzdXTjY3RQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNG56cXJkVFZtbkJReUd2V2xydnk5aWFRUjNFRS14Zk9MdDEwTXd5eXp1SHJzblBzenQ1c3JER3VjZEZBdUdhWUF2TllURkpsaHdLai04QktNWWVVdGF1RzJxMzJ2bWpnMmVwWFpKR0k5YWRpVGJnZlJPUnV0WmlINVZheExQa0s4X3VkbExBNkpOLWZVM0xDN0lzRTBEUllEazQ2RlhFeHNxTFNubUJoRmdmVTVxZ2c?oc=5"
       ],
       "reports": [
-        {
-          "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNG56cXJkVFZtbkJReUd2V2xydnk5aWFRUjNFRS14Zk9MdDEwTXd5eXp1SHJzblBzenQ1c3JER3VjZEZBdUdhWUF2TllURkpsaHdLai04QktNWWVVdGF1RzJxMzJ2bWpnMmVwWFpKR0k5YWRpVGJnZlJPUnV0WmlINVZheExQa0s4X3VkbExBNkpOLWZVM0xDN0lzRTBEUllEazQ2RlhFeHNxTFNubUJoRmdmVTVxZ2c?oc=5",
-          "published_date": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "time": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Kyiv Independent",
-          "summary": "Fallback discovery via Google News RSS; publisher: The Kyiv Independent",
-          "source": "The Kyiv Independent",
-          "sourceLabel": "The Kyiv Independent",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
-          "credit_metadata": "Google News RSS fallback"
-        },
         {
           "title": "Trump Revises Agreed NATO Statement, Adding Ukraine to Warning Against Expanding Russia’s War - Kyiv Post",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oU0M3cHdBVFVXOGMyc0Y1VHRyYm5ldkJOTU5rbEE1MEhBYWI4RjJ1Ykk2RlV4MGFMV2dLTlAwdjNlRjRfVzdXTjY3RQ?oc=5",
@@ -618,6 +712,157 @@
           "sourceType": "fallback-news",
           "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
+        },
+        {
+          "title": "Trump adds Ukraine to warning against expanding war, diverging from joint NATO statement - The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNG56cXJkVFZtbkJReUd2V2xydnk5aWFRUjNFRS14Zk9MdDEwTXd5eXp1SHJzblBzenQ1c3JER3VjZEZBdUdhWUF2TllURkpsaHdLai04QktNWWVVdGF1RzJxMzJ2bWpnMmVwWFpKR0k5YWRpVGJnZlJPUnV0WmlINVZheExQa0s4X3VkbExBNkpOLWZVM0xDN0lzRTBEUllEazQ2RlhFeHNxTFNubUJoRmdmVTVxZ2c?oc=5",
+          "published_date": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "time": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Kyiv Independent",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Kyiv Independent",
+          "source": "The Kyiv Independent",
+          "sourceLabel": "The Kyiv Independent",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NATO",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "3c86dcd1d35f5907",
+      "title": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' - The Sun",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "uk"
+      ],
+      "firstSeen": "2026-12-26T14:15:42Z",
+      "lastSeen": "2026-12-26T18:31:23Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMy1rMFR0VUdJRTF3SUIxSVlEb0J4QThKUS0tSEM4SFJaMURkZkJtWlNFQXlJblQ0T0VKbjg4M0JCOUZraWRuTjZud0FGRUdYOEpibVgxc1ltS3QzOUZfRGtwRHdtc3hEeGI3WVh6dDMxRmx1bHJ3Q0MtMVlFQW8td1VSVkN1U3oyQnBMZkVoQW5CaXgya2FGWDUzWEp3QnVsZTVpYVRsZkRKRmhudDVB?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FnQnlvNWRHY29ncnRpX3lZa2J2U2dPUDhuZTN5aGE1OHVNOXJIUnFVV0plNktUNWxBcndwRGx4VWQ0M05HQzVyOC1iZVpER29GV1R4ZHhrMEp5REgxeXp3dWl4VmJ3MW9KX3ktZjVSbHBfc3MtVG0tTlY4WHRQdlpOdkVTd1k1cFo1dmM4d1VhMXh6bHVoTG00ZVFfWEpzUldtVVVTRTdPNnhmcGpr?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "f19414e85304",
+          "sourceLabel": "Google News — Afghanistan Security",
+          "sourceName": "Google News — Afghanistan Security",
+          "sourceType": "south-asia-conflict",
+          "title": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' - The Sun",
+          "summary": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' The Sun",
+          "summary_snippet": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' The Sun",
+          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMy1rMFR0VUdJRTF3SUIxSVlEb0J4QThKUS0tSEM4SFJaMURkZkJtWlNFQXlJblQ0T0VKbjg4M0JCOUZraWRuTjZud0FGRUdYOEpibVgxc1ltS3QzOUZfRGtwRHdtc3hEeGI3WVh6dDMxRmx1bHJ3Q0MtMVlFQW8td1VSVkN1U3oyQnBMZkVoQW5CaXgya2FGWDUzWEp3QnVsZTVpYVRsZkRKRmhudDVB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMy1rMFR0VUdJRTF3SUIxSVlEb0J4QThKUS0tSEM4SFJaMURkZkJtWlNFQXlJblQ0T0VKbjg4M0JCOUZraWRuTjZud0FGRUdYOEpibVgxc1ltS3QzOUZfRGtwRHdtc3hEeGI3WVh6dDMxRmx1bHJ3Q0MtMVlFQW8td1VSVkN1U3oyQnBMZkVoQW5CaXgya2FGWDUzWEp3QnVsZTVpYVRsZkRKRmhudDVB?oc=5",
+          "time": "2026-12-26T18:31:23Z",
+          "published_date": "2026-12-26T18:31:23Z",
+          "publishedDate": "2026-12-26T18:31:23Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_afghanistan_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "d556d333ca4e",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FnQnlvNWRHY29ncnRpX3lZa2J2U2dPUDhuZTN5aGE1OHVNOXJIUnFVV0plNktUNWxBcndwRGx4VWQ0M05HQzVyOC1iZVpER29GV1R4ZHhrMEp5REgxeXp3dWl4VmJ3MW9KX3ktZjVSbHBfc3MtVG0tTlY4WHRQdlpOdkVTd1k1cFo1dmM4d1VhMXh6bHVoTG00ZVFfWEpzUldtVVVTRTdPNnhmcGpr?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FnQnlvNWRHY29ncnRpX3lZa2J2U2dPUDhuZTN5aGE1OHVNOXJIUnFVV0plNktUNWxBcndwRGx4VWQ0M05HQzVyOC1iZVpER29GV1R4ZHhrMEp5REgxeXp3dWl4VmJ3MW9KX3ktZjVSbHBfc3MtVG0tTlY4WHRQdlpOdkVTd1k1cFo1dmM4d1VhMXh6bHVoTG00ZVFfWEpzUldtVVVTRTdPNnhmcGpr?oc=5",
+          "sourceType": "south-asia-conflict",
+          "title": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' - The Sun",
+          "summary": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' The Sun",
+          "summary_snippet": "Pen Farthing rescue 'will inspire TERROR as UK puts Afghans lower than dogs' The Sun",
+          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FnQnlvNWRHY29ncnRpX3lZa2J2U2dPUDhuZTN5aGE1OHVNOXJIUnFVV0plNktUNWxBcndwRGx4VWQ0M05HQzVyOC1iZVpER29GV1R4ZHhrMEp5REgxeXp3dWl4VmJ3MW9KX3ktZjVSbHBfc3MtVG0tTlY4WHRQdlpOdkVTd1k1cFo1dmM4d1VhMXh6bHVoTG00ZVFfWEpzUldtVVVTRTdPNnhmcGpr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FnQnlvNWRHY29ncnRpX3lZa2J2U2dPUDhuZTN5aGE1OHVNOXJIUnFVV0plNktUNWxBcndwRGx4VWQ0M05HQzVyOC1iZVpER29GV1R4ZHhrMEp5REgxeXp3dWl4VmJ3MW9KX3ktZjVSbHBfc3MtVG0tTlY4WHRQdlpOdkVTd1k1cFo1dmM4d1VhMXh6bHVoTG00ZVFfWEpzUldtVVVTRTdPNnhmcGpr?oc=5",
+          "time": "2026-12-26T14:15:42Z",
+          "published_date": "2026-12-26T14:15:42Z",
+          "publishedDate": "2026-12-26T14:15:42Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_afghanistan_security",
+            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "91ca85b4b98ff53c",
+      "title": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end - Business Upturn",
+      "category": "conflict",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [
+        "russia",
+        "uk",
+        "ukraine"
+      ],
+      "firstSeen": "2026-12-26T17:13:09Z",
+      "lastSeen": "2026-12-26T17:37:30Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFJNVjItY2tLWm1PbGM1ODdwWjNrTlBpNm5nYjdXUk9oeld2aVNFRW9qbkJSMjBTcVpWbGFmUlRnVHpidTYxNTJPZEM5V01rcWRYbVVmY3NWaHR3WXJOcVhfc2Z5VXJYaE1KaVpwUUF5LWFSbEtLUnZ3UGpldHNGWEJ3SHlORVdOaXdiUkM0NXpsZkk3bFdjR0twSHlreUR6TnhjRUZSb3pfaEducy1vSGVCelBFekFKWGpac0l0X3RjWk1PTnBEUm9n?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHk3WW9JaWs5VlBndFMzbllLeXI0ZXl4UDl5bWlFcEpKS29JWnFIY1NXU1phcThJdjRSYzVqUDM2TlRnYUpnSG5TRjZVYVZwTGIxNkptcjZWYUlLNEZYLWU5a2Q2cEtwdTBYSngwbjlRbFUxVlhjak1hQ0F6anB2RXRqMk05cXdMYzVOU29Ic0FaazFqZkh2U01iZWt1MU5xbTFFT2ZzT3lRVGZtbC1XSVVZSXloRUdOeWt3SFVCdGtkSGtIdWFRcXRxWlpOMXc?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "6ce4225220c7",
+          "sourceLabel": "Google News — Ukraine War",
+          "sourceName": "Google News — Ukraine War",
+          "sourceType": "europe-conflict",
+          "title": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end - Business Upturn",
+          "summary": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end Business Upturn",
+          "summary_snippet": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFJNVjItY2tLWm1PbGM1ODdwWjNrTlBpNm5nYjdXUk9oeld2aVNFRW9qbkJSMjBTcVpWbGFmUlRnVHpidTYxNTJPZEM5V01rcWRYbVVmY3NWaHR3WXJOcVhfc2Z5VXJYaE1KaVpwUUF5LWFSbEtLUnZ3UGpldHNGWEJ3SHlORVdOaXdiUkM0NXpsZkk3bFdjR0twSHlreUR6TnhjRUZSb3pfaEducy1vSGVCelBFekFKWGpac0l0X3RjWk1PTnBEUm9n?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFJNVjItY2tLWm1PbGM1ODdwWjNrTlBpNm5nYjdXUk9oeld2aVNFRW9qbkJSMjBTcVpWbGFmUlRnVHpidTYxNTJPZEM5V01rcWRYbVVmY3NWaHR3WXJOcVhfc2Z5VXJYaE1KaVpwUUF5LWFSbEtLUnZ3UGpldHNGWEJ3SHlORVdOaXdiUkM0NXpsZkk3bFdjR0twSHlreUR6TnhjRUZSb3pfaEducy1vSGVCelBFekFKWGpac0l0X3RjWk1PTnBEUm9n?oc=5",
+          "time": "2026-12-26T17:37:30Z",
+          "published_date": "2026-12-26T17:37:30Z",
+          "publishedDate": "2026-12-26T17:37:30Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_ukraine_war",
+            "sourceUrl": "https://news.google.com/rss/search?q=Ukraine+Russia+war+frontline+missile+drone+strike+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "ce3333e9bd4f",
+          "sourceLabel": "Google News — Iran Israel",
+          "sourceName": "Google News — Iran Israel",
+          "sourceType": "middle-east-conflict",
+          "title": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end - Business Upturn",
+          "summary": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end Business Upturn",
+          "summary_snippet": "Zelensky warns Russia is preparing massive strike on Ukraine before year-end Business Upturn",
+          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHk3WW9JaWs5VlBndFMzbllLeXI0ZXl4UDl5bWlFcEpKS29JWnFIY1NXU1phcThJdjRSYzVqUDM2TlRnYUpnSG5TRjZVYVZwTGIxNkptcjZWYUlLNEZYLWU5a2Q2cEtwdTBYSngwbjlRbFUxVlhjak1hQ0F6anB2RXRqMk05cXdMYzVOU29Ic0FaazFqZkh2U01iZWt1MU5xbTFFT2ZzT3lRVGZtbC1XSVVZSXloRUdOeWt3SFVCdGtkSGtIdWFRcXRxWlpOMXc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHk3WW9JaWs5VlBndFMzbllLeXI0ZXl4UDl5bWlFcEpKS29JWnFIY1NXU1phcThJdjRSYzVqUDM2TlRnYUpnSG5TRjZVYVZwTGIxNkptcjZWYUlLNEZYLWU5a2Q2cEtwdTBYSngwbjlRbFUxVlhjak1hQ0F6anB2RXRqMk05cXdMYzVOU29Ic0FaazFqZkh2U01iZWt1MU5xbTFFT2ZzT3lRVGZtbC1XSVVZSXloRUdOeWt3SFVCdGtkSGtIdWFRcXRxWlpOMXc?oc=5",
+          "time": "2026-12-26T17:13:09Z",
+          "published_date": "2026-12-26T17:13:09Z",
+          "publishedDate": "2026-12-26T17:13:09Z",
+          "tag": "Breaking",
+          "confidence": "DEVELOPING",
+          "breaking": true,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "google_news_iran_israel",
+            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
         }
       ]
     },
@@ -643,8 +888,8 @@
       "reports": [
         {
           "id": "b1523d368eee",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYnkxeXZYcktIb2VYUTVaejlnaEtocDZnSmFpTkExcWVpdU9vSk5iUDJwTnpsdkptRDNpVFJSNkNaS3dLM3Zyc0lCdGt4RGNfUjJlZzJEYnVueFozSHItT2t3QUxWNlpCQkhCNW5uUzQyNi13VWNxS2Jfb2RuZ1RGazNOOGhmdUhJcU50UnpUbXpIcnVTMG56cHg3N2R3QlZuLWNHOF9lZVZaZHJXeTRFRlBCMU1CNlFpZW1oY2FyeUFuYTRHcGdqUlhaZkM?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYnkxeXZYcktIb2VYUTVaejlnaEtocDZnSmFpTkExcWVpdU9vSk5iUDJwTnpsdkptRDNpVFJSNkNaS3dLM3Zyc0lCdGt4RGNfUjJlZzJEYnVueFozSHItT2t3QUxWNlpCQkhCNW5uUzQyNi13VWNxS2Jfb2RuZ1RGazNOOGhmdUhJcU50UnpUbXpIcnVTMG56cHg3N2R3QlZuLWNHOF9lZVZaZHJXeTRFRlBCMU1CNlFpZW1oY2FyeUFuYTRHcGdqUlhaZkM?oc=5",
           "sourceType": "china-economics",
           "title": "China threatens retaliation over US chip export bill: Nvidia, ASML and TSMC face fresh risks - Business Upturn",
           "summary": "China threatens retaliation over US chip export bill: Nvidia, ASML and TSMC face fresh risks Business Upturn",
@@ -666,8 +911,8 @@
         },
         {
           "id": "aa4385415fde",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGMwNWtfMXpkcEhETy1YNzVYYUtrZ0szeUh3TzVpSVNYNElFSGtHUjF4ZjdvT3pWR29HRHh0SVlpcTdKYUdoZ0l4M1Uwck9aRlNGeFVTb01USjF0RF9icldzZzdCQWloQ1VwWXpReGtvRGp5b0RtWnNiUTdRMXlCMDhscm1JaW5QRkZQQkFySWJPSEF3OE15RHliX05JWFl4dkVkTk1BLUR2cEZ6VE9MNVNjbEx1LTdzRmxNbnFiZGRVRTJaNE9tNTVJdUdmVmFGTjE5eE5Daw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGMwNWtfMXpkcEhETy1YNzVYYUtrZ0szeUh3TzVpSVNYNElFSGtHUjF4ZjdvT3pWR29HRHh0SVlpcTdKYUdoZ0l4M1Uwck9aRlNGeFVTb01USjF0RF9icldzZzdCQWloQ1VwWXpReGtvRGp5b0RtWnNiUTdRMXlCMDhscm1JaW5QRkZQQkFySWJPSEF3OE15RHliX05JWFl4dkVkTk1BLUR2cEZ6VE9MNVNjbEx1LTdzRmxNbnFiZGRVRTJaNE9tNTVJdUdmVmFGTjE5eE5Daw?oc=5",
           "sourceType": "china-economics",
           "title": "China threatens retaliation over US chip export bill: Nvidia and ASML face fresh trade risks - Business Upturn",
           "summary": "China threatens retaliation over US chip export bill: Nvidia and ASML face fresh trade risks Business Upturn",
@@ -684,6 +929,72 @@
           "credit": {
             "sourceId": "china_economy",
             "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d064cf8acd62ad63",
+      "title": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal - 联合早报",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 2,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "2026-12-26T14:33:32Z",
+      "lastSeen": "2026-12-26T14:33:32Z",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXNxeGNqaENSUEN5dFYwMVM1WGlDVWVVc0lkSTR2WDZHd0Q0d2trcVozYlFkUmFLWWdPSHBPMVc2UC00SUNfYWNvZTVhWUVmM0NpQ0pFdmRTYlJiNk05SUZ2NE1CXzNxVUU3Y2JfNnk2ZWl3R0I5WGVTcnM4amFYS1FTalBWeXFQdjZqaS0xT3pGXzdId1RUX1d5eF9ocmpWT1dpdEJydTlqdzBJRDg4U290WXJQVnZxQUlmMldkaEJjRFZYbnhvUlNqQ290ODZUNW9ORXkwZ2trTkxwV01tTHNlY0g4cTBPZmFvYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUU2TklKYXZ4NjZiV1R0VjFmZ0czcUFXd2hRbXBhM19uSk5xcDJnZk5vTGdDQk1FdWxrdGFEaldtd2xnQ3Z5N1lUNURkOGQ2MXVvVC14dzk4X0RUYXFTdjBfMnpJZk15QUt1bDBPRk1JR2trczRyV2I4Rkw4d2haM2VJay1LaE5mTzhIQWZwT2hlYmRZcWVCNGpEbXJRVEJTQWVhN3JyX2kzVHhpQTFNZ241YlJqRzBtNjlETC1NMkR1N2VjQndJV2FWMGdETThp?oc=5"
+      ],
+      "reports": [
+        {
+          "id": "2b9286537870",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXNxeGNqaENSUEN5dFYwMVM1WGlDVWVVc0lkSTR2WDZHd0Q0d2trcVozYlFkUmFLWWdPSHBPMVc2UC00SUNfYWNvZTVhWUVmM0NpQ0pFdmRTYlJiNk05SUZ2NE1CXzNxVUU3Y2JfNnk2ZWl3R0I5WGVTcnM4amFYS1FTalBWeXFQdjZqaS0xT3pGXzdId1RUX1d5eF9ocmpWT1dpdEJydTlqdzBJRDg4U290WXJQVnZxQUlmMldkaEJjRFZYbnhvUlNqQ290ODZUNW9ORXkwZ2trTkxwV01tTHNlY0g4cTBPZmFvYQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXNxeGNqaENSUEN5dFYwMVM1WGlDVWVVc0lkSTR2WDZHd0Q0d2trcVozYlFkUmFLWWdPSHBPMVc2UC00SUNfYWNvZTVhWUVmM0NpQ0pFdmRTYlJiNk05SUZ2NE1CXzNxVUU3Y2JfNnk2ZWl3R0I5WGVTcnM4amFYS1FTalBWeXFQdjZqaS0xT3pGXzdId1RUX1d5eF9ocmpWT1dpdEJydTlqdzBJRDg4U290WXJQVnZxQUlmMldkaEJjRFZYbnhvUlNqQ290ODZUNW9ORXkwZ2trTkxwV01tTHNlY0g4cTBPZmFvYQ?oc=5",
+          "sourceType": "china-politics",
+          "title": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal - 联合早报",
+          "summary": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal 联合早报",
+          "summary_snippet": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal 联合早报",
+          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXNxeGNqaENSUEN5dFYwMVM1WGlDVWVVc0lkSTR2WDZHd0Q0d2trcVozYlFkUmFLWWdPSHBPMVc2UC00SUNfYWNvZTVhWUVmM0NpQ0pFdmRTYlJiNk05SUZ2NE1CXzNxVUU3Y2JfNnk2ZWl3R0I5WGVTcnM4amFYS1FTalBWeXFQdjZqaS0xT3pGXzdId1RUX1d5eF9ocmpWT1dpdEJydTlqdzBJRDg4U290WXJQVnZxQUlmMldkaEJjRFZYbnhvUlNqQ290ODZUNW9ORXkwZ2trTkxwV01tTHNlY0g4cTBPZmFvYQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXNxeGNqaENSUEN5dFYwMVM1WGlDVWVVc0lkSTR2WDZHd0Q0d2trcVozYlFkUmFLWWdPSHBPMVc2UC00SUNfYWNvZTVhWUVmM0NpQ0pFdmRTYlJiNk05SUZ2NE1CXzNxVUU3Y2JfNnk2ZWl3R0I5WGVTcnM4amFYS1FTalBWeXFQdjZqaS0xT3pGXzdId1RUX1d5eF9ocmpWT1dpdEJydTlqdzBJRDg4U290WXJQVnZxQUlmMldkaEJjRFZYbnhvUlNqQ290ODZUNW9ORXkwZ2trTkxwV01tTHNlY0g4cTBPZmFvYQ?oc=5",
+          "time": "2026-12-26T14:33:32Z",
+          "published_date": "2026-12-26T14:33:32Z",
+          "publishedDate": "2026-12-26T14:33:32Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+Xi+CCP+Communist+Party+government+policy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "feedFormat": "rss"
+          }
+        },
+        {
+          "id": "bd6e30add406",
+          "sourceLabel": "Google News — China Politics / CCP",
+          "sourceName": "Google News — China Politics / CCP",
+          "sourceType": "china-politics",
+          "title": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal - 联合早报",
+          "summary": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal 联合早报",
+          "summary_snippet": "Both new Xi’an party chiefs this year visited Qinling Mountains on taking office, citing Xi’s directives and illegal villa scandal 联合早报",
+          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUU2TklKYXZ4NjZiV1R0VjFmZ0czcUFXd2hRbXBhM19uSk5xcDJnZk5vTGdDQk1FdWxrdGFEaldtd2xnQ3Z5N1lUNURkOGQ2MXVvVC14dzk4X0RUYXFTdjBfMnpJZk15QUt1bDBPRk1JR2trczRyV2I4Rkw4d2haM2VJay1LaE5mTzhIQWZwT2hlYmRZcWVCNGpEbXJRVEJTQWVhN3JyX2kzVHhpQTFNZ241YlJqRzBtNjlETC1NMkR1N2VjQndJV2FWMGdETThp?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUU2TklKYXZ4NjZiV1R0VjFmZ0czcUFXd2hRbXBhM19uSk5xcDJnZk5vTGdDQk1FdWxrdGFEaldtd2xnQ3Z5N1lUNURkOGQ2MXVvVC14dzk4X0RUYXFTdjBfMnpJZk15QUt1bDBPRk1JR2trczRyV2I4Rkw4d2haM2VJay1LaE5mTzhIQWZwT2hlYmRZcWVCNGpEbXJRVEJTQWVhN3JyX2kzVHhpQTFNZ241YlJqRzBtNjlETC1NMkR1N2VjQndJV2FWMGdETThp?oc=5",
+          "time": "2026-12-26T14:33:32Z",
+          "published_date": "2026-12-26T14:33:32Z",
+          "publishedDate": "2026-12-26T14:33:32Z",
+          "tag": "World",
+          "confidence": "DEVELOPING",
+          "breaking": false,
+          "liveDatabase": true,
+          "credit": {
+            "sourceId": "china_politics",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+Xi+CCP+Communist+Party+government+policy+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -711,8 +1022,8 @@
       "reports": [
         {
           "id": "5eb0daa682a1",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ablVodG14Qmc1Z0t3Rnc2bmJTbWEwWnE3MS03VHhZckJzeWNrQ1YzNWhONEF0LVBMZHFlQy1LZHctOGtPYk5kVGhzS0k0cWJQaHUwR0dqQktGMXVIVndwYnpVZ28tZw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ablVodG14Qmc1Z0t3Rnc2bmJTbWEwWnE3MS03VHhZckJzeWNrQ1YzNWhONEF0LVBMZHFlQy1LZHctOGtPYk5kVGhzS0k0cWJQaHUwR0dqQktGMXVIVndwYnpVZ28tZw?oc=5",
           "sourceType": "china-economics",
           "title": "China Warns of Supply Chain Chaos Over US Chip Export Bill - Peradaban.id",
           "summary": "China Warns of Supply Chain Chaos Over US Chip Export Bill Peradaban.id",
@@ -734,8 +1045,8 @@
         },
         {
           "id": "c74b50a6f77c",
-          "sourceLabel": "Google News — China Economy / Trade",
-          "sourceName": "Google News — China Economy / Trade",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVVlS3BDU2JDaEJjTTJxaUlsc1NQY1lGSUt4MlRFUG15cVB5VEpJUmwzTU55eUota19ja2hDamRvRE9oaW5YWFBjSmNuUVZ6cjdsMm4yeEhDb2MycEc1MjVMa1NZeWxQZVZjb1dza2RUakN1dnRiUkFlUlFMbFRJQktRUHIycmwxU3NBWUR4emFLYTNyV0xtckZDcmdhUQ?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVVlS3BDU2JDaEJjTTJxaUlsc1NQY1lGSUt4MlRFUG15cVB5VEpJUmwzTU55eUota19ja2hDamRvRE9oaW5YWFBjSmNuUVZ6cjdsMm4yeEhDb2MycEc1MjVMa1NZeWxQZVZjb1dza2RUakN1dnRiUkFlUlFMbFRJQktRUHIycmwxU3NBWUR4emFLYTNyV0xtckZDcmdhUQ?oc=5",
           "sourceType": "china-economics",
           "title": "China Warns of Supply Chain Chaos Over New US Chip Law - Dosya Haber",
           "summary": "China Warns of Supply Chain Chaos Over New US Chip Law Dosya Haber",
@@ -758,9 +1069,9 @@
       ]
     },
     {
-      "id": "0cebf59febdc31ae",
-      "title": "Iran-backed Iraqi group claims attack on US base in Kuwait in retaliation for deadly strike - Global Village Space",
-      "category": "conflict",
+      "id": "f15d8c5bab8c29a7",
+      "title": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
+      "category": "economic",
       "confidence": "low",
       "reportCount": 2,
       "sourceCount": 1,
@@ -768,194 +1079,58 @@
         "news.google.com"
       ],
       "anchors": [
-        "iran",
-        "iraq"
+        "china"
       ],
-      "firstSeen": "2026-12-26T07:16:57Z",
-      "lastSeen": "2026-12-26T10:53:04Z",
+      "firstSeen": "2026-12-26T12:52:28Z",
+      "lastSeen": "2026-12-26T12:56:32Z",
       "urls": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFRNbkdfQnpBQVhvbFBHaEZRQzdtLV9ubFYtTUozQ3JwblpUckRyRVlIZDhTakJsM0pVdlZQREx0MzZoN0pfVEhzQlZ5TmxmcnV1Z3dEU09DSEZZaW1wZjdpb0w2YmxqUnIxSF8wQW5xcWZtZDBsZlc5MERHX3B6SmlBbW5KM1hKdFZsLVNxOEJIT19FWXd3TklRX1FEc21JTkx2WjJMc0lWWEV5QjE2d1lvd1A0VkN2MEFLSWlwdXBudWgwbUE?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5"
       ],
       "reports": [
         {
-          "id": "33282055573b",
-          "sourceLabel": "Google News — Iran Israel",
-          "sourceName": "Google News — Iran Israel",
-          "sourceType": "middle-east-conflict",
-          "title": "Iran-backed Iraqi group claims attack on US base in Kuwait in retaliation for deadly strike - Global Village Space",
-          "summary": "Iran-backed Iraqi group claims attack on US base in Kuwait in retaliation for deadly strike Global Village Space",
-          "summary_snippet": "Iran-backed Iraqi group claims attack on US base in Kuwait in retaliation for deadly strike Global Village Space",
-          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFRNbkdfQnpBQVhvbFBHaEZRQzdtLV9ubFYtTUozQ3JwblpUckRyRVlIZDhTakJsM0pVdlZQREx0MzZoN0pfVEhzQlZ5TmxmcnV1Z3dEU09DSEZZaW1wZjdpb0w2YmxqUnIxSF8wQW5xcWZtZDBsZlc5MERHX3B6SmlBbW5KM1hKdFZsLVNxOEJIT19FWXd3TklRX1FEc21JTkx2WjJMc0lWWEV5QjE2d1lvd1A0VkN2MEFLSWlwdXBudWgwbUE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFRNbkdfQnpBQVhvbFBHaEZRQzdtLV9ubFYtTUozQ3JwblpUckRyRVlIZDhTakJsM0pVdlZQREx0MzZoN0pfVEhzQlZ5TmxmcnV1Z3dEU09DSEZZaW1wZjdpb0w2YmxqUnIxSF8wQW5xcWZtZDBsZlc5MERHX3B6SmlBbW5KM1hKdFZsLVNxOEJIT19FWXd3TklRX1FEc21JTkx2WjJMc0lWWEV5QjE2d1lvd1A0VkN2MEFLSWlwdXBudWgwbUE?oc=5",
-          "time": "2026-12-26T10:53:04Z",
-          "published_date": "2026-12-26T10:53:04Z",
-          "publishedDate": "2026-12-26T10:53:04Z",
-          "tag": "Breaking",
+          "id": "a5ed4b1793a9",
+          "sourceLabel": "Google News — China Economy / Trade",
+          "sourceName": "Google News — China Economy / Trade",
+          "sourceType": "china-economics",
+          "title": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
+          "summary": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access Forbes Middle East",
+          "summary_snippet": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access Forbes Middle East",
+          "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
+          "time": "2026-12-26T12:56:32Z",
+          "published_date": "2026-12-26T12:56:32Z",
+          "publishedDate": "2026-12-26T12:56:32Z",
+          "tag": "World",
           "confidence": "DEVELOPING",
-          "breaking": true,
+          "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         },
         {
-          "id": "ed5ab804321b",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5",
-          "sourceType": "middle-east-conflict",
-          "title": "Iran War Updates: Iraqi Group Claims Kuwait Attack; Qatar Condemns Tanker Strike - India News Network",
-          "summary": "Iran War Updates: Iraqi Group Claims Kuwait Attack; Qatar Condemns Tanker Strike India News Network",
-          "summary_snippet": "Iran War Updates: Iraqi Group Claims Kuwait Attack; Qatar Condemns Tanker Strike India News Network",
-          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5",
-          "time": "2026-12-26T07:16:57Z",
-          "published_date": "2026-12-26T07:16:57Z",
-          "publishedDate": "2026-12-26T07:16:57Z",
-          "tag": "Breaking",
-          "confidence": "DEVELOPING",
-          "breaking": true,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_iran_israel",
-            "sourceUrl": "https://news.google.com/rss/search?q=Iran+Israel+conflict+missile+drone+strike+escalation+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1d4c43b975057aaf",
-      "title": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia - Sunatimes",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "mali",
-        "somalia"
-      ],
-      "firstSeen": "2026-12-26T03:14:12Z",
-      "lastSeen": "2026-12-26T04:19:02Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGxhOWZDYnVzQmkybE4tbE5rTTFTODNjcE5tSFE4UmZRckZqUWdDZEdmWHo2VWF1QUJFSmdvdEtQeTl5VUZ0Q2ZDWkp4SmdBcVhRMS03XzVtTThwaFp0MllKejU0U3BwR09uXzVtR2d0NjE0c3duUXlEa0prdW0tYloyYmFSUHpQZzNKLXBNRDhWWVRuRER5TFMyQnJYbTZiV1JWY3VNODktV0NwR2JzZVhSYnhUbXhiZm9kaGJEWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3VEX2JvZmlnSVREUjlFeEFTQ28wSzNIdTl2QU85RklnUG5nQU9SVWU2NWdFV3VPd1BjSVNKWEthSXVQajdIVDVKSHoyNEp5TmJZQmljTjc4QUFJcll5NU42VTdUWlgxYUg2X1pDb1FTek94MVhfT2MtT3BpTzBGS3ZuY29CdXlDR29xRzByZENZVjJNcW5jWXNEdFAxMUVwQWw5RkVuZHJkRmVTTlNuQmpXdVkyc0pTVUk4ZzV3?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "4f33e10b74d0",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGxhOWZDYnVzQmkybE4tbE5rTTFTODNjcE5tSFE4UmZRckZqUWdDZEdmWHo2VWF1QUJFSmdvdEtQeTl5VUZ0Q2ZDWkp4SmdBcVhRMS03XzVtTThwaFp0MllKejU0U3BwR09uXzVtR2d0NjE0c3duUXlEa0prdW0tYloyYmFSUHpQZzNKLXBNRDhWWVRuRER5TFMyQnJYbTZiV1JWY3VNODktV0NwR2JzZVhSYnhUbXhiZm9kaGJEWQ?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGxhOWZDYnVzQmkybE4tbE5rTTFTODNjcE5tSFE4UmZRckZqUWdDZEdmWHo2VWF1QUJFSmdvdEtQeTl5VUZ0Q2ZDWkp4SmdBcVhRMS03XzVtTThwaFp0MllKejU0U3BwR09uXzVtR2d0NjE0c3duUXlEa0prdW0tYloyYmFSUHpQZzNKLXBNRDhWWVRuRER5TFMyQnJYbTZiV1JWY3VNODktV0NwR2JzZVhSYnhUbXhiZm9kaGJEWQ?oc=5",
-          "sourceType": "africa-conflict",
-          "title": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia - Sunatimes",
-          "summary": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia Sunatimes",
-          "summary_snippet": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia Sunatimes",
-          "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGxhOWZDYnVzQmkybE4tbE5rTTFTODNjcE5tSFE4UmZRckZqUWdDZEdmWHo2VWF1QUJFSmdvdEtQeTl5VUZ0Q2ZDWkp4SmdBcVhRMS03XzVtTThwaFp0MllKejU0U3BwR09uXzVtR2d0NjE0c3duUXlEa0prdW0tYloyYmFSUHpQZzNKLXBNRDhWWVRuRER5TFMyQnJYbTZiV1JWY3VNODktV0NwR2JzZVhSYnhUbXhiZm9kaGJEWQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGxhOWZDYnVzQmkybE4tbE5rTTFTODNjcE5tSFE4UmZRckZqUWdDZEdmWHo2VWF1QUJFSmdvdEtQeTl5VUZ0Q2ZDWkp4SmdBcVhRMS03XzVtTThwaFp0MllKejU0U3BwR09uXzVtR2d0NjE0c3duUXlEa0prdW0tYloyYmFSUHpQZzNKLXBNRDhWWVRuRER5TFMyQnJYbTZiV1JWY3VNODktV0NwR2JzZVhSYnhUbXhiZm9kaGJEWQ?oc=5",
-          "time": "2026-12-26T04:19:02Z",
-          "published_date": "2026-12-26T04:19:02Z",
-          "publishedDate": "2026-12-26T04:19:02Z",
+          "id": "df6120dddc3d",
+          "sourceLabel": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
+          "sourceName": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
+          "sourceType": "china-economics",
+          "title": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
+          "summary": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access Forbes Middle East",
+          "summary_snippet": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access Forbes Middle East",
+          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
+          "time": "2026-12-26T12:52:28Z",
+          "published_date": "2026-12-26T12:52:28Z",
+          "publishedDate": "2026-12-26T12:52:28Z",
           "tag": "World",
           "confidence": "DEVELOPING",
           "breaking": false,
           "liveDatabase": true,
           "credit": {
-            "sourceId": "google_news_somalia_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "c929c0196539",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3VEX2JvZmlnSVREUjlFeEFTQ28wSzNIdTl2QU85RklnUG5nQU9SVWU2NWdFV3VPd1BjSVNKWEthSXVQajdIVDVKSHoyNEp5TmJZQmljTjc4QUFJcll5NU42VTdUWlgxYUg2X1pDb1FTek94MVhfT2MtT3BpTzBGS3ZuY29CdXlDR29xRzByZENZVjJNcW5jWXNEdFAxMUVwQWw5RkVuZHJkRmVTTlNuQmpXdVkyc0pTVUk4ZzV3?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3VEX2JvZmlnSVREUjlFeEFTQ28wSzNIdTl2QU85RklnUG5nQU9SVWU2NWdFV3VPd1BjSVNKWEthSXVQajdIVDVKSHoyNEp5TmJZQmljTjc4QUFJcll5NU42VTdUWlgxYUg2X1pDb1FTek94MVhfT2MtT3BpTzBGS3ZuY29CdXlDR29xRzByZENZVjJNcW5jWXNEdFAxMUVwQWw5RkVuZHJkRmVTTlNuQmpXdVkyc0pTVUk4ZzV3?oc=5",
-          "sourceType": "africa-conflict",
-          "title": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia - Sunatimes",
-          "summary": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia Sunatimes",
-          "summary_snippet": "Somalia: Jama's alleged intelligence links fuel controversy over Turkey's role in Somalia Sunatimes",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3VEX2JvZmlnSVREUjlFeEFTQ28wSzNIdTl2QU85RklnUG5nQU9SVWU2NWdFV3VPd1BjSVNKWEthSXVQajdIVDVKSHoyNEp5TmJZQmljTjc4QUFJcll5NU42VTdUWlgxYUg2X1pDb1FTek94MVhfT2MtT3BpTzBGS3ZuY29CdXlDR29xRzByZENZVjJNcW5jWXNEdFAxMUVwQWw5RkVuZHJkRmVTTlNuQmpXdVkyc0pTVUk4ZzV3?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3VEX2JvZmlnSVREUjlFeEFTQ28wSzNIdTl2QU85RklnUG5nQU9SVWU2NWdFV3VPd1BjSVNKWEthSXVQajdIVDVKSHoyNEp5TmJZQmljTjc4QUFJcll5NU42VTdUWlgxYUg2X1pDb1FTek94MVhfT2MtT3BpTzBGS3ZuY29CdXlDR29xRzByZENZVjJNcW5jWXNEdFAxMUVwQWw5RkVuZHJkRmVTTlNuQmpXdVkyc0pTVUk4ZzV3?oc=5",
-          "time": "2026-12-26T03:14:12Z",
-          "published_date": "2026-12-26T03:14:12Z",
-          "publishedDate": "2026-12-26T03:14:12Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_somalia_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Somalia+al+Shabaab+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        }
-      ]
-    },
-    {
-      "id": "74b8fb451dfb934f",
-      "title": "Taliban perfidy - Dawn",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 2,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "2026-12-26T02:41:01Z",
-      "lastSeen": "2026-12-26T02:41:01Z",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90LUFMVmFVREh3NGNVaVRPVmJVaFZMdmJwbURjeXhMWHRXREZOMGNqTDBUVGllVW45U1VXcHRrVFRnZmd0V0k1REsyclU1b1A0Z3lmSUswRkxMRkJfelE?oc=5",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMHRkT2tLOXBmLUNQWnV4MWgtMzZTQmRMeFRKODBtNmZFQ0FQOTZVaTZQMDhRZUdyZ09pUnRBV0VPNWt2TWYxRg?oc=5"
-      ],
-      "reports": [
-        {
-          "id": "8febda0a7a90",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90LUFMVmFVREh3NGNVaVRPVmJVaFZMdmJwbURjeXhMWHRXREZOMGNqTDBUVGllVW45U1VXcHRrVFRnZmd0V0k1REsyclU1b1A0Z3lmSUswRkxMRkJfelE?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90LUFMVmFVREh3NGNVaVRPVmJVaFZMdmJwbURjeXhMWHRXREZOMGNqTDBUVGllVW45U1VXcHRrVFRnZmd0V0k1REsyclU1b1A0Z3lmSUswRkxMRkJfelE?oc=5",
-          "sourceType": "south-asia-conflict",
-          "title": "Taliban perfidy - Dawn",
-          "summary": "Taliban perfidy Dawn",
-          "summary_snippet": "Taliban perfidy Dawn",
-          "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90LUFMVmFVREh3NGNVaVRPVmJVaFZMdmJwbURjeXhMWHRXREZOMGNqTDBUVGllVW45U1VXcHRrVFRnZmd0V0k1REsyclU1b1A0Z3lmSUswRkxMRkJfelE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90LUFMVmFVREh3NGNVaVRPVmJVaFZMdmJwbURjeXhMWHRXREZOMGNqTDBUVGllVW45U1VXcHRrVFRnZmd0V0k1REsyclU1b1A0Z3lmSUswRkxMRkJfelE?oc=5",
-          "time": "2026-12-26T02:41:01Z",
-          "published_date": "2026-12-26T02:41:01Z",
-          "publishedDate": "2026-12-26T02:41:01Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-            "feedFormat": "rss"
-          }
-        },
-        {
-          "id": "f7e81026836b",
-          "sourceLabel": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMHRkT2tLOXBmLUNQWnV4MWgtMzZTQmRMeFRKODBtNmZFQ0FQOTZVaTZQMDhRZUdyZ09pUnRBV0VPNWt2TWYxRg?oc=5",
-          "sourceName": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMHRkT2tLOXBmLUNQWnV4MWgtMzZTQmRMeFRKODBtNmZFQ0FQOTZVaTZQMDhRZUdyZ09pUnRBV0VPNWt2TWYxRg?oc=5",
-          "sourceType": "south-asia-conflict",
-          "title": "Taliban perfidy - Dawn",
-          "summary": "Taliban perfidy Dawn",
-          "summary_snippet": "Taliban perfidy Dawn",
-          "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMHRkT2tLOXBmLUNQWnV4MWgtMzZTQmRMeFRKODBtNmZFQ0FQOTZVaTZQMDhRZUdyZ09pUnRBV0VPNWt2TWYxRg?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMHRkT2tLOXBmLUNQWnV4MWgtMzZTQmRMeFRKODBtNmZFQ0FQOTZVaTZQMDhRZUdyZ09pUnRBV0VPNWt2TWYxRg?oc=5",
-          "time": "2026-12-26T02:41:01Z",
-          "published_date": "2026-12-26T02:41:01Z",
-          "publishedDate": "2026-12-26T02:41:01Z",
-          "tag": "World",
-          "confidence": "DEVELOPING",
-          "breaking": false,
-          "liveDatabase": true,
-          "credit": {
-            "sourceId": "google_news_afghanistan_security",
-            "sourceUrl": "https://news.google.com/rss/search?q=Afghanistan+Taliban+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+            "sourceId": "china_economy",
+            "sourceUrl": "https://news.google.com/rss/search?q=China+economy+trade+tariffs+exports+semiconductors+markets+when%3A1d&hl=en-US&gl=US&ceid=US:en",
             "feedFormat": "rss"
           }
         }
@@ -1154,6 +1329,38 @@
           "sourceLabel": "General Debate",
           "sourceType": "fallback-news",
           "fallbackFor": "X @UN",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8448219cb0cfa22b",
+      "title": "Who is John McEntee, former Trump aide touted for a 2028 presidential run? - The Guardian",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 23 Dec 2026 18:08:00 GMT",
+      "lastSeen": "Wed, 23 Dec 2026 18:08:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2Y5OFVyZmJMbXRvYXZRQmVsUXpwc2paazRfSmkwWkpwRGtJOEt3OGlrMTdmd21JQmpPc2xkVW45SzQ0VzJWTjZoV2Nvd1ZGVGFNdV9WNzZ6dllMMkFkbnNfd0NkdmF6eUUyTkw2QjlnYm1qanY0WUd1OUcxVG9INW5pdUI?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Who is John McEntee, former Trump aide touted for a 2028 presidential run? - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2Y5OFVyZmJMbXRvYXZRQmVsUXpwc2paazRfSmkwWkpwRGtJOEt3OGlrMTdmd21JQmpPc2xkVW45SzQ0VzJWTjZoV2Nvd1ZGVGFNdV9WNzZ6dllMMkFkbnNfd0NkdmF6eUUyTkw2QjlnYm1qanY0WUd1OUcxVG9INW5pdUI?oc=5",
+          "published_date": "Wed, 23 Dec 2026 18:08:00 GMT",
+          "time": "Wed, 23 Dec 2026 18:08:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The Guardian",
+          "summary": "Fallback discovery via Google News RSS; publisher: The Guardian",
+          "source": "The Guardian",
+          "sourceLabel": "The Guardian",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1555,38 +1762,6 @@
       ]
     },
     {
-      "id": "12bf2bc594dd8d5c",
-      "title": "NASA’s Hubble Catches an Exploding Star - NASA Science (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzFfMm9fdm94ZEtoOEN3YlJlRGdSYXhPWDFHa0ppaUk5TmRhRTJZZHhzcTRNdHNxR1RRdVQ5LWpEZlRrYmZIc1NFUFZPTjRRclNFeWRISnNYNGZSRUxRdXRGSUR4Y3hxdjJfSlRVWFhSU0JnLVdId24tTXZGdFVrTG00eWhnR1k?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s Hubble Catches an Exploding Star - NASA Science (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzFfMm9fdm94ZEtoOEN3YlJlRGdSYXhPWDFHa0ppaUk5TmRhRTJZZHhzcTRNdHNxR1RRdVQ5LWpEZlRrYmZIc1NFUFZPTjRRclNFeWRISnNYNGZSRUxRdXRGSUR4Y3hxdjJfSlRVWFhSU0JnLVdId24tTXZGdFVrTG00eWhnR1k?oc=5",
-          "published_date": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "time": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
-          "source": "NASA Science (.gov)",
-          "sourceLabel": "NASA Science (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "99a565f8e0f2f10e",
       "title": "3 killed in latest U.S. strike on alleged drug boat in eastern Pacific, Pentagon says - CBS News",
       "category": "conflict",
@@ -1614,6 +1789,70 @@
           "sourceLabel": "CBS News",
           "sourceType": "fallback-news",
           "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8b603ee68e428df5",
+      "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVFSNkk5Mk9fcHZTdl9kUFFNcmlyS2Nabzl4NGx0bXlKSTNKVHRmbUlTdm43OW1XOWF6ODJnYjFUS2VwUkFsbHlCT1o0UjFlRE1VNTlSaUxnZFdIcEQ2c0NJTlVSTnhha094MW5xbW4wUnppZVltenQ2RTdqWEE5RW16VG9rUldXTVdIVXh2c0Qtblh0Tmx3YXJKME12Q3czMkNySWlJNA?oc=5",
+          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "86241ca88072b862",
+      "title": "Community Announcement Commercial Observations Demonstration - NASA Science (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeW05Sm5vTGtOMENvaE81VEJIanB6VS1ZcGwtdWRnTFh6NUdrUlJ4NHl5WkJjaFd0VlBEMWJsRWFCYkR6SkZ1ME13bTB2Uk9RalAyZW1BclRZV2pVeURfNXFjckdEYVF1dDE1QXZNUTRXRnhxejhNUTZsOFNGOVl1bGl4eUZFZw?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "Community Announcement Commercial Observations Demonstration - NASA Science (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeW05Sm5vTGtOMENvaE81VEJIanB6VS1ZcGwtdWRnTFh6NUdrUlJ4NHl5WkJjaFd0VlBEMWJsRWFCYkR6SkZ1ME13bTB2Uk9RalAyZW1BclRZV2pVeURfNXFjckdEYVF1dDE1QXZNUTRXRnhxejhNUTZsOFNGOVl1bGl4eUZFZw?oc=5",
+          "published_date": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "time": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA Science (.gov)",
+          "source": "NASA Science (.gov)",
+          "sourceLabel": "NASA Science (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -1884,72 +2123,6 @@
       ]
     },
     {
-      "id": "82799f75416b36c1",
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
-          "published_date": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "time": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "source": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceLabel": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "23e7cffbae1722f4",
-      "title": "WATCH: Trump hosts Hanukkah reception at the White House - PBS",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "uk"
-      ],
-      "firstSeen": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElnZkJzN1hueVNmZ0wxWFVaQjVfSzRTd1JzTGtJUWhmemVCUW1jbkU1TzAxQUhfWmw5bGxLQ0Nvc1FRdG92TXNBZWlvS3dQcVZWWVpmVm9zd1dtcXhIczQyTzJxamtTN1Z4RDEwZXlLNnZqSDJ0RDFTWEVTQUlsLWk3N1RDLWpzN0JzcTNQbFl3QXc4VXQ3dA?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "WATCH: Trump hosts Hanukkah reception at the White House - PBS",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElnZkJzN1hueVNmZ0wxWFVaQjVfSzRTd1JzTGtJUWhmemVCUW1jbkU1TzAxQUhfWmw5bGxLQ0Nvc1FRdG92TXNBZWlvS3dQcVZWWVpmVm9zd1dtcXhIczQyTzJxamtTN1Z4RDEwZXlLNnZqSDJ0RDFTWEVTQUlsLWk3N1RDLWpzN0JzcTNQbFl3QXc4VXQ3dA?oc=5",
-          "published_date": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "time": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: PBS",
-          "summary": "Fallback discovery via Google News RSS; publisher: PBS",
-          "source": "PBS",
-          "sourceLabel": "PBS",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "dea41916177799a2",
       "title": "Larson, Blumenthal, Murphy, Courtney and DeLauro Statement on White House Helipad Project - Congressman John Larson (.gov)",
       "category": "general",
@@ -2043,6 +2216,38 @@
           "sourceLabel": "Politico",
           "sourceType": "fallback-news",
           "fallbackFor": "X @WhiteHouse",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "c41ec9f9a5dd8ce2",
+      "title": "President Trump Delivers Remarks, Nov. 4, 2026 - The White House (.gov)",
+      "category": "political",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "lastSeen": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDZIUFpRTWFnQjBzMXlCbkJ4NnFsY1E3REljdE1TMlJaMlU5T1FLakxEeDhZcFI1OW9sRWh3QV9yaUdLcHRyQUx5ZEdtUHp3OUdBTGpiT2czdk93MTR3dlV6Y2lleXlIdXBkdGF0TDRXUjUwNFNmeGVEYTdwV0tHckMxRDk?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "President Trump Delivers Remarks, Nov. 4, 2026 - The White House (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDZIUFpRTWFnQjBzMXlCbkJ4NnFsY1E3REljdE1TMlJaMlU5T1FLakxEeDhZcFI1OW9sRWh3QV9yaUdLcHRyQUx5ZEdtUHp3OUdBTGpiT2czdk93MTR3dlV6Y2lleXlIdXBkdGF0TDRXUjUwNFNmeGVEYTdwV0tHckMxRDk?oc=5",
+          "published_date": "Wed, 04 Nov 2026 08:00:00 GMT",
+          "time": "Wed, 04 Nov 2026 08:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
+          "source": "The White House (.gov)",
+          "sourceLabel": "The White House (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
@@ -2374,38 +2579,6 @@
       ]
     },
     {
-      "id": "8d5df0f12ac0e302",
-      "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5",
-          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: BBC",
-          "summary": "Fallback discovery via Google News RSS; publisher: BBC",
-          "source": "BBC",
-          "sourceLabel": "BBC",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @POTUS",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
       "id": "7540dbe4323f3bcc",
       "title": "President Trump at the United Nations: “While Others Have Talked, I Have Acted” - The White House (.gov)",
       "category": "political",
@@ -2431,6 +2604,38 @@
           "summary": "Fallback discovery via Google News RSS; publisher: The White House (.gov)",
           "source": "The White House (.gov)",
           "sourceLabel": "The White House (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @POTUS",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
+      "id": "8d5df0f12ac0e302",
+      "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "White House press ban - what is the pool and why is it in a row with Trump? - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybGVBQnJrOFJiSDlPWDZrTDdDWWdWSXhSR1lFbDI1WFhMMEMtX2FiNlNQVW1rUzdZRHlQSjQybDdPbXMzZ013OGI3RVhnYzQtVG9vZHhCOC1KRWs?oc=5",
+          "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "time": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: BBC",
+          "summary": "Fallback discovery via Google News RSS; publisher: BBC",
+          "source": "BBC",
+          "sourceLabel": "BBC",
           "sourceType": "fallback-news",
           "fallbackFor": "X @POTUS",
           "credit_metadata": "Google News RSS fallback"
@@ -2890,6 +3095,38 @@
       ]
     },
     {
+      "id": "c8a082bc2e653760",
+      "title": "NASA Names Astronaut Christina Koch Acting Deputy Chief Engineer - NASA (.gov)",
+      "category": "general",
+      "confidence": "low",
+      "reportCount": 1,
+      "sourceCount": 1,
+      "sources": [
+        "news.google.com"
+      ],
+      "anchors": [],
+      "firstSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "lastSeen": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWG1MR3FSRU5xV2txX1R0bUZiUU5hMzRnMDRWMkpBVDQ0YTd2cW4wa0dpUUhWMHFyZXB2Ny1jLWE2SjJiVjVia2gwYTRXeWFzQmt1VDZiVXZ4WUJ5X3lWZVYyWnV2d1NibVdZTlI0ZVdFbU5mYzhpenVBdzRiY1lWNzhUckNISFlFM3NsTkVHNWFFUWdSZ0l1V19PWFhxSnZy?oc=5"
+      ],
+      "reports": [
+        {
+          "title": "NASA Names Astronaut Christina Koch Acting Deputy Chief Engineer - NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWG1MR3FSRU5xV2txX1R0bUZiUU5hMzRnMDRWMkpBVDQ0YTd2cW4wa0dpUUhWMHFyZXB2Ny1jLWE2SjJiVjVia2gwYTRXeWFzQmt1VDZiVXZ4WUJ5X3lWZVYyWnV2d1NibVdZTlI0ZVdFbU5mYzhpenVBdzRiY1lWNzhUckNISFlFM3NsTkVHNWFFUWdSZ0l1V19PWFhxSnZy?oc=5",
+          "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "time": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
+          "source": "NASA (.gov)",
+          "sourceLabel": "NASA (.gov)",
+          "sourceType": "fallback-news",
+          "fallbackFor": "X @NASA",
+          "credit_metadata": "Google News RSS fallback"
+        }
+      ]
+    },
+    {
       "id": "3d71b3f0525cdd30",
       "title": "Katie Zacharia Delivers Powerful Inaugural Briefing as the 37th White House Press Secretary - The White House (.gov)",
       "category": "general",
@@ -2981,137 +3218,6 @@
           "sourceLabel": "Welcome to the United Nations",
           "sourceType": "fallback-news",
           "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "fed3fbcc1be9bf39",
-      "title": "Statement by the Commissioner-General ad interim of UNRWA, Christian Saunders - UNRWA",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 10 Nov 2026 10:35:29 GMT",
-      "lastSeen": "Tue, 10 Nov 2026 10:35:29 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2w1T1pNelprY1I2dEdDWWxiZW0zbTRMNWdqNWdMREd1NlRkNGtrOHJKNTM1SlFGSHVnUlhEaW04QTg5RmlJZ2dSQ2s0VFBGTnhYSnhYTW5fc1FFN3hYWUNhbllhSWt6ekQ5N3dpdmEzWWtFVWN3dElDcmRvdk5VMVFXb3pINmZ1X0JxNUw0VXJQUThzUndPRS1DdjhEU3BmN3lsd1AxRUJaZGQ5eE1GdmVfLVJSdjV6MUlHay1R?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Statement by the Commissioner-General ad interim of UNRWA, Christian Saunders - UNRWA",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2w1T1pNelprY1I2dEdDWWxiZW0zbTRMNWdqNWdMREd1NlRkNGtrOHJKNTM1SlFGSHVnUlhEaW04QTg5RmlJZ2dSQ2s0VFBGTnhYSnhYTW5fc1FFN3hYWUNhbllhSWt6ekQ5N3dpdmEzWWtFVWN3dElDcmRvdk5VMVFXb3pINmZ1X0JxNUw0VXJQUThzUndPRS1DdjhEU3BmN3lsd1AxRUJaZGQ5eE1GdmVfLVJSdjV6MUlHay1R?oc=5",
-          "published_date": "Tue, 10 Nov 2026 10:35:29 GMT",
-          "time": "Tue, 10 Nov 2026 10:35:29 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: UNRWA",
-          "summary": "Fallback discovery via Google News RSS; publisher: UNRWA",
-          "source": "UNRWA",
-          "sourceLabel": "UNRWA",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @UN",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "8353b62612795232",
-      "title": "Timeline: US strikes on alleged drug boats - ABC News - Breaking News, Latest News and Videos",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 10 Feb 2026 23:30:21 GMT",
-      "lastSeen": "Tue, 10 Feb 2026 23:30:21 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDVWTzdUUEU0ZFhUc1N6cHd5QnZEOWpfdi1ObjJVd29EN1YzQXdJZ2dETUVUeUs3TG1SSlpfTXQyY0QzTE56T1hZdGRGVWlIM04yT3JiNkdJZnZpTUlCazRJX2V2S0VWNktZNGtzMVRIem53UUl0NllqbG1qLWxCT2FnekIzRkdKRHJYZFUzd9IBlAFBVV95cUxQQk9NQ2dIZGhTVUdQZjh1MU80dkVsOHlzQ1VOZ3FjRzRINEZnOVY5SjRWQ3Axbk8tWkdGa05oajhGM0FLbEFwaGVYNlBaaFFOZ2xCc1FON0FKcEl0UTJMTjk4UTVwVkxIeFBKT0RId1pIcGVBRUs0OVdxQzVhYjNqUHZieTdDTGJqU1Q1bEs0OV9uSlli?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "Timeline: US strikes on alleged drug boats - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDVWTzdUUEU0ZFhUc1N6cHd5QnZEOWpfdi1ObjJVd29EN1YzQXdJZ2dETUVUeUs3TG1SSlpfTXQyY0QzTE56T1hZdGRGVWlIM04yT3JiNkdJZnZpTUlCazRJX2V2S0VWNktZNGtzMVRIem53UUl0NllqbG1qLWxCT2FnekIzRkdKRHJYZFUzd9IBlAFBVV95cUxQQk9NQ2dIZGhTVUdQZjh1MU80dkVsOHlzQ1VOZ3FjRzRINEZnOVY5SjRWQ3Axbk8tWkdGa05oajhGM0FLbEFwaGVYNlBaaFFOZ2xCc1FON0FKcEl0UTJMTjk4UTVwVkxIeFBKT0RId1pIcGVBRUs0OVdxQzVhYjNqUHZieTdDTGJqU1Q1bEs0OV9uSlli?oc=5",
-          "published_date": "Tue, 10 Feb 2026 23:30:21 GMT",
-          "time": "Tue, 10 Feb 2026 23:30:21 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: ABC News - Breaking News, Latest News and Videos",
-          "summary": "Fallback discovery via Google News RSS; publisher: ABC News - Breaking News, Latest News and Videos",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "sourceLabel": "ABC News - Breaking News, Latest News and Videos",
-          "sourceType": "fallback-news",
-          "fallbackFor": "GDELT — Western Hemisphere Counter-Cartel",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "a56498afb4b1aa69",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat - NASA (.gov)",
-      "category": "general",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [],
-      "firstSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "lastSeen": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDZ4SUFQR3NNdjVoQXBLcm9FTE5BMUlqWmFjWWU1aXc5ZkNuT0tGOE1kVlZXeWtpc1FPU1hJbWdUNUpIbGRFbzhKUkw5M3NxWnM5Ny03VThjWjNReUMtd2g0cjMxYkY3azR2ek9TMkktR0NoNXY4QU40NHVzTlhFeGFidTBERl9KbTlONThoMXl1d1NhYkFfWVRDNXFPVkdoN1Rxaw?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat - NASA (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDZ4SUFQR3NNdjVoQXBLcm9FTE5BMUlqWmFjWWU1aXc5ZkNuT0tGOE1kVlZXeWtpc1FPU1hJbWdUNUpIbGRFbzhKUkw5M3NxWnM5Ny03VThjWjNReUMtd2g0cjMxYkY3azR2ek9TMkktR0NoNXY4QU40NHVzTlhFeGFidTBERl9KbTlONThoMXl1d1NhYkFfWVRDNXFPVkdoN1Rxaw?oc=5",
-          "published_date": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "time": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "summary": "Fallback discovery via Google News RSS; publisher: NASA (.gov)",
-          "source": "NASA (.gov)",
-          "sourceLabel": "NASA (.gov)",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NASA",
-          "credit_metadata": "Google News RSS fallback"
-        }
-      ]
-    },
-    {
-      "id": "bd7d27b8ebfb779a",
-      "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
-      "category": "diplomatic",
-      "confidence": "low",
-      "reportCount": 1,
-      "sourceCount": 1,
-      "sources": [
-        "news.google.com"
-      ],
-      "anchors": [
-        "nato",
-        "russia"
-      ],
-      "firstSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
-      "lastSeen": "Tue, 07 Nov 2023 08:00:00 GMT",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5"
-      ],
-      "reports": [
-        {
-          "title": "North Atlantic Council statement on the Allied response to Russia's withdrawal from the Treaty on Conventional Armed Forces in Europe - North Atlantic Treaty Organization | NATO",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaUxsbGpMVnhjaUR2cWZyd0M2SFppWkZObnoyOG1YRmJ4Y3ZmQzlDQmw1dEt5clprdGgzN0lfYVg2X2J1NjZud05oY3NCMzc5OFdtaC12N2M3WjFHU2RQMldxNnh4UGk2UUE3UXZ3dk1yNVJXWEJENnJpSEhTeGRXc09oVHB4Ti1FUzRpZ01SME5KdkEyRDhtUnl0VHNydmZETENVTnpzVVV6U2swQ19HZTFtZl9DVmZqQmVYRGkyNjdOV1g5RFBnamREalhWOUhlM0NqaWl5dVVhbEI2QjZJb1F2aC1pOE5oaHpyT21yYUN4enprWS11b2hUYTh3MXo0X3dlZ3Nhc1VtajM2TlNaR2FJLXZPUDBQODBCT3NFZFlrWGFfTEhnT3JqanZMZHZvWVZEMkpoVjRJWTc2QUVtMHNn?oc=5",
-          "published_date": "Tue, 07 Nov 2023 08:00:00 GMT",
-          "time": "Tue, 07 Nov 2023 08:00:00 GMT",
-          "summary_snippet": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "summary": "Fallback discovery via Google News RSS; publisher: North Atlantic Treaty Organization | NATO",
-          "source": "North Atlantic Treaty Organization | NATO",
-          "sourceLabel": "North Atlantic Treaty Organization | NATO",
-          "sourceType": "fallback-news",
-          "fallbackFor": "X @NATO",
           "credit_metadata": "Google News RSS fallback"
         }
       ]
