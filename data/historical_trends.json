@@ -1,15 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T05:52:38.883887Z",
+  "updatedAt": "2027-01-01T14:11:15.431674Z",
   "availableSamples": 288,
-  "availableHours": 2078.0,
+  "availableHours": 2059.3,
   "series": [
-    {
-      "updatedAt": "2026-10-19T19:25:48.180190Z",
-      "tension": 38,
-      "delta": -1.0,
-      "scoreVersion": 5
-    },
     {
       "updatedAt": "2026-10-19T22:59:21.100448Z",
       "tension": 39,
@@ -1443,48 +1437,48 @@
       "tension": 41,
       "delta": -1.0,
       "scoreVersion": 5
+    },
+    {
+      "updatedAt": "2027-01-01T14:11:15.431674Z",
+      "tension": 40,
+      "delta": -1.0,
+      "scoreVersion": 5
     }
   ],
   "windows": {
     "6h": {
-      "available": true,
-      "samples": 2,
-      "start": "2027-01-01T00:02:37.870365Z",
-      "end": "2027-01-01T05:52:38.883887Z",
-      "startTension": 42,
-      "endTension": 41,
-      "delta": -1.0,
-      "trend": "STABLE"
+      "available": false,
+      "reason": "Only 1 samples in requested window"
     },
     "24h": {
       "available": true,
       "samples": 4,
-      "start": "2026-12-31T11:40:14.395502Z",
-      "end": "2027-01-01T05:52:38.883887Z",
+      "start": "2026-12-31T19:02:06.121463Z",
+      "end": "2027-01-01T14:11:15.431674Z",
       "startTension": 40,
-      "endTension": 41,
-      "delta": 1.0,
+      "endTension": 40,
+      "delta": 0.0,
       "trend": "STABLE"
     },
     "7d": {
       "available": true,
       "samples": 29,
-      "start": "2026-12-25T06:57:23.835796Z",
-      "end": "2027-01-01T05:52:38.883887Z",
+      "start": "2026-12-25T14:27:07.045505Z",
+      "end": "2027-01-01T14:11:15.431674Z",
       "startTension": 38,
-      "endTension": 41,
-      "delta": 3.0,
+      "endTension": 40,
+      "delta": 2.0,
       "trend": "UP"
     },
     "30d": {
       "available": true,
-      "samples": 90,
+      "samples": 91,
       "start": "2026-12-02T17:04:23.804495Z",
-      "end": "2027-01-01T05:52:38.883887Z",
+      "end": "2027-01-01T14:11:15.431674Z",
       "startTension": 39,
-      "endTension": 41,
-      "delta": 2.0,
-      "trend": "UP"
+      "endTension": 40,
+      "delta": 1.0,
+      "trend": "STABLE"
     }
   }
 }
